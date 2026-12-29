@@ -162,7 +162,8 @@ def main():
           "## More for nurses choosing a job", "",
           f"- [Travel nurse pay by state and specialty](https://github.com/{OWNER}/Travel-Nurse-Pay-by-State-2027), read every day",
           f"- [What a sign-on bonus costs you if you leave](https://github.com/{OWNER}/us-nursing-sign-on-bonuses-2027), hospital by hospital",
-          f"- [New grad nurse jobs and residencies, 2027](https://github.com/{OWNER}/2027-New-Grad-Nurse-Jobs)", "",
+          f"- [New grad nurse jobs and residencies, 2027](https://github.com/{OWNER}/2027-New-Grad-Nurse-Jobs)",
+          f"- [Registered nurse jobs by state and specialty, 2027](https://github.com/{OWNER}/Registered-Nurse-Jobs-2027)", "",
           "## The data", "",
           f"[data/ratios.csv](data/ratios.csv) and [data/ratios.json](data/ratios.json) hold every row with the posting's own words around the ratio, free to reuse with credit (CC BY 4.0): \"Ratios from NursingJobs.Now\"."])
 

@@ -13,7 +13,7 @@ description: "What 15 open nursing jobs in South Dakota say about how many patie
 
 | Unit | Stated most often | Nine in ten postings within | Postings |
 |---|---|---|---:|
-| Intensive care (ICU) | **1:1 to 1:2** | 1:1 to 1:5 | 3 |
+| Intensive care (ICU) | **1:1** | 1:1 to 1:5 | 3 |
 | Medical-surgical | **1:4 to 1:5** | 1:4 to 1:5 | 3 |
 | Labor and delivery, postpartum | **1:3** | 1:3 | 3 |
 
@@ -35,7 +35,7 @@ Posted by staffing agencies, for a hospital their posting may not name.
 | **1:3** | [Travel RN - Labor & Delivery - Rapid City, SD](https://nursingjobs.now/jobs/american-traveler/travel-rn-labor-delivery-rapid-city-sd?utm_source=github&utm_medium=nurse-ratio-list) | American Traveler | Rapid City, SD | Dec 24 |
 | **1:1 to 1:2** | [Travel Registered Nurse - Intensive Care Unit Float - Aberdeen, SD](https://nursingjobs.now/jobs/cross-country-healthcare/travel-registered-nurse-intensive-care-unit-float-aberdeen-sd?utm_source=github&utm_medium=nurse-ratio-list) | Cross Country Healthcare | Aberdeen, SD | Dec 23 |
 | **1:4 to 1:5** | [Travel Registered Nurse - Medical Surgical Floor - Sioux Falls, SD](https://nursingjobs.now/jobs/cross-country-healthcare/travel-registered-nurse-medical-surgical-floor-sioux-falls-sd?utm_source=github&utm_medium=nurse-ratio-list) | Cross Country Healthcare | Sioux Falls, SD | Dec 23 |
-| **1:1 to 1:2** | [Travel RN - ICU - Rapid City, SD](https://nursingjobs.now/jobs/american-traveler/travel-rn-icu-rapid-city-sd?utm_source=github&utm_medium=nurse-ratio-list) | American Traveler | Rapid City, SD | Dec 22 |
+| **1:1** | [Travel RN - ICU - Rapid City, SD](https://nursingjobs.now/jobs/american-traveler/travel-rn-icu-rapid-city-sd?utm_source=github&utm_medium=nurse-ratio-list) | American Traveler | Rapid City, SD | Dec 22 |
 | **1:3** | [Travel RN - Mother Baby - Post Partum - Rapid City, SD](https://nursingjobs.now/jobs/american-traveler/travel-rn-mother-baby-post-partum-rapid-city-sd?utm_source=github&utm_medium=nurse-ratio-list) | American Traveler | Rapid City, SD | Dec 22 |
 | **1:5 to 1:6** | [Travel RN - Telemetry - Progressive Care Unit - Rapid City, SD](https://nursingjobs.now/jobs/american-traveler/travel-rn-telemetry-progressive-care-unit-rapid-city-sd?utm_source=github&utm_medium=nurse-ratio-list) | American Traveler | Rapid City, SD | Dec 20 |
 | **1:5** | [Travel RN - Pediatric ICU - Rapid City, SD](https://nursingjobs.now/jobs/american-traveler/travel-rn-pediatric-icu-rapid-city-sd?utm_source=github&utm_medium=nurse-ratio-list) | American Traveler | Rapid City, SD | Dec 18 |

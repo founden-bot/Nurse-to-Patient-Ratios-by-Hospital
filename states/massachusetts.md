@@ -14,7 +14,7 @@ description: "What 39 open nursing jobs in Massachusetts say about how many pati
 | Unit | Stated most often | Nine in ten postings within | Postings |
 |---|---|---|---:|
 | Intensive care (ICU) | **1:1 to 1:3** | 1:1 to 1:6 | 8 |
-| Telemetry | **1:3 to 1:5** | 1:3 to 1:6 | 9 |
+| Telemetry | **1:3** | 1:3 to 1:6 | 9 |
 | Medical-surgical | **1:6** | 1:3 to 1:6 | 9 |
 | Emergency | **1:4 to 1:5** | 1:4 to 1:6 | 4 |
 | Behavioral health | **1:8** | 1:3 to 1:8 | 3 |
@@ -41,13 +41,13 @@ Posted by staffing agencies, for a hospital their posting may not name.
 | **1:8** | [Travel RN - Psychiatric - Holyoke, MA](https://nursingjobs.now/jobs/american-traveler/travel-rn-psychiatric-holyoke-ma?utm_source=github&utm_medium=nurse-ratio-list) | American Traveler | Holyoke, MA | Dec 24 |
 | **1:4 to 1:6** | [Travel Registered Nurse - Intensive Care Unit - Burlington, MA](https://nursingjobs.now/jobs/cross-country-healthcare/travel-registered-nurse-intensive-care-unit-burlington-ma?utm_source=github&utm_medium=nurse-ratio-list) | Cross Country Healthcare | Burlington, MA | Dec 24 |
 | **1:4 to 1:5** | [Travel RN - Telemetry - Worcester, MA](https://nursingjobs.now/jobs/american-traveler/travel-rn-telemetry-worcester-ma?utm_source=github&utm_medium=nurse-ratio-list) | American Traveler | Worcester, MA | Dec 23 |
-| **1:1 to 1:2** | [Travel Registered Nurse - Intensive Care Unit - Springfield, MA](https://nursingjobs.now/jobs/cross-country-healthcare/travel-registered-nurse-intensive-care-unit-springfield-ma?utm_source=github&utm_medium=nurse-ratio-list) | Cross Country Healthcare | Springfield, MA | Dec 23 |
+| **1:2** | [Travel Registered Nurse - Intensive Care Unit - Springfield, MA](https://nursingjobs.now/jobs/cross-country-healthcare/travel-registered-nurse-intensive-care-unit-springfield-ma?utm_source=github&utm_medium=nurse-ratio-list) | Cross Country Healthcare | Springfield, MA | Dec 23 |
 | **1:8** | [Travel Registered Nurse - Psychiatric Unit - Holyoke, MA](https://nursingjobs.now/jobs/cross-country-healthcare/travel-registered-nurse-psychiatric-unit-holyoke-ma?utm_source=github&utm_medium=nurse-ratio-list) | Cross Country Healthcare | Holyoke, MA | Dec 23 |
 | **1:5** | [Travel RN - Emergency Dept - Leominster, MA](https://nursingjobs.now/jobs/american-traveler/travel-rn-emergency-dept-leominster-ma?utm_source=github&utm_medium=nurse-ratio-list) | American Traveler | Leominster, MA | Dec 22 |
 | **1:5** | [Travel RN - Med/Surg Tele - Greenfield, MA](https://nursingjobs.now/jobs/american-traveler/travel-rn-med-surg-tele-greenfield-ma?utm_source=github&utm_medium=nurse-ratio-list) | American Traveler | Greenfield, MA | Dec 22 |
 | **1:1 to 1:3** | [Travel RN - ICU - Burlington, MA](https://nursingjobs.now/jobs/american-traveler/travel-rn-icu-burlington-ma?utm_source=github&utm_medium=nurse-ratio-list) | American Traveler | Burlington, MA | Dec 21 |
 | **1:3 to 1:5** | [Travel RN - Med/Surg Tele - Burlington, MA](https://nursingjobs.now/jobs/american-traveler/travel-rn-med-surg-tele-burlington-ma?utm_source=github&utm_medium=nurse-ratio-list) | American Traveler | Burlington, MA | Dec 21 |
-| **1:3 to 1:4** | [Travel RN - Telemetry - Stepdown - Boston, MA](https://nursingjobs.now/jobs/american-traveler/travel-rn-telemetry-stepdown-boston-ma?utm_source=github&utm_medium=nurse-ratio-list) | American Traveler | Boston, MA | Dec 21 |
+| **1:3** | [Travel RN - Telemetry - Stepdown - Boston, MA](https://nursingjobs.now/jobs/american-traveler/travel-rn-telemetry-stepdown-boston-ma?utm_source=github&utm_medium=nurse-ratio-list) | American Traveler | Boston, MA | Dec 21 |
 | **1:6** | [Travel RN - Med/Surg - Pittsfield, MA](https://nursingjobs.now/jobs/american-traveler/travel-rn-med-surg-pittsfield-ma?utm_source=github&utm_medium=nurse-ratio-list) | American Traveler | Pittsfield, MA | Dec 18 |
 | **1:6** | [Travel Registered Nurse - Medical Surgical Floor - Pittsfield, MA](https://nursingjobs.now/jobs/cross-country-healthcare/travel-registered-nurse-medical-surgical-floor-pittsfield-ma?utm_source=github&utm_medium=nurse-ratio-list) | Cross Country Healthcare | Pittsfield, MA | Dec 18 |
 | **1:6** | [Nephrology - RN](https://nursingjobs.now/jobs/malone-healthcare/nephrology-rn?utm_source=github&utm_medium=nurse-ratio-list) | Malone Healthcare | Topeka, KS and 3 more | Dec 18 |

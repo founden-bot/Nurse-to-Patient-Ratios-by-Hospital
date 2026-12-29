@@ -64,6 +64,6 @@ Posted by staffing agencies, for a hospital their posting may not name.
 | **1:2** | [Travel RN - ICU - Roseburg, OR](https://nursingjobs.now/jobs/american-traveler/travel-rn-icu-roseburg-or?utm_source=github&utm_medium=nurse-ratio-list) | American Traveler | Roseburg, OR | Dec 7 |
 | **1:2** | [Travel Registered Nurse - Intensive Care Unit - Roseburg, OR](https://nursingjobs.now/jobs/cross-country-healthcare/travel-registered-nurse-intensive-care-unit-roseburg-or?utm_source=github&utm_medium=nurse-ratio-list) | Cross Country Healthcare | Roseburg, OR | Dec 4 |
 | **1:2** | [Travel RN - ICU - Medford, OR](https://nursingjobs.now/jobs/american-traveler/travel-rn-icu-medford-or?utm_source=github&utm_medium=nurse-ratio-list) | American Traveler | Medford, OR | Nov 27 |
-| **1:1 to 1:3** | [Travel RN - Labor & Delivery - Portland, OR](https://nursingjobs.now/jobs/american-traveler/travel-rn-labor-delivery-portland-or?utm_source=github&utm_medium=nurse-ratio-list) | American Traveler | Portland, OR | Nov 25 |
+| **1:3** | [Travel RN - Labor & Delivery - Portland, OR](https://nursingjobs.now/jobs/american-traveler/travel-rn-labor-delivery-portland-or?utm_source=github&utm_medium=nurse-ratio-list) | American Traveler | Portland, OR | Nov 25 |
 
 [All states](../README.md#by-state)

@@ -15,7 +15,7 @@ description: "What 42 open nursing jobs in New Mexico say about how many patient
 |---|---|---|---:|
 | Intensive care (ICU) | **1:2** | 1:1 to 1:3 | 8 |
 | Step-down and progressive care | **1:4** | 1:4 | 5 |
-| Telemetry | **1:5 to 1:6** | 1:4 to 1:6 | 6 |
+| Telemetry | **1:5** | 1:4 to 1:6 | 6 |
 | Medical-surgical | **1:6** | 1:4 to 1:6 | 14 |
 | Emergency | **1:3** | 1:3 to 1:5 | 4 |
 | Operating room and perioperative | **1:1** | 1:1 to 1:2 | 3 |
@@ -42,8 +42,8 @@ Posted by staffing agencies, for a hospital their posting may not name.
 | **1:2** | [RN, L&D](https://nursingjobs.now/jobs/pulse-healthcare-services/rn-l-d?utm_source=github&utm_medium=nurse-ratio-list) | Pulse Healthcare Services | Lake Charles, LA and 70 more | Dec 28 |
 | **1:5** | [Travel RN - Med/Surg Tele - Albuquerque, NM](https://nursingjobs.now/jobs/american-traveler/travel-rn-med-surg-tele-albuquerque-nm?utm_source=github&utm_medium=nurse-ratio-list) | American Traveler | Albuquerque, NM | Dec 25 |
 | **1:4** | [Travel RN - Emergency Dept - Pediatric ED - Albuquerque, NM](https://nursingjobs.now/jobs/american-traveler/travel-rn-emergency-dept-pediatric-ed-albuquerque-nm?utm_source=github&utm_medium=nurse-ratio-list) | American Traveler | Albuquerque, NM | Dec 24 |
-| **1:5 to 1:6** | [Travel RN - Med/Surg Tele - Farmington, NM](https://nursingjobs.now/jobs/american-traveler/travel-rn-med-surg-tele-farmington-nm?utm_source=github&utm_medium=nurse-ratio-list) | American Traveler | Farmington, NM | Dec 23 |
-| **1:5 to 1:6** | [Travel Registered Nurse - Medical Surgical With Telemetry - Farmington, NM](https://nursingjobs.now/jobs/cross-country-healthcare/travel-registered-nurse-medical-surgical-with-telemetry-farmington-nm?utm_source=github&utm_medium=nurse-ratio-list) | Cross Country Healthcare | Farmington, NM | Dec 23 |
+| **1:5** | [Travel RN - Med/Surg Tele - Farmington, NM](https://nursingjobs.now/jobs/american-traveler/travel-rn-med-surg-tele-farmington-nm?utm_source=github&utm_medium=nurse-ratio-list) | American Traveler | Farmington, NM | Dec 23 |
+| **1:5** | [Travel Registered Nurse - Medical Surgical With Telemetry - Farmington, NM](https://nursingjobs.now/jobs/cross-country-healthcare/travel-registered-nurse-medical-surgical-with-telemetry-farmington-nm?utm_source=github&utm_medium=nurse-ratio-list) | Cross Country Healthcare | Farmington, NM | Dec 23 |
 | **1:6** | [Travel RN - Med/Surg - Albuquerque, NM](https://nursingjobs.now/jobs/american-traveler/travel-rn-med-surg-albuquerque-nm?utm_source=github&utm_medium=nurse-ratio-list) | American Traveler | Albuquerque, NM | Dec 22 |
 | **1:4** | [Travel RN - Telemetry - Progressive Care Unit - Albuquerque, NM](https://nursingjobs.now/jobs/american-traveler/travel-rn-telemetry-progressive-care-unit-albuquerque-nm?utm_source=github&utm_medium=nurse-ratio-list) | American Traveler | Albuquerque, NM | Dec 22 |
 | **1:1 to 1:3** | [Travel Registered Nurse - Pediatric Intensive Care Unit - Albuquerque, NM](https://nursingjobs.now/jobs/cross-country-healthcare/travel-registered-nurse-pediatric-intensive-care-unit-albuquerque-nm?utm_source=github&utm_medium=nurse-ratio-list) | Cross Country Healthcare | Albuquerque, NM | Dec 21 |
@@ -53,7 +53,7 @@ Posted by staffing agencies, for a hospital their posting may not name.
 | **1:1 to 1:4** | [NICU - RN](https://nursingjobs.now/jobs/malone-healthcare/nicu-rn?utm_source=github&utm_medium=nurse-ratio-list) | Malone Healthcare | Austin, TX and 51 more | Dec 18 |
 | **1:5** | [Travel RN - Emergency Dept - Albuquerque, NM](https://nursingjobs.now/jobs/american-traveler/travel-rn-emergency-dept-albuquerque-nm?utm_source=github&utm_medium=nurse-ratio-list) | American Traveler | Albuquerque, NM | Dec 17 |
 | **1:2** | [Travel RN - ICU - Albuquerque, NM](https://nursingjobs.now/jobs/american-traveler/travel-rn-icu-albuquerque-nm?utm_source=github&utm_medium=nurse-ratio-list) | American Traveler | Albuquerque, NM | Dec 17 |
-| **1:1 to 1:2** | [Travel RN - ICU - Farmington, NM](https://nursingjobs.now/jobs/american-traveler/travel-rn-icu-farmington-nm?utm_source=github&utm_medium=nurse-ratio-list) | American Traveler | Farmington, NM | Dec 17 |
+| **1:1** | [Travel RN - ICU - Farmington, NM](https://nursingjobs.now/jobs/american-traveler/travel-rn-icu-farmington-nm?utm_source=github&utm_medium=nurse-ratio-list) | American Traveler | Farmington, NM | Dec 17 |
 | **1:6** | [Travel RN - Med/Surg - Carlsbad, NM](https://nursingjobs.now/jobs/american-traveler/travel-rn-med-surg-carlsbad-nm?utm_source=github&utm_medium=nurse-ratio-list) | American Traveler | Carlsbad, NM | Dec 17 |
 | **1:2** | [Travel Registered Nurse - Intensive Care Unit - Albuquerque, NM](https://nursingjobs.now/jobs/cross-country-healthcare/travel-registered-nurse-intensive-care-unit-albuquerque-nm?utm_source=github&utm_medium=nurse-ratio-list) | Cross Country Healthcare | Albuquerque, NM | Dec 17 |
 | **1:6** | [Travel Registered Nurse - Medical Surgical Floor - Albuquerque, NM](https://nursingjobs.now/jobs/cross-country-healthcare/travel-registered-nurse-medical-surgical-floor-albuquerque-nm?utm_source=github&utm_medium=nurse-ratio-list) | Cross Country Healthcare | Albuquerque, NM | Dec 17 |

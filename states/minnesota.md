@@ -13,7 +13,7 @@ description: "What 18 open nursing jobs in Minnesota say about how many patients
 
 | Unit | Stated most often | Nine in ten postings within | Postings |
 |---|---|---|---:|
-| Step-down and progressive care | **1:2 to 1:3** | 1:2 to 1:4 | 3 |
+| Step-down and progressive care | **1:2** | 1:2 to 1:4 | 3 |
 | Emergency | **1:3 to 1:4** | 1:3 to 1:5 | 4 |
 
 ## Posted by hospitals
@@ -21,9 +21,9 @@ description: "What 18 open nursing jobs in Minnesota say about how many patients
 | Ratio | Job | Employer | Where | Posted |
 |---|---|---|---|---|
 | **1:4 to 1:5** | [Registered Nurse - Emergency Department](https://nursingjobs.now/jobs/fairview-health-services/registered-nurse-emergency-department?utm_source=github&utm_medium=nurse-ratio-list) | Fairview Health Services | Minneapolis, MN | Dec 16 |
-| **1:2 to 1:3** | [RN-Cardiac Intermediate Care Unit](https://nursingjobs.now/jobs/fairview-health-services/rn-cardiac-intermediate-care-unit?utm_source=github&utm_medium=nurse-ratio-list) | Fairview Health Services | Minneapolis, MN | Dec 2 |
+| **1:2** | [RN-Cardiac Intermediate Care Unit](https://nursingjobs.now/jobs/fairview-health-services/rn-cardiac-intermediate-care-unit?utm_source=github&utm_medium=nurse-ratio-list) | Fairview Health Services | Minneapolis, MN | Dec 2 |
 | **1:2 to 1:4** | [Registered Nurse (RN) - Pediatric BMT](https://nursingjobs.now/jobs/fairview-health-services/registered-nurse-rn-pediatric-bmt?utm_source=github&utm_medium=nurse-ratio-list) | Fairview Health Services | Minneapolis, MN | Nov 30 |
-| **1:2 to 1:3** | [RN-Cardiac/Respiratory IMC](https://nursingjobs.now/jobs/fairview-health-services/rn-cardiac-respiratory-imc?utm_source=github&utm_medium=nurse-ratio-list) | Fairview Health Services | Minneapolis, MN | Nov 23 |
+| **1:2** | [RN-Cardiac/Respiratory IMC](https://nursingjobs.now/jobs/fairview-health-services/rn-cardiac-respiratory-imc?utm_source=github&utm_medium=nurse-ratio-list) | Fairview Health Services | Minneapolis, MN | Nov 23 |
 | **1:1 to 1:2** | [Registered Nurse - Pediatric ICU](https://nursingjobs.now/jobs/fairview-health-services/registered-nurse-pediatric-icu?utm_source=github&utm_medium=nurse-ratio-list) | Fairview Health Services | Minneapolis, MN | Nov 18 |
 | **1:4** | [LPN or MA - Hospice - FT](https://nursingjobs.now/jobs/sanford-health/lpn-or-ma-hospice-ft?utm_source=github&utm_medium=nurse-ratio-list) | Sanford Health | Worthington, MN and 1 more | Nov 17 |
 
