@@ -24,7 +24,7 @@ description: "What 66 open nursing jobs in Ohio say about how many patients one 
 
 ## Posted by hospitals
 
-| Ratio | Job | Employer | Where | Posted |
+| Ratio | Job | Employer | Where | Posted on |
 |---|---|---|---|---|
 | **1:3** | [Experienced RN - Progressive Care Unit](https://nursingjobs.now/jobs/cleveland-clinic/experienced-rn-progressive-care-unit?utm_source=github&utm_medium=nurse-ratio-list) | Cleveland Clinic | Akron, OH | Dec 24 |
 | **1:1 to 1:3** | [RN - Registered Nurse - Medical Intensive Care Unit](https://nursingjobs.now/jobs/trinity-health/rn-registered-nurse-medical-intensive-care-unit?utm_source=github&utm_medium=nurse-ratio-list) | Trinity Health | Westerville, OH | Dec 23 |
@@ -50,7 +50,7 @@ description: "What 66 open nursing jobs in Ohio say about how many patients one 
 
 Posted by staffing agencies, for a hospital their posting may not name.
 
-| Ratio | Job | Employer | Where | Posted |
+| Ratio | Job | Employer | Where | Posted on |
 |---|---|---|---|---|
 | **1:3** | [Travel RN - Telemetry - Progressive Care Unit - Columbus, OH](https://nursingjobs.now/jobs/american-traveler/travel-rn-telemetry-progressive-care-unit-columbus-oh?utm_source=github&utm_medium=nurse-ratio-list) | American Traveler | Columbus, OH | Dec 29 |
 | **1:4** | [Travel RN ER — Columbus, OH — $2364 Est. Wkly - Columbus, OH](https://nursingjobs.now/jobs/armstaffing/travel-rn-er-columbus-oh-2364-est-wkly-columbus-oh?utm_source=github&utm_medium=nurse-ratio-list) | ARMStaffing | Columbus, OH | Dec 29 |

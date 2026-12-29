@@ -20,7 +20,7 @@ description: "What 28 open nursing jobs in Alabama say about how many patients o
 
 ## Posted by hospitals
 
-| Ratio | Job | Employer | Where | Posted |
+| Ratio | Job | Employer | Where | Posted on |
 |---|---|---|---|---|
 | **1:6** | [Licensed Practical Nurse (LPN) – Vascular](https://nursingjobs.now/jobs/lifepoint-health/licensed-practical-nurse-lpn-vascular?utm_source=github&utm_medium=nurse-ratio-list) | LifePoint Health | Florence, AL | Dec 24 |
 | **1:6** | [Licensed Practical Nurse (LPN) - Acute Care](https://nursingjobs.now/jobs/lifepoint-health/licensed-practical-nurse-lpn-acute-care?utm_source=github&utm_medium=nurse-ratio-list) | LifePoint Health | Florence, AL | Dec 23 |
@@ -30,7 +30,7 @@ description: "What 28 open nursing jobs in Alabama say about how many patients o
 
 Posted by staffing agencies, for a hospital their posting may not name.
 
-| Ratio | Job | Employer | Where | Posted |
+| Ratio | Job | Employer | Where | Posted on |
 |---|---|---|---|---|
 | **1:6** | [Travel RN - Med/Surg - Anniston, AL](https://nursingjobs.now/jobs/american-traveler/travel-rn-med-surg-anniston-al?utm_source=github&utm_medium=nurse-ratio-list) | American Traveler | Anniston, AL | Dec 28 |
 | **1:3** | [Mother Baby/Postpartum - RN](https://nursingjobs.now/jobs/malone-healthcare/mother-baby-postpartum-rn?utm_source=github&utm_medium=nurse-ratio-list) | Malone Healthcare | Arlington, TX and 27 more | Dec 28 |

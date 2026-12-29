@@ -13,7 +13,7 @@ description: "What 6 open nursing jobs in Alaska say about how many patients one
 
 Posted by staffing agencies, for a hospital their posting may not name.
 
-| Ratio | Job | Employer | Where | Posted |
+| Ratio | Job | Employer | Where | Posted on |
 |---|---|---|---|---|
 | **1:2** | [RN, L&D](https://nursingjobs.now/jobs/pulse-healthcare-services/rn-l-d?utm_source=github&utm_medium=nurse-ratio-list) | Pulse Healthcare Services | Lake Charles, LA and 70 more | Dec 28 |
 | **1:3** | [Travel Registered Nurse - Intensive Care Unit - Ketchikan, AK](https://nursingjobs.now/jobs/cross-country-healthcare/travel-registered-nurse-intensive-care-unit-ketchikan-ak?utm_source=github&utm_medium=nurse-ratio-list) | Cross Country Healthcare | Ketchikan, AK | Dec 23 |

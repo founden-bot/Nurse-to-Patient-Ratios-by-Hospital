@@ -23,7 +23,7 @@ description: "What 56 open nursing jobs in Wisconsin say about how many patients
 
 ## Posted by hospitals
 
-| Ratio | Job | Employer | Where | Posted |
+| Ratio | Job | Employer | Where | Posted on |
 |---|---|---|---|---|
 | **1:1 to 1:3** | [Registered Nurse - Stepdown / Critical Care](https://nursingjobs.now/jobs/ssm-health/registered-nurse-stepdown-critical-care?utm_source=github&utm_medium=nurse-ratio-list) | SSM Health | Fond du Lac, WI and 5 more | Dec 28 |
 
@@ -31,7 +31,7 @@ description: "What 56 open nursing jobs in Wisconsin say about how many patients
 
 Posted by staffing agencies, for a hospital their posting may not name.
 
-| Ratio | Job | Employer | Where | Posted |
+| Ratio | Job | Employer | Where | Posted on |
 |---|---|---|---|---|
 | **1:2** | [Travel RN - ICU - Grafton, WI](https://nursingjobs.now/jobs/american-traveler/travel-rn-icu-grafton-wi?utm_source=github&utm_medium=nurse-ratio-list) | American Traveler | Grafton, WI | Dec 28 |
 | **1:1 to 1:3** | [Travel RN - Neonatal ICU - Milwaukee, WI](https://nursingjobs.now/jobs/american-traveler/travel-rn-neonatal-icu-milwaukee-wi?utm_source=github&utm_medium=nurse-ratio-list) | American Traveler | Milwaukee, WI | Dec 28 |

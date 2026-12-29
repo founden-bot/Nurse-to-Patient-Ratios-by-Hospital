@@ -22,7 +22,7 @@ description: "What 42 open nursing jobs in New Mexico say about how many patient
 
 ## Posted by hospitals
 
-| Ratio | Job | Employer | Where | Posted |
+| Ratio | Job | Employer | Where | Posted on |
 |---|---|---|---|---|
 | **1:5 to 1:6** | [Registered Nurse (RN), Telemetry](https://nursingjobs.now/jobs/lifepoint-health/registered-nurse-rn-telemetry?utm_source=github&utm_medium=nurse-ratio-list) | LifePoint Health | Wilson, NC and 2 more | Dec 16 |
 | **1:6** | [Registered Nurse (RN) Med/Surg](https://nursingjobs.now/jobs/lifepoint-health/registered-nurse-rn-med-surg?utm_source=github&utm_medium=nurse-ratio-list) | LifePoint Health | Clyde, NC and 4 more | Dec 10 |
@@ -33,7 +33,7 @@ description: "What 42 open nursing jobs in New Mexico say about how many patient
 
 Posted by staffing agencies, for a hospital their posting may not name.
 
-| Ratio | Job | Employer | Where | Posted |
+| Ratio | Job | Employer | Where | Posted on |
 |---|---|---|---|---|
 | **1:6** | [Travel RN MedSurg — Roswell, NM — $1943 Est. Wkly - Roswell, NM](https://nursingjobs.now/jobs/armstaffing/travel-rn-medsurg-roswell-nm-1943-est-wkly-roswell-nm?utm_source=github&utm_medium=nurse-ratio-list) | ARMStaffing | Roswell, NM | Dec 29 |
 | **1:6** | [Licensed Practical Nurse, Med/Surg](https://nursingjobs.now/jobs/pulse-healthcare-services/licensed-practical-nurse-med-surg?utm_source=github&utm_medium=nurse-ratio-list) | Pulse Healthcare Services | Roswell, NM and 1 more | Dec 29 |

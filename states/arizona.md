@@ -25,7 +25,7 @@ description: "What 74 open nursing jobs in Arizona say about how many patients o
 
 ## Posted by hospitals
 
-| Ratio | Job | Employer | Where | Posted |
+| Ratio | Job | Employer | Where | Posted on |
 |---|---|---|---|---|
 | **1:4** | [Registered Nurse (RN) - Main ED Days - Tucson, AZ](https://nursingjobs.now/jobs/tucson-medical-center/registered-nurse-rn-main-ed-days-tucson-az?utm_source=github&utm_medium=nurse-ratio-list) | Tucson Medical Center | Tucson, AZ | Dec 23 |
 | **1:5** | [Registered Nurse RN PCU Surgical Oncology](https://nursingjobs.now/jobs/banner-health/registered-nurse-rn-pcu-surgical-oncology?utm_source=github&utm_medium=nurse-ratio-list) | Banner Health | Sun City West, AZ | Dec 18 |
@@ -44,7 +44,7 @@ description: "What 74 open nursing jobs in Arizona say about how many patients o
 
 Posted by staffing agencies, for a hospital their posting may not name.
 
-| Ratio | Job | Employer | Where | Posted |
+| Ratio | Job | Employer | Where | Posted on |
 |---|---|---|---|---|
 | **1:1 to 1:2** | [Travel RN - ICU - Prescott, AZ](https://nursingjobs.now/jobs/american-traveler/travel-rn-icu-prescott-az?utm_source=github&utm_medium=nurse-ratio-list) | American Traveler | Prescott, AZ | Dec 29 |
 | **1:4** | [Travel RN - Telemetry - ER - Hold - Gilbert, AZ](https://nursingjobs.now/jobs/american-traveler/travel-rn-telemetry-er-hold-gilbert-az?utm_source=github&utm_medium=nurse-ratio-list) | American Traveler | Gilbert, AZ | Dec 29 |

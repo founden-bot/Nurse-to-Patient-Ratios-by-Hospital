@@ -24,7 +24,7 @@ description: "What 76 open nursing jobs in Georgia say about how many patients o
 
 ## Posted by hospitals
 
-| Ratio | Job | Employer | Where | Posted |
+| Ratio | Job | Employer | Where | Posted on |
 |---|---|---|---|---|
 | **1:4** | [Registered Nurse (RN) - General Surgery/Trauma Step Down - PRN](https://nursingjobs.now/jobs/advocate-health/registered-nurse-rn-general-surgery-trauma-step-down-prn?utm_source=github&utm_medium=nurse-ratio-list) | Advocate Health | Rome, GA | Dec 22 |
 | **1:3** | [Cardiothoracic and Vascular Surgery / Step-Down Unit/ Nurse Educator](https://nursingjobs.now/jobs/emory-healthcare/cardiothoracic-and-vascular-surgery-step-down-unit-nurse-educator?utm_source=github&utm_medium=nurse-ratio-list) | Emory Healthcare | Atlanta, GA | Dec 17 |
@@ -51,7 +51,7 @@ description: "What 76 open nursing jobs in Georgia say about how many patients o
 
 Posted by staffing agencies, for a hospital their posting may not name.
 
-| Ratio | Job | Employer | Where | Posted |
+| Ratio | Job | Employer | Where | Posted on |
 |---|---|---|---|---|
 | **1:6 to 1:7** | [Travel RN - Med/Surg Tele - Statesboro, GA](https://nursingjobs.now/jobs/american-traveler/travel-rn-med-surg-tele-statesboro-ga?utm_source=github&utm_medium=nurse-ratio-list) | American Traveler | Statesboro, GA | Dec 29 |
 | **1:6** | [Travel RN - Med/Surg - Albany, GA](https://nursingjobs.now/jobs/american-traveler/travel-rn-med-surg-albany-ga?utm_source=github&utm_medium=nurse-ratio-list) | American Traveler | Albany, GA | Dec 28 |

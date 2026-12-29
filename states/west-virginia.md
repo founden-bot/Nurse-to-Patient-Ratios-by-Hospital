@@ -23,7 +23,7 @@ description: "What 51 open nursing jobs in West Virginia say about how many pati
 
 Posted by staffing agencies, for a hospital their posting may not name.
 
-| Ratio | Job | Employer | Where | Posted |
+| Ratio | Job | Employer | Where | Posted on |
 |---|---|---|---|---|
 | **1:4 to 1:6** | [RN, Float Pool](https://nursingjobs.now/jobs/pulse-healthcare-services/rn-float-pool?utm_source=github&utm_medium=nurse-ratio-list) | Pulse Healthcare Services | Colorado Springs, CO and 32 more | Dec 28 |
 | **1:5 to 1:6** | [Travel RN MedSurg — Parkersburg, WV — $2249 Est. Wkly - Parkersburg, WV](https://nursingjobs.now/jobs/armstaffing/travel-rn-medsurg-parkersburg-wv-2249-est-wkly-parkersburg-wv?utm_source=github&utm_medium=nurse-ratio-list) | ARMStaffing | Parkersburg, WV | Dec 27 |

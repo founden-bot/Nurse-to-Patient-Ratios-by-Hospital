@@ -19,7 +19,7 @@ description: "What 26 open nursing jobs in New Hampshire say about how many pati
 
 ## Posted by hospitals
 
-| Ratio | Job | Employer | Where | Posted |
+| Ratio | Job | Employer | Where | Posted on |
 |---|---|---|---|---|
 | **1:4** | [Clinical Nurse Manager- Cardiac Intermediate Care Unit- Full Time- Days](https://nursingjobs.now/jobs/solutionhealth/clinical-nurse-manager-cardiac-intermediate-care-unit-full-time-days?utm_source=github&utm_medium=nurse-ratio-list) | SolutionHealth | Manchester, NH | Dec 18 |
 | **1:4** | [Graduate Nurse - CICU - Full Time (January 2027 Cohort)](https://nursingjobs.now/jobs/solutionhealth/graduate-nurse-cicu-full-time-january-2027-cohort?utm_source=github&utm_medium=nurse-ratio-list) | SolutionHealth | NH | Dec 15 |
@@ -35,7 +35,7 @@ description: "What 26 open nursing jobs in New Hampshire say about how many pati
 
 Posted by staffing agencies, for a hospital their posting may not name.
 
-| Ratio | Job | Employer | Where | Posted |
+| Ratio | Job | Employer | Where | Posted on |
 |---|---|---|---|---|
 | **1:3** | [RN, PCU](https://nursingjobs.now/jobs/pulse-healthcare-services/rn-pcu?utm_source=github&utm_medium=nurse-ratio-list) | Pulse Healthcare Services | Columbus, OH and 44 more | Dec 29 |
 | **1:3** | [Travel RN - Telemetry - Stepdown - Lebanon, NH](https://nursingjobs.now/jobs/american-traveler/travel-rn-telemetry-stepdown-lebanon-nh?utm_source=github&utm_medium=nurse-ratio-list) | American Traveler | Lebanon, NH | Dec 28 |

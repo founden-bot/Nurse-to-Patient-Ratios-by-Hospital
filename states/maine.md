@@ -22,7 +22,7 @@ description: "What 24 open nursing jobs in Maine say about how many patients one
 
 Posted by staffing agencies, for a hospital their posting may not name.
 
-| Ratio | Job | Employer | Where | Posted |
+| Ratio | Job | Employer | Where | Posted on |
 |---|---|---|---|---|
 | **1:5** | [Travel RN - Med/Surg - Rockport, ME](https://nursingjobs.now/jobs/american-traveler/travel-rn-med-surg-rockport-me?utm_source=github&utm_medium=nurse-ratio-list) | American Traveler | Rockport, ME | Dec 24 |
 | **1:2** | [Travel RN ICU — Biddeford, ME — $2278 Est. Wkly - Biddeford, ME](https://nursingjobs.now/jobs/armstaffing/travel-rn-icu-biddeford-me-2278-est-wkly-biddeford-me?utm_source=github&utm_medium=nurse-ratio-list) | ARMStaffing | Biddeford, ME | Dec 24 |

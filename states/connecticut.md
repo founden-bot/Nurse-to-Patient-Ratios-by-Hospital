@@ -24,7 +24,7 @@ description: "What 27 open nursing jobs in Connecticut say about how many patien
 
 Posted by staffing agencies, for a hospital their posting may not name.
 
-| Ratio | Job | Employer | Where | Posted |
+| Ratio | Job | Employer | Where | Posted on |
 |---|---|---|---|---|
 | **1:2** | [Travel RN - Cardiothoracic ICU - New Haven, CT](https://nursingjobs.now/jobs/american-traveler/travel-rn-cardiothoracic-icu-new-haven-ct?utm_source=github&utm_medium=nurse-ratio-list) | American Traveler | New Haven, CT | Dec 29 |
 | **1:3** | [Travel RN - Surgical ICU - New Haven, CT](https://nursingjobs.now/jobs/american-traveler/travel-rn-surgical-icu-new-haven-ct?utm_source=github&utm_medium=nurse-ratio-list) | American Traveler | New Haven, CT | Dec 29 |

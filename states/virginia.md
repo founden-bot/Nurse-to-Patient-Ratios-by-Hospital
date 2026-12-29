@@ -26,7 +26,7 @@ description: "What 117 open nursing jobs in Virginia say about how many patients
 
 ## Posted by hospitals
 
-| Ratio | Job | Employer | Where | Posted |
+| Ratio | Job | Employer | Where | Posted on |
 |---|---|---|---|---|
 | **1:4** | [Registered Nurse (RN) - Acute Care - Days](https://nursingjobs.now/jobs/vcu-health/registered-nurse-rn-acute-care-days?utm_source=github&utm_medium=nurse-ratio-list) | VCU Health | South Hill, VA and 1 more | Dec 23 |
 | **1:1** | [Registered Nurse (RN), Operating Room](https://nursingjobs.now/jobs/lifepoint-health/registered-nurse-rn-operating-room?utm_source=github&utm_medium=nurse-ratio-list) | LifePoint Health | Wilson, NC and 4 more | Dec 19 |
@@ -56,7 +56,7 @@ description: "What 117 open nursing jobs in Virginia say about how many patients
 
 Posted by staffing agencies, for a hospital their posting may not name.
 
-| Ratio | Job | Employer | Where | Posted |
+| Ratio | Job | Employer | Where | Posted on |
 |---|---|---|---|---|
 | **1:4 to 1:5** | [Travel RN Pediatric — Richmond, VA — $1889 Est. Wkly - Richmond, VA](https://nursingjobs.now/jobs/armstaffing/travel-rn-pediatric-richmond-va-1889-est-wkly-richmond-va?utm_source=github&utm_medium=nurse-ratio-list) | ARMStaffing | Richmond, VA | Dec 29 |
 | **1:3** | [RN, PCU](https://nursingjobs.now/jobs/pulse-healthcare-services/rn-pcu?utm_source=github&utm_medium=nurse-ratio-list) | Pulse Healthcare Services | Columbus, OH and 44 more | Dec 29 |

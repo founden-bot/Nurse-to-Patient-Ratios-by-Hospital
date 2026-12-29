@@ -13,7 +13,7 @@ description: "What 5 open nursing jobs in Mississippi say about how many patient
 
 Posted by staffing agencies, for a hospital their posting may not name.
 
-| Ratio | Job | Employer | Where | Posted |
+| Ratio | Job | Employer | Where | Posted on |
 |---|---|---|---|---|
 | **1:6** | [Licensed Practical Nurse, Med/Surg](https://nursingjobs.now/jobs/pulse-healthcare-services/licensed-practical-nurse-med-surg?utm_source=github&utm_medium=nurse-ratio-list) | Pulse Healthcare Services | Roswell, NM and 1 more | Dec 29 |
 | **1:3** | [RN, PCU](https://nursingjobs.now/jobs/pulse-healthcare-services/rn-pcu?utm_source=github&utm_medium=nurse-ratio-list) | Pulse Healthcare Services | Columbus, OH and 44 more | Dec 29 |

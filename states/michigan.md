@@ -21,7 +21,7 @@ description: "What 19 open nursing jobs in Michigan say about how many patients 
 
 ## Posted by hospitals
 
-| Ratio | Job | Employer | Where | Posted |
+| Ratio | Job | Employer | Where | Posted on |
 |---|---|---|---|---|
 | **1:5** | [Registered Nurse - Med Surg Oncology](https://nursingjobs.now/jobs/henry-ford-health/registered-nurse-med-surg-oncology?utm_source=github&utm_medium=nurse-ratio-list) | Henry Ford Health | Southfield, MI | Dec 21 |
 | **1:4** | [Registered Nurse - Trauma Surgery](https://nursingjobs.now/jobs/henry-ford-health/registered-nurse-trauma-surgery?utm_source=github&utm_medium=nurse-ratio-list) | Henry Ford Health | Detroit, MI | Dec 18 |
@@ -33,7 +33,7 @@ description: "What 19 open nursing jobs in Michigan say about how many patients 
 
 Posted by staffing agencies, for a hospital their posting may not name.
 
-| Ratio | Job | Employer | Where | Posted |
+| Ratio | Job | Employer | Where | Posted on |
 |---|---|---|---|---|
 | **1:3** | [RN, PCU](https://nursingjobs.now/jobs/pulse-healthcare-services/rn-pcu?utm_source=github&utm_medium=nurse-ratio-list) | Pulse Healthcare Services | Columbus, OH and 44 more | Dec 29 |
 | **1:4 to 1:8** | [Travel RN - Med/Surg - Ishpeming, MI](https://nursingjobs.now/jobs/american-traveler/travel-rn-med-surg-ishpeming-mi?utm_source=github&utm_medium=nurse-ratio-list) | American Traveler | Ishpeming, MI | Dec 28 |

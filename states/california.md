@@ -27,7 +27,7 @@ description: "What 179 open nursing jobs in California say about how many patien
 
 ## Posted by hospitals
 
-| Ratio | Job | Employer | Where | Posted |
+| Ratio | Job | Employer | Where | Posted on |
 |---|---|---|---|---|
 | **1:4 to 1:5** | [Clinical Nurse I: Medical-8th Floor (Oncology)](https://nursingjobs.now/jobs/hoag/clinical-nurse-i-medical-8th-floor-oncology?utm_source=github&utm_medium=nurse-ratio-list) | Hoag | Newport Beach, CA | Dec 23 |
 | **1:2** | [Registered Nurse II – ICU Medical/Respiratory, Full-time, 7PM-7AM Night Shift](https://nursingjobs.now/jobs/cedars-sinai/registered-nurse-ii-icu-medical-respiratory-full-time-7pm-7am-night-shift?utm_source=github&utm_medium=nurse-ratio-list) | Cedars-Sinai | Marina del Rey, CA | Dec 11 |
@@ -37,7 +37,7 @@ description: "What 179 open nursing jobs in California say about how many patien
 
 Posted by staffing agencies, for a hospital their posting may not name.
 
-| Ratio | Job | Employer | Where | Posted |
+| Ratio | Job | Employer | Where | Posted on |
 |---|---|---|---|---|
 | **1:4** | [Travel RN - Emergency Dept - Tracy, CA](https://nursingjobs.now/jobs/american-traveler/travel-rn-emergency-dept-tracy-ca?utm_source=github&utm_medium=nurse-ratio-list) | American Traveler | Tracy, CA | Dec 29 |
 | **1:1 to 1:2** | [Travel RN - ICU - Merced, CA](https://nursingjobs.now/jobs/american-traveler/travel-rn-icu-merced-ca?utm_source=github&utm_medium=nurse-ratio-list) | American Traveler | Merced, CA | Dec 28 |

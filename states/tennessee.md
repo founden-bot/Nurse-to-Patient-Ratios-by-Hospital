@@ -23,7 +23,7 @@ description: "What 83 open nursing jobs in Tennessee say about how many patients
 
 ## Posted by hospitals
 
-| Ratio | Job | Employer | Where | Posted |
+| Ratio | Job | Employer | Where | Posted on |
 |---|---|---|---|---|
 | **1:5 to 1:6** | [Assistant Nurse Manager, Acute Care of the Elderly Nights - VUH](https://nursingjobs.now/jobs/vanderbilt-university-medical-center/assistant-nurse-manager-acute-care-of-the-elderly-nights-vuh?utm_source=github&utm_medium=nurse-ratio-list) | Vanderbilt University Medical Center | Nashville, TN | Dec 28 |
 | **1:5 to 1:6** | [Assistant Nurse Manager (CSL), Medical Surgical (6RW), Nights - VUH](https://nursingjobs.now/jobs/vanderbilt-university-medical-center/assistant-nurse-manager-csl-medical-surgical-6rw-nights-vuh?utm_source=github&utm_medium=nurse-ratio-list) | Vanderbilt University Medical Center | Nashville, TN | Dec 28 |
@@ -46,7 +46,7 @@ description: "What 83 open nursing jobs in Tennessee say about how many patients
 
 Posted by staffing agencies, for a hospital their posting may not name.
 
-| Ratio | Job | Employer | Where | Posted |
+| Ratio | Job | Employer | Where | Posted on |
 |---|---|---|---|---|
 | **1:3** | [RN, PCU](https://nursingjobs.now/jobs/pulse-healthcare-services/rn-pcu?utm_source=github&utm_medium=nurse-ratio-list) | Pulse Healthcare Services | Columbus, OH and 44 more | Dec 29 |
 | **1:3** | [Travel RN - ICU - Nashville, TN](https://nursingjobs.now/jobs/american-traveler/travel-rn-icu-nashville-tn?utm_source=github&utm_medium=nurse-ratio-list) | American Traveler | Nashville, TN | Dec 28 |

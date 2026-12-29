@@ -20,7 +20,7 @@ description: "What 9 open nursing jobs in Vermont say about how many patients on
 
 Posted by staffing agencies, for a hospital their posting may not name.
 
-| Ratio | Job | Employer | Where | Posted |
+| Ratio | Job | Employer | Where | Posted on |
 |---|---|---|---|---|
 | **1:4** | [Travel RN - Emergency Dept - Middlebury, VT](https://nursingjobs.now/jobs/american-traveler/travel-rn-emergency-dept-middlebury-vt?utm_source=github&utm_medium=nurse-ratio-list) | American Traveler | Middlebury, VT | Dec 28 |
 | **1:5** | [RN, House Supervisor](https://nursingjobs.now/jobs/pulse-healthcare-services/rn-house-supervisor?utm_source=github&utm_medium=nurse-ratio-list) | Pulse Healthcare Services | Missoula, MT and 5 more | Dec 28 |

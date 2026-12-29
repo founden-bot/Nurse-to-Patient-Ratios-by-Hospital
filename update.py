@@ -102,7 +102,7 @@ def main():
     units_of = lambda j: ", ".join(SHORT[u] for u, _, _ in UNITS if u in j["units"])
 
     def rows(some):
-        out = ["| Ratio | Job | Employer | Where | Posted |", "|---|---|---|---|---|"]
+        out = ["| Ratio | Job | Employer | Where | Posted on |", "|---|---|---|---|---|"]
         for j in some:
             out.append(f"| **{ratio(j['patients_low'], j['patients_high'])}** | [{text(j['title'])}]({link(j['url'])}) | {text(j['employer'])} | {text(j['place'])} | {day(j['posted'], False)} |")
         return out

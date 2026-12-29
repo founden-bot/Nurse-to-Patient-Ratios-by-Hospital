@@ -23,7 +23,7 @@ description: "What 33 open nursing jobs in Kentucky say about how many patients 
 
 Posted by staffing agencies, for a hospital their posting may not name.
 
-| Ratio | Job | Employer | Where | Posted |
+| Ratio | Job | Employer | Where | Posted on |
 |---|---|---|---|---|
 | **1:6** | [Travel RN - Med/Surg - Mayfield, KY](https://nursingjobs.now/jobs/american-traveler/travel-rn-med-surg-mayfield-ky?utm_source=github&utm_medium=nurse-ratio-list) | American Traveler | Mayfield, KY | Dec 28 |
 | **1:5** | [Travel Registered Nurse - Progressive Care Unit - Louisville, KY](https://nursingjobs.now/jobs/cross-country-healthcare/travel-registered-nurse-progressive-care-unit-louisville-ky?utm_source=github&utm_medium=nurse-ratio-list) | Cross Country Healthcare | Louisville, KY | Dec 28 |

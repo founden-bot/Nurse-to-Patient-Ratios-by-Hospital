@@ -21,7 +21,7 @@ description: "What 29 open nursing jobs in New York say about how many patients 
 
 ## Posted by hospitals
 
-| Ratio | Job | Employer | Where | Posted |
+| Ratio | Job | Employer | Where | Posted on |
 |---|---|---|---|---|
 | **1:2** | [Registered Nurse - PACU ST. PETER'S HOSPITAL](https://nursingjobs.now/jobs/trinity-health/registered-nurse-pacu-st-peter-s-hospital?utm_source=github&utm_medium=nurse-ratio-list) | Trinity Health | Albany, NY | Dec 28 |
 | **1:4 to 1:6** | [Clinical Nurse ,  Float Pool](https://nursingjobs.now/jobs/memorial-sloan-kettering/clinical-nurse-float-pool?utm_source=github&utm_medium=nurse-ratio-list) | Memorial Sloan Kettering Cancer Center | New York, NY | Dec 9 |
@@ -30,7 +30,7 @@ description: "What 29 open nursing jobs in New York say about how many patients 
 
 Posted by staffing agencies, for a hospital their posting may not name.
 
-| Ratio | Job | Employer | Where | Posted |
+| Ratio | Job | Employer | Where | Posted on |
 |---|---|---|---|---|
 | **1:4** | [Travel RN - Med/Surg Tele - Plattsburgh, NY](https://nursingjobs.now/jobs/american-traveler/travel-rn-med-surg-tele-plattsburgh-ny?utm_source=github&utm_medium=nurse-ratio-list) | American Traveler | Plattsburgh, NY | Dec 28 |
 | **1:4 to 1:5** | [RN: Telemetry](https://nursingjobs.now/jobs/atlas-medstaff/rn-telemetry?utm_source=github&utm_medium=nurse-ratio-list) | Atlas MedStaff | New Haven, CT and 292 more | Dec 28 |

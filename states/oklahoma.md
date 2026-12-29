@@ -19,7 +19,7 @@ description: "What 22 open nursing jobs in Oklahoma say about how many patients 
 
 ## Posted by hospitals
 
-| Ratio | Job | Employer | Where | Posted |
+| Ratio | Job | Employer | Where | Posted on |
 |---|---|---|---|---|
 | **1:3 to 1:4** | [Registered Nurse - Cardiac Stepdown](https://nursingjobs.now/jobs/ssm-health/registered-nurse-cardiac-stepdown?utm_source=github&utm_medium=nurse-ratio-list) | SSM Health | Oklahoma City, OK and 1 more | Dec 18 |
 
@@ -27,7 +27,7 @@ description: "What 22 open nursing jobs in Oklahoma say about how many patients 
 
 Posted by staffing agencies, for a hospital their posting may not name.
 
-| Ratio | Job | Employer | Where | Posted |
+| Ratio | Job | Employer | Where | Posted on |
 |---|---|---|---|---|
 | **1:2** | [Travel RN ICU — Tulsa, OK — $2303 Est. Wkly - Tulsa, OK](https://nursingjobs.now/jobs/armstaffing/travel-rn-icu-tulsa-ok-2303-est-wkly-tulsa-ok?utm_source=github&utm_medium=nurse-ratio-list) | ARMStaffing | Tulsa, OK | Dec 28 |
 | **1:5** | [Travel Registered Nurse - Medical Surgical Floor - Lawton, OK](https://nursingjobs.now/jobs/cross-country-healthcare/travel-registered-nurse-medical-surgical-floor-lawton-ok?utm_source=github&utm_medium=nurse-ratio-list) | Cross Country Healthcare | Lawton, OK | Dec 28 |

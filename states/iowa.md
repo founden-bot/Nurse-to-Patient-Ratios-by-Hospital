@@ -21,7 +21,7 @@ description: "What 24 open nursing jobs in Iowa say about how many patients one 
 
 ## Posted by hospitals
 
-| Ratio | Job | Employer | Where | Posted |
+| Ratio | Job | Employer | Where | Posted on |
 |---|---|---|---|---|
 | **1:1** | [Registered Nurse (RN), Operating Room](https://nursingjobs.now/jobs/lifepoint-health/registered-nurse-rn-operating-room?utm_source=github&utm_medium=nurse-ratio-list) | LifePoint Health | Wilson, NC and 4 more | Dec 19 |
 | **1:2** | [Registered Nurse (RN) ICU PRN](https://nursingjobs.now/jobs/lifepoint-health/registered-nurse-rn-icu-prn?utm_source=github&utm_medium=nurse-ratio-list) | LifePoint Health | Danville, VA and 5 more | Dec 7 |
@@ -32,7 +32,7 @@ description: "What 24 open nursing jobs in Iowa say about how many patients one 
 
 Posted by staffing agencies, for a hospital their posting may not name.
 
-| Ratio | Job | Employer | Where | Posted |
+| Ratio | Job | Employer | Where | Posted on |
 |---|---|---|---|---|
 | **1:4 to 1:5** | [RN: Telemetry](https://nursingjobs.now/jobs/atlas-medstaff/rn-telemetry?utm_source=github&utm_medium=nurse-ratio-list) | Atlas MedStaff | New Haven, CT and 292 more | Dec 28 |
 | **1:7** | [Med Surg/Tele - RN](https://nursingjobs.now/jobs/malone-healthcare/med-surg-tele-rn?utm_source=github&utm_medium=nurse-ratio-list) | Malone Healthcare | Chesapeake, VA and 104 more | Dec 28 |

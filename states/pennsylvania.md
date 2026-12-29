@@ -22,7 +22,7 @@ description: "What 53 open nursing jobs in Pennsylvania say about how many patie
 
 ## Posted by hospitals
 
-| Ratio | Job | Employer | Where | Posted |
+| Ratio | Job | Employer | Where | Posted on |
 |---|---|---|---|---|
 | **1:3 to 1:4** | [RN PCU, Forbes Hospital - Monroeville, PA](https://nursingjobs.now/jobs/allegheny-health-network/rn-pcu-forbes-hospital-monroeville-pa?utm_source=github&utm_medium=nurse-ratio-list) | Allegheny Health Network | Monroeville, PA | Dec 14 |
 | **1:2 to 1:3** | [RN Registered Nurse - Heart & Vascular Progressive Care](https://nursingjobs.now/jobs/penn-state-health/rn-registered-nurse-heart-vascular-progressive-care?utm_source=github&utm_medium=nurse-ratio-list) | Penn State Health | Hershey, PA | Dec 8 |
@@ -34,7 +34,7 @@ description: "What 53 open nursing jobs in Pennsylvania say about how many patie
 
 Posted by staffing agencies, for a hospital their posting may not name.
 
-| Ratio | Job | Employer | Where | Posted |
+| Ratio | Job | Employer | Where | Posted on |
 |---|---|---|---|---|
 | **1:3** | [RN, PCU](https://nursingjobs.now/jobs/pulse-healthcare-services/rn-pcu?utm_source=github&utm_medium=nurse-ratio-list) | Pulse Healthcare Services | Columbus, OH and 44 more | Dec 29 |
 | **1:4 to 1:5** | [RN: Telemetry](https://nursingjobs.now/jobs/atlas-medstaff/rn-telemetry?utm_source=github&utm_medium=nurse-ratio-list) | Atlas MedStaff | New Haven, CT and 292 more | Dec 28 |

@@ -23,7 +23,7 @@ description: "What 33 open nursing jobs in Nebraska say about how many patients 
 
 Posted by staffing agencies, for a hospital their posting may not name.
 
-| Ratio | Job | Employer | Where | Posted |
+| Ratio | Job | Employer | Where | Posted on |
 |---|---|---|---|---|
 | **1:1 to 1:2** | [Travel RN - ICU - Omaha, NE](https://nursingjobs.now/jobs/american-traveler/travel-rn-icu-omaha-ne?utm_source=github&utm_medium=nurse-ratio-list) | American Traveler | Omaha, NE | Dec 28 |
 | **1:2** | [Travel Registered Nurse - Intensive Care Unit - Lincoln, NE](https://nursingjobs.now/jobs/cross-country-healthcare/travel-registered-nurse-intensive-care-unit-lincoln-ne?utm_source=github&utm_medium=nurse-ratio-list) | Cross Country Healthcare | Lincoln, NE | Dec 28 |

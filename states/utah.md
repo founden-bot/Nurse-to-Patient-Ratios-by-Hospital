@@ -19,7 +19,7 @@ description: "What 17 open nursing jobs in Utah say about how many patients one 
 
 ## Posted by hospitals
 
-| Ratio | Job | Employer | Where | Posted |
+| Ratio | Job | Employer | Where | Posted on |
 |---|---|---|---|---|
 | **1:5 to 1:6** | [Registered Nurse Medical Surgical](https://nursingjobs.now/jobs/commonspirit-health/registered-nurse-medical-surgical?utm_source=github&utm_medium=nurse-ratio-list) | CommonSpirit Health | West Valley City, UT and 1 more | Dec 16 |
 | **1:5** | [Registered Nurse Telemetry](https://nursingjobs.now/jobs/commonspirit-health/registered-nurse-telemetry?utm_source=github&utm_medium=nurse-ratio-list) | CommonSpirit Health | West Valley City, UT | Dec 1 |
@@ -28,7 +28,7 @@ description: "What 17 open nursing jobs in Utah say about how many patients one 
 
 Posted by staffing agencies, for a hospital their posting may not name.
 
-| Ratio | Job | Employer | Where | Posted |
+| Ratio | Job | Employer | Where | Posted on |
 |---|---|---|---|---|
 | **1:4** | [Travel RN - Emergency Dept - Salt Lake City, UT](https://nursingjobs.now/jobs/american-traveler/travel-rn-emergency-dept-salt-lake-city-ut?utm_source=github&utm_medium=nurse-ratio-list) | American Traveler | Salt Lake City, UT | Dec 28 |
 | **1:1** | [Travel RN - Labor & Delivery - Salt Lake City, UT](https://nursingjobs.now/jobs/american-traveler/travel-rn-labor-delivery-salt-lake-city-ut?utm_source=github&utm_medium=nurse-ratio-list) | American Traveler | Salt Lake City, UT | Dec 28 |

@@ -20,7 +20,7 @@ description: "What 22 open nursing jobs in North Dakota say about how many patie
 
 ## Posted by hospitals
 
-| Ratio | Job | Employer | Where | Posted |
+| Ratio | Job | Employer | Where | Posted on |
 |---|---|---|---|---|
 | **1:4 to 1:5** | [Registered Nurse - RN - Trauma Med Surg](https://nursingjobs.now/jobs/sanford-health/registered-nurse-rn-trauma-med-surg?utm_source=github&utm_medium=nurse-ratio-list) | Sanford Health | Fargo, ND | Dec 21 |
 
@@ -28,7 +28,7 @@ description: "What 22 open nursing jobs in North Dakota say about how many patie
 
 Posted by staffing agencies, for a hospital their posting may not name.
 
-| Ratio | Job | Employer | Where | Posted |
+| Ratio | Job | Employer | Where | Posted on |
 |---|---|---|---|---|
 | **1:1 to 1:2** | [Travel Registered Nurse - Labor And Delivery Department - Dickinson, ND](https://nursingjobs.now/jobs/cross-country-healthcare/travel-registered-nurse-labor-and-delivery-department-dickinson-nd?utm_source=github&utm_medium=nurse-ratio-list) | Cross Country Healthcare | Dickinson, ND | Dec 28 |
 | **1:3 to 1:6** | [Travel Registered Nurse - Telemetry - Valley City, ND](https://nursingjobs.now/jobs/cross-country-healthcare/travel-registered-nurse-telemetry-valley-city-nd?utm_source=github&utm_medium=nurse-ratio-list) | Cross Country Healthcare | Valley City, ND | Dec 26 |

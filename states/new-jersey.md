@@ -24,7 +24,7 @@ description: "What 31 open nursing jobs in New Jersey say about how many patient
 
 Posted by staffing agencies, for a hospital their posting may not name.
 
-| Ratio | Job | Employer | Where | Posted |
+| Ratio | Job | Employer | Where | Posted on |
 |---|---|---|---|---|
 | **1:6** | [Travel RN Pediatric ER — New Brunswick, NJ — $2295 Est. Wkly - New Brunswick, NJ](https://nursingjobs.now/jobs/armstaffing/travel-rn-pediatric-er-new-brunswick-nj-2295-est-wkly-new-brunswick-nj?utm_source=github&utm_medium=nurse-ratio-list) | ARMStaffing | New Brunswick, NJ | Dec 28 |
 | **1:3** | [Mother Baby/Postpartum - RN](https://nursingjobs.now/jobs/malone-healthcare/mother-baby-postpartum-rn?utm_source=github&utm_medium=nurse-ratio-list) | Malone Healthcare | Arlington, TX and 27 more | Dec 28 |

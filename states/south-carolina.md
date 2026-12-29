@@ -22,7 +22,7 @@ description: "What 78 open nursing jobs in South Carolina say about how many pat
 
 ## Posted by hospitals
 
-| Ratio | Job | Employer | Where | Posted |
+| Ratio | Job | Employer | Where | Posted on |
 |---|---|---|---|---|
 | **1:4** | [PRN-RN Tier 1- Emergency Department- Pelham Medical Center](https://nursingjobs.now/jobs/spartanburg-regional-healthcare-system/prn-rn-tier-1-emergency-department-pelham-medical-center?utm_source=github&utm_medium=nurse-ratio-list) | Spartanburg Regional Healthcare System | Greer, SC | Dec 28 |
 | **1:4** | [PRN-RN Tier 2- Emergency Department- Pelham Medical Center](https://nursingjobs.now/jobs/spartanburg-regional-healthcare-system/prn-rn-tier-2-emergency-department-pelham-medical-center?utm_source=github&utm_medium=nurse-ratio-list) | Spartanburg Regional Healthcare System | Greer, SC | Dec 28 |
@@ -68,7 +68,7 @@ description: "What 78 open nursing jobs in South Carolina say about how many pat
 
 Posted by staffing agencies, for a hospital their posting may not name.
 
-| Ratio | Job | Employer | Where | Posted |
+| Ratio | Job | Employer | Where | Posted on |
 |---|---|---|---|---|
 | **1:4** | [Travel RN - Telemetry - Stepdown - Columbia, SC](https://nursingjobs.now/jobs/american-traveler/travel-rn-telemetry-stepdown-columbia-sc?utm_source=github&utm_medium=nurse-ratio-list) | American Traveler | Columbia, SC | Dec 28 |
 | **1:7** | [Med Surg/Tele - RN](https://nursingjobs.now/jobs/malone-healthcare/med-surg-tele-rn?utm_source=github&utm_medium=nurse-ratio-list) | Malone Healthcare | Chesapeake, VA and 104 more | Dec 28 |

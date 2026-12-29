@@ -11,7 +11,7 @@ description: "What 6 open nursing jobs in Arkansas say about how many patients o
 
 ## Posted by hospitals
 
-| Ratio | Job | Employer | Where | Posted |
+| Ratio | Job | Employer | Where | Posted on |
 |---|---|---|---|---|
 | **1:6** | [Registered Nurse (RN) Med/Surg](https://nursingjobs.now/jobs/lifepoint-health/registered-nurse-rn-med-surg?utm_source=github&utm_medium=nurse-ratio-list) | LifePoint Health | Clyde, NC and 4 more | Dec 10 |
 
@@ -19,7 +19,7 @@ description: "What 6 open nursing jobs in Arkansas say about how many patients o
 
 Posted by staffing agencies, for a hospital their posting may not name.
 
-| Ratio | Job | Employer | Where | Posted |
+| Ratio | Job | Employer | Where | Posted on |
 |---|---|---|---|---|
 | **1:4 to 1:6** | [RN, Float Pool](https://nursingjobs.now/jobs/pulse-healthcare-services/rn-float-pool?utm_source=github&utm_medium=nurse-ratio-list) | Pulse Healthcare Services | Colorado Springs, CO and 32 more | Dec 28 |
 | **1:5** | [Travel Registered Nurse - Emergency Room - Hot Springs, AR](https://nursingjobs.now/jobs/cross-country-healthcare/travel-registered-nurse-emergency-room-hot-springs-ar?utm_source=github&utm_medium=nurse-ratio-list) | Cross Country Healthcare | Hot Springs, AR | Dec 17 |

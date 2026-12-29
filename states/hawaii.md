@@ -20,7 +20,7 @@ description: "What 9 open nursing jobs in Hawaii say about how many patients one
 
 Posted by staffing agencies, for a hospital their posting may not name.
 
-| Ratio | Job | Employer | Where | Posted |
+| Ratio | Job | Employer | Where | Posted on |
 |---|---|---|---|---|
 | **1:3** | [RN, PCU](https://nursingjobs.now/jobs/pulse-healthcare-services/rn-pcu?utm_source=github&utm_medium=nurse-ratio-list) | Pulse Healthcare Services | Columbus, OH and 44 more | Dec 29 |
 | **1:6** | [Travel RN - Med/Surg Float Pool - Hilo, HI](https://nursingjobs.now/jobs/american-traveler/travel-rn-med-surg-float-pool-hilo-hi?utm_source=github&utm_medium=nurse-ratio-list) | American Traveler | Hilo, HI | Dec 28 |

@@ -23,7 +23,7 @@ description: "What 87 open nursing jobs in Florida say about how many patients o
 
 ## Posted by hospitals
 
-| Ratio | Job | Employer | Where | Posted |
+| Ratio | Job | Employer | Where | Posted on |
 |---|---|---|---|---|
 | **1:1** | [Registered Nurse RN Advanced Cardiovascular ICU Ecmo Full-time Nights](https://nursingjobs.now/jobs/adventhealth/registered-nurse-rn-advanced-cardiovascular-icu-ecmo-full-time-nights?utm_source=github&utm_medium=nurse-ratio-list) | AdventHealth | Orlando, FL | Dec 21 |
 | **1:1** | [RN - CICU](https://nursingjobs.now/jobs/nemours/rn-cicu?utm_source=github&utm_medium=nurse-ratio-list) | Nemours Children's Health | Orlando, FL | Dec 14 |
@@ -32,7 +32,7 @@ description: "What 87 open nursing jobs in Florida say about how many patients o
 
 Posted by staffing agencies, for a hospital their posting may not name.
 
-| Ratio | Job | Employer | Where | Posted |
+| Ratio | Job | Employer | Where | Posted on |
 |---|---|---|---|---|
 | **1:2** | [Travel RN CVICU — Inverness, FL — $1812 Est. Wkly - Inverness, FL](https://nursingjobs.now/jobs/armstaffing/travel-rn-cvicu-inverness-fl-1812-est-wkly-inverness-fl?utm_source=github&utm_medium=nurse-ratio-list) | ARMStaffing | Inverness, FL | Dec 29 |
 | **1:2** | [Travel RN CVICU — Inverness, FL — $1819 Est. Wkly - Inverness, FL](https://nursingjobs.now/jobs/armstaffing/travel-rn-cvicu-inverness-fl-1819-est-wkly-inverness-fl?utm_source=github&utm_medium=nurse-ratio-list) | ARMStaffing | Inverness, FL | Dec 29 |

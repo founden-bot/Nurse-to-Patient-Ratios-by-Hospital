@@ -25,7 +25,7 @@ description: "What 86 open nursing jobs in Missouri say about how many patients 
 
 ## Posted by hospitals
 
-| Ratio | Job | Employer | Where | Posted |
+| Ratio | Job | Employer | Where | Posted on |
 |---|---|---|---|---|
 | **1:4 to 1:5** | [Registered Nurse Step Down Unit Branson - Full Time Night Shift](https://nursingjobs.now/jobs/coxhealth/registered-nurse-step-down-unit-branson-full-time-night-shift?utm_source=github&utm_medium=nurse-ratio-list) | CoxHealth | Branson, MO | Dec 28 |
 | **1:1 to 1:3** | [Registered Nurse - Stepdown / Critical Care](https://nursingjobs.now/jobs/ssm-health/registered-nurse-stepdown-critical-care?utm_source=github&utm_medium=nurse-ratio-list) | SSM Health | Fond du Lac, WI and 5 more | Dec 28 |
@@ -49,7 +49,7 @@ description: "What 86 open nursing jobs in Missouri say about how many patients 
 
 Posted by staffing agencies, for a hospital their posting may not name.
 
-| Ratio | Job | Employer | Where | Posted |
+| Ratio | Job | Employer | Where | Posted on |
 |---|---|---|---|---|
 | **1:7** | [Med Surg/Tele - RN](https://nursingjobs.now/jobs/malone-healthcare/med-surg-tele-rn?utm_source=github&utm_medium=nurse-ratio-list) | Malone Healthcare | Chesapeake, VA and 104 more | Dec 28 |
 | **1:2** | [RN, L&D](https://nursingjobs.now/jobs/pulse-healthcare-services/rn-l-d?utm_source=github&utm_medium=nurse-ratio-list) | Pulse Healthcare Services | Lake Charles, LA and 70 more | Dec 28 |

@@ -23,7 +23,7 @@ description: "What 87 open nursing jobs in Illinois say about how many patients 
 
 ## Posted by hospitals
 
-| Ratio | Job | Employer | Where | Posted |
+| Ratio | Job | Employer | Where | Posted on |
 |---|---|---|---|---|
 | **1:4** | [Registered Nurse (RN) ED](https://nursingjobs.now/jobs/trinity-health/registered-nurse-rn-ed?utm_source=github&utm_medium=nurse-ratio-list) | Trinity Health | Melrose Park, IL and 1 more | Dec 28 |
 | **1:3 to 1:4** | [Registered Nurse - Cardiac Stepdown](https://nursingjobs.now/jobs/ssm-health/registered-nurse-cardiac-stepdown?utm_source=github&utm_medium=nurse-ratio-list) | SSM Health | Oklahoma City, OK and 1 more | Dec 18 |
@@ -33,7 +33,7 @@ description: "What 87 open nursing jobs in Illinois say about how many patients 
 
 Posted by staffing agencies, for a hospital their posting may not name.
 
-| Ratio | Job | Employer | Where | Posted |
+| Ratio | Job | Employer | Where | Posted on |
 |---|---|---|---|---|
 | **1:2 to 1:3** | [Travel RN - ICU - Peoria, IL](https://nursingjobs.now/jobs/american-traveler/travel-rn-icu-peoria-il?utm_source=github&utm_medium=nurse-ratio-list) | American Traveler | Peoria, IL | Dec 28 |
 | **1:3** | [Travel RN - Labor & Delivery - Maryville, IL](https://nursingjobs.now/jobs/american-traveler/travel-rn-labor-delivery-maryville-il?utm_source=github&utm_medium=nurse-ratio-list) | American Traveler | Maryville, IL | Dec 28 |

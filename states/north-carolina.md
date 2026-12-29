@@ -25,7 +25,7 @@ description: "What 151 open nursing jobs in North Carolina say about how many pa
 
 ## Posted by hospitals
 
-| Ratio | Job | Employer | Where | Posted |
+| Ratio | Job | Employer | Where | Posted on |
 |---|---|---|---|---|
 | **1:3** | [Registered Nurse (December 2026 Grad) - Peds Cardiac Stepdown](https://nursingjobs.now/jobs/duke-health/registered-nurse-december-2026-grad-peds-cardiac-stepdown?utm_source=github&utm_medium=nurse-ratio-list) | Duke Health | Durham, NC | Dec 28 |
 | **1:5** | [Registered Nurse (RN) - Teal A and B](https://nursingjobs.now/jobs/ecu-health/registered-nurse-rn-teal-a-and-b?utm_source=github&utm_medium=nurse-ratio-list) | ECU Health | Greenville, NC | Dec 28 |
@@ -62,7 +62,7 @@ description: "What 151 open nursing jobs in North Carolina say about how many pa
 
 Posted by staffing agencies, for a hospital their posting may not name.
 
-| Ratio | Job | Employer | Where | Posted |
+| Ratio | Job | Employer | Where | Posted on |
 |---|---|---|---|---|
 | **1:3** | [RN, PCU](https://nursingjobs.now/jobs/pulse-healthcare-services/rn-pcu?utm_source=github&utm_medium=nurse-ratio-list) | Pulse Healthcare Services | Columbus, OH and 44 more | Dec 29 |
 | **1:4** | [Travel RN - Emergency Dept - Greensboro, NC](https://nursingjobs.now/jobs/american-traveler/travel-rn-emergency-dept-greensboro-nc?utm_source=github&utm_medium=nurse-ratio-list) | American Traveler | Greensboro, NC | Dec 28 |

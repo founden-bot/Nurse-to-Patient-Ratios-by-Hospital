@@ -24,7 +24,7 @@ description: "What 85 open nursing jobs in Washington say about how many patient
 
 ## Posted by hospitals
 
-| Ratio | Job | Employer | Where | Posted |
+| Ratio | Job | Employer | Where | Posted on |
 |---|---|---|---|---|
 | **1:1** | [Registered Nurse (RN), Operating Room](https://nursingjobs.now/jobs/lifepoint-health/registered-nurse-rn-operating-room?utm_source=github&utm_medium=nurse-ratio-list) | LifePoint Health | Wilson, NC and 4 more | Dec 19 |
 
@@ -32,7 +32,7 @@ description: "What 85 open nursing jobs in Washington say about how many patient
 
 Posted by staffing agencies, for a hospital their posting may not name.
 
-| Ratio | Job | Employer | Where | Posted |
+| Ratio | Job | Employer | Where | Posted on |
 |---|---|---|---|---|
 | **1:3** | [RN, PCU](https://nursingjobs.now/jobs/pulse-healthcare-services/rn-pcu?utm_source=github&utm_medium=nurse-ratio-list) | Pulse Healthcare Services | Columbus, OH and 44 more | Dec 29 |
 | **1:3 to 1:5** | [Travel RN - Emergency Dept - Yakima, WA](https://nursingjobs.now/jobs/american-traveler/travel-rn-emergency-dept-yakima-wa?utm_source=github&utm_medium=nurse-ratio-list) | American Traveler | Yakima, WA | Dec 28 |

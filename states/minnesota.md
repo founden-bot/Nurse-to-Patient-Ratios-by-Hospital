@@ -18,7 +18,7 @@ description: "What 18 open nursing jobs in Minnesota say about how many patients
 
 ## Posted by hospitals
 
-| Ratio | Job | Employer | Where | Posted |
+| Ratio | Job | Employer | Where | Posted on |
 |---|---|---|---|---|
 | **1:4 to 1:5** | [Registered Nurse - Emergency Department](https://nursingjobs.now/jobs/fairview-health-services/registered-nurse-emergency-department?utm_source=github&utm_medium=nurse-ratio-list) | Fairview Health Services | Minneapolis, MN | Dec 16 |
 | **1:2** | [RN-Cardiac Intermediate Care Unit](https://nursingjobs.now/jobs/fairview-health-services/rn-cardiac-intermediate-care-unit?utm_source=github&utm_medium=nurse-ratio-list) | Fairview Health Services | Minneapolis, MN | Dec 2 |
@@ -31,7 +31,7 @@ description: "What 18 open nursing jobs in Minnesota say about how many patients
 
 Posted by staffing agencies, for a hospital their posting may not name.
 
-| Ratio | Job | Employer | Where | Posted |
+| Ratio | Job | Employer | Where | Posted on |
 |---|---|---|---|---|
 | **1:5** | [RN, House Supervisor](https://nursingjobs.now/jobs/pulse-healthcare-services/rn-house-supervisor?utm_source=github&utm_medium=nurse-ratio-list) | Pulse Healthcare Services | Missoula, MT and 5 more | Dec 28 |
 | **1:4** | [RN, Stepdown](https://nursingjobs.now/jobs/pulse-healthcare-services/rn-stepdown?utm_source=github&utm_medium=nurse-ratio-list) | Pulse Healthcare Services | Columbia, SC and 35 more | Dec 28 |

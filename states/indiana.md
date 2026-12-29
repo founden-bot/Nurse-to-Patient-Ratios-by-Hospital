@@ -24,7 +24,7 @@ description: "What 56 open nursing jobs in Indiana say about how many patients o
 
 ## Posted by hospitals
 
-| Ratio | Job | Employer | Where | Posted |
+| Ratio | Job | Employer | Where | Posted on |
 |---|---|---|---|---|
 | **1:3** | [Registered Nurse](https://nursingjobs.now/jobs/goshen-health/registered-nurse?utm_source=github&utm_medium=nurse-ratio-list) | Goshen Health | Goshen, IN | Dec 15 |
 | **1:3** | [Registered Nurse, PCU](https://nursingjobs.now/jobs/goshen-health/registered-nurse-pcu?utm_source=github&utm_medium=nurse-ratio-list) | Goshen Health | Goshen, IN | Dec 15 |
@@ -37,7 +37,7 @@ description: "What 56 open nursing jobs in Indiana say about how many patients o
 
 Posted by staffing agencies, for a hospital their posting may not name.
 
-| Ratio | Job | Employer | Where | Posted |
+| Ratio | Job | Employer | Where | Posted on |
 |---|---|---|---|---|
 | **1:3** | [RN, PCU](https://nursingjobs.now/jobs/pulse-healthcare-services/rn-pcu?utm_source=github&utm_medium=nurse-ratio-list) | Pulse Healthcare Services | Columbus, OH and 44 more | Dec 29 |
 | **1:2** | [RN, L&D](https://nursingjobs.now/jobs/pulse-healthcare-services/rn-l-d?utm_source=github&utm_medium=nurse-ratio-list) | Pulse Healthcare Services | Lake Charles, LA and 70 more | Dec 28 |

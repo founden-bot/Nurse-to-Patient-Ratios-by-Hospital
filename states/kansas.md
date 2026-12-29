@@ -21,7 +21,7 @@ description: "What 26 open nursing jobs in Kansas say about how many patients on
 
 ## Posted by hospitals
 
-| Ratio | Job | Employer | Where | Posted |
+| Ratio | Job | Employer | Where | Posted on |
 |---|---|---|---|---|
 | **1:1** | [Registered Nurse (RN) Labor and Delivery Days](https://nursingjobs.now/jobs/mcpherson-hospital/registered-nurse-rn-labor-and-delivery-days?utm_source=github&utm_medium=nurse-ratio-list) | McPherson Hospital | McPherson, KS | Dec 17 |
 | **1:1** | [Registered Nurse (RN) Labor and Delivery PRN](https://nursingjobs.now/jobs/mcpherson-hospital/registered-nurse-rn-labor-and-delivery-prn?utm_source=github&utm_medium=nurse-ratio-list) | McPherson Hospital | McPherson, KS | Dec 17 |
@@ -30,7 +30,7 @@ description: "What 26 open nursing jobs in Kansas say about how many patients on
 
 Posted by staffing agencies, for a hospital their posting may not name.
 
-| Ratio | Job | Employer | Where | Posted |
+| Ratio | Job | Employer | Where | Posted on |
 |---|---|---|---|---|
 | **1:1** | [Travel RN - Med/Surg - IV Therapy - Wichita, KS](https://nursingjobs.now/jobs/american-traveler/travel-rn-med-surg-iv-therapy-wichita-ks?utm_source=github&utm_medium=nurse-ratio-list) | American Traveler | Wichita, KS | Dec 28 |
 | **1:4 to 1:5** | [RN: Telemetry](https://nursingjobs.now/jobs/atlas-medstaff/rn-telemetry?utm_source=github&utm_medium=nurse-ratio-list) | Atlas MedStaff | New Haven, CT and 292 more | Dec 28 |

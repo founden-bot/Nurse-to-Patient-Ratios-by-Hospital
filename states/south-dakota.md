@@ -19,7 +19,7 @@ description: "What 15 open nursing jobs in South Dakota say about how many patie
 
 ## Posted by hospitals
 
-| Ratio | Job | Employer | Where | Posted |
+| Ratio | Job | Employer | Where | Posted on |
 |---|---|---|---|---|
 | **1:4 to 1:5** | [Registered Nurse (RN) ,  Orthopedic Trauma Unit](https://nursingjobs.now/jobs/avera-health/registered-nurse-rn-orthopedic-trauma-unit?utm_source=github&utm_medium=nurse-ratio-list) | Avera Health | Sioux Falls, SD | Nov 23 |
 
@@ -27,7 +27,7 @@ description: "What 15 open nursing jobs in South Dakota say about how many patie
 
 Posted by staffing agencies, for a hospital their posting may not name.
 
-| Ratio | Job | Employer | Where | Posted |
+| Ratio | Job | Employer | Where | Posted on |
 |---|---|---|---|---|
 | **1:4 to 1:5** | [Travel RN - Med/Surg - Orthopedics - Sioux Falls, SD](https://nursingjobs.now/jobs/american-traveler/travel-rn-med-surg-orthopedics-sioux-falls-sd?utm_source=github&utm_medium=nurse-ratio-list) | American Traveler | Sioux Falls, SD | Dec 28 |
 | **1:3** | [Mother Baby/Postpartum - RN](https://nursingjobs.now/jobs/malone-healthcare/mother-baby-postpartum-rn?utm_source=github&utm_medium=nurse-ratio-list) | Malone Healthcare | Arlington, TX and 27 more | Dec 28 |

@@ -27,7 +27,7 @@ description: "What 200 open nursing jobs in Texas say about how many patients on
 
 ## Posted by hospitals
 
-| Ratio | Job | Employer | Where | Posted |
+| Ratio | Job | Employer | Where | Posted on |
 |---|---|---|---|---|
 | **1:5** | [Acute Care RN Nights](https://nursingjobs.now/jobs/baylor-scott-and-white-health/acute-care-rn-nights?utm_source=github&utm_medium=nurse-ratio-list) | Baylor Scott & White Health | Brenham, TX | Dec 28 |
 | **1:5** | [RN Med Surg/Telemetry – Full-Time Nights ,  Waxahachie](https://nursingjobs.now/jobs/baylor-scott-and-white-health/rn-med-surg-telemetry-full-time-nights-waxahachie?utm_source=github&utm_medium=nurse-ratio-list) | Baylor Scott & White Health | Waxahachie, TX | Dec 28 |
@@ -99,7 +99,7 @@ description: "What 200 open nursing jobs in Texas say about how many patients on
 
 Posted by staffing agencies, for a hospital their posting may not name.
 
-| Ratio | Job | Employer | Where | Posted |
+| Ratio | Job | Employer | Where | Posted on |
 |---|---|---|---|---|
 | **1:6** | [Travel RN MedSurg — El Paso, TX — $1560 Est. Wkly - El Paso, TX](https://nursingjobs.now/jobs/armstaffing/travel-rn-medsurg-el-paso-tx-1560-est-wkly-el-paso-tx?utm_source=github&utm_medium=nurse-ratio-list) | ARMStaffing | El Paso, TX | Dec 29 |
 | **1:5** | [Travel RN MedSurg — Georgetown, TX — $1560 Est. Wkly - Georgetown, TX](https://nursingjobs.now/jobs/armstaffing/travel-rn-medsurg-georgetown-tx-1560-est-wkly-georgetown-tx?utm_source=github&utm_medium=nurse-ratio-list) | ARMStaffing | Georgetown, TX | Dec 29 |

@@ -22,7 +22,7 @@ description: "What 34 open nursing jobs in Oregon say about how many patients on
 
 ## Posted by hospitals
 
-| Ratio | Job | Employer | Where | Posted |
+| Ratio | Job | Employer | Where | Posted on |
 |---|---|---|---|---|
 | **1:1 to 1:5** | [RN, Adult Emergency Department](https://nursingjobs.now/jobs/ohsu/rn-adult-emergency-department?utm_source=github&utm_medium=nurse-ratio-list) | OHSU | Portland, OR | Dec 17 |
 | **1:1 to 1:2** | [RN, Cardiovascular ICU](https://nursingjobs.now/jobs/ohsu/rn-cardiovascular-icu?utm_source=github&utm_medium=nurse-ratio-list) | OHSU | Portland, OR | Dec 17 |
@@ -36,7 +36,7 @@ description: "What 34 open nursing jobs in Oregon say about how many patients on
 
 Posted by staffing agencies, for a hospital their posting may not name.
 
-| Ratio | Job | Employer | Where | Posted |
+| Ratio | Job | Employer | Where | Posted on |
 |---|---|---|---|---|
 | **1:4 to 1:5** | [RN: Telemetry](https://nursingjobs.now/jobs/atlas-medstaff/rn-telemetry?utm_source=github&utm_medium=nurse-ratio-list) | Atlas MedStaff | New Haven, CT and 292 more | Dec 28 |
 | **1:5** | [RN, House Supervisor](https://nursingjobs.now/jobs/pulse-healthcare-services/rn-house-supervisor?utm_source=github&utm_medium=nurse-ratio-list) | Pulse Healthcare Services | Missoula, MT and 5 more | Dec 28 |

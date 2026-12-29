@@ -24,7 +24,7 @@ description: "What 63 open nursing jobs in Colorado say about how many patients 
 
 ## Posted by hospitals
 
-| Ratio | Job | Employer | Where | Posted |
+| Ratio | Job | Employer | Where | Posted on |
 |---|---|---|---|---|
 | **1:6 to 1:8** | [Registered Nurse (RN) Supervisor - Lactation](https://nursingjobs.now/jobs/denver-health/registered-nurse-rn-supervisor-lactation?utm_source=github&utm_medium=nurse-ratio-list) | Denver Health | Denver, CO | Dec 28 |
 | **1:4 to 1:5** | [Licensed Practical Nurse (LPN) - Oasis/Transitional Care Unit](https://nursingjobs.now/jobs/denver-health/licensed-practical-nurse-lpn-oasis-transitional-care-unit?utm_source=github&utm_medium=nurse-ratio-list) | Denver Health | Denver, CO | Dec 23 |
@@ -45,7 +45,7 @@ description: "What 63 open nursing jobs in Colorado say about how many patients 
 
 Posted by staffing agencies, for a hospital their posting may not name.
 
-| Ratio | Job | Employer | Where | Posted |
+| Ratio | Job | Employer | Where | Posted on |
 |---|---|---|---|---|
 | **1:3** | [RN, PCU](https://nursingjobs.now/jobs/pulse-healthcare-services/rn-pcu?utm_source=github&utm_medium=nurse-ratio-list) | Pulse Healthcare Services | Columbus, OH and 44 more | Dec 29 |
 | **1:4 to 1:5** | [Travel RN - Med/Surg Tele - Lakewood, CO](https://nursingjobs.now/jobs/american-traveler/travel-rn-med-surg-tele-lakewood-co?utm_source=github&utm_medium=nurse-ratio-list) | American Traveler | Lakewood, CO | Dec 28 |

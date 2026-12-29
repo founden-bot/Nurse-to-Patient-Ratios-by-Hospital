@@ -21,7 +21,7 @@ description: "What 39 open nursing jobs in Massachusetts say about how many pati
 
 ## Posted by hospitals
 
-| Ratio | Job | Employer | Where | Posted |
+| Ratio | Job | Employer | Where | Posted on |
 |---|---|---|---|---|
 | **1:3 to 1:4** | [Registered Nurse, Inpatient Orthopedic/ General Surgery (Rotating)](https://nursingjobs.now/jobs/boston-childrens-hospital/registered-nurse-inpatient-orthopedic-general-surgery-rotating?utm_source=github&utm_medium=nurse-ratio-list) | Boston Children's Hospital | Boston, MA | Dec 24 |
 | **1:4** | [Registered Nurse - Klarman 9 Cardiology- 36hr Rotating](https://nursingjobs.now/jobs/beth-israel-lahey-health/registered-nurse-klarman-9-cardiology-36hr-rotating?utm_source=github&utm_medium=nurse-ratio-list) | Beth Israel Lahey Health | Boston, MA | Dec 16 |
@@ -31,7 +31,7 @@ description: "What 39 open nursing jobs in Massachusetts say about how many pati
 
 Posted by staffing agencies, for a hospital their posting may not name.
 
-| Ratio | Job | Employer | Where | Posted |
+| Ratio | Job | Employer | Where | Posted on |
 |---|---|---|---|---|
 | **1:2 to 1:3** | [Travel RN - ICU - Winchester, MA](https://nursingjobs.now/jobs/american-traveler/travel-rn-icu-winchester-ma?utm_source=github&utm_medium=nurse-ratio-list) | American Traveler | Winchester, MA | Dec 28 |
 | **1:4 to 1:5** | [RN: Telemetry](https://nursingjobs.now/jobs/atlas-medstaff/rn-telemetry?utm_source=github&utm_medium=nurse-ratio-list) | Atlas MedStaff | New Haven, CT and 292 more | Dec 28 |

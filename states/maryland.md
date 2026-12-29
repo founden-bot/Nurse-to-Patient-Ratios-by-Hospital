@@ -23,7 +23,7 @@ description: "What 50 open nursing jobs in Maryland say about how many patients 
 
 Posted by staffing agencies, for a hospital their posting may not name.
 
-| Ratio | Job | Employer | Where | Posted |
+| Ratio | Job | Employer | Where | Posted on |
 |---|---|---|---|---|
 | **1:6** | [Travel RN - Home Health - Silver Springs, MD](https://nursingjobs.now/jobs/american-traveler/travel-rn-home-health-silver-springs-md?utm_source=github&utm_medium=nurse-ratio-list) | American Traveler | Silver Springs, MD | Dec 28 |
 | **1:4** | [Travel RN TELE — Baltimore, MD — $2246 Est. Wkly - Baltimore, MD](https://nursingjobs.now/jobs/armstaffing/travel-rn-tele-baltimore-md-2246-est-wkly-baltimore-md?utm_source=github&utm_medium=nurse-ratio-list) | ARMStaffing | Baltimore, MD | Dec 28 |

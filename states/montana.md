@@ -19,7 +19,7 @@ description: "What 10 open nursing jobs in Montana say about how many patients o
 
 Posted by staffing agencies, for a hospital their posting may not name.
 
-| Ratio | Job | Employer | Where | Posted |
+| Ratio | Job | Employer | Where | Posted on |
 |---|---|---|---|---|
 | **1:5 to 1:6** | [Travel Registered Nurse - Medical Surgical Floor - Helena, MT](https://nursingjobs.now/jobs/cross-country-healthcare/travel-registered-nurse-medical-surgical-floor-helena-mt?utm_source=github&utm_medium=nurse-ratio-list) | Cross Country Healthcare | Helena, MT | Dec 28 |
 | **1:5 to 1:6** | [Travel Registered Nurse - Step Down Unit - Helena, MT](https://nursingjobs.now/jobs/cross-country-healthcare/travel-registered-nurse-step-down-unit-helena-mt?utm_source=github&utm_medium=nurse-ratio-list) | Cross Country Healthcare | Helena, MT | Dec 28 |

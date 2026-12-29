@@ -19,7 +19,7 @@ description: "What 12 open nursing jobs in District of Columbia say about how ma
 
 Posted by staffing agencies, for a hospital their posting may not name.
 
-| Ratio | Job | Employer | Where | Posted |
+| Ratio | Job | Employer | Where | Posted on |
 |---|---|---|---|---|
 | **1:4 to 1:5** | [Travel RN - Telemetry - Intermediate Care - Washington, DC](https://nursingjobs.now/jobs/american-traveler/travel-rn-telemetry-intermediate-care-washington-dc?utm_source=github&utm_medium=nurse-ratio-list) | American Traveler | Washington, DC | Dec 28 |
 | **1:2** | [Travel RN - Surgical ICU - Washington, DC](https://nursingjobs.now/jobs/american-traveler/travel-rn-surgical-icu-washington-dc?utm_source=github&utm_medium=nurse-ratio-list) | American Traveler | Washington, DC | Dec 18 |

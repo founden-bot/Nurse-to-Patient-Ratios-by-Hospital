@@ -18,7 +18,7 @@ description: "What 14 open nursing jobs in Louisiana say about how many patients
 
 ## Posted by hospitals
 
-| Ratio | Job | Employer | Where | Posted |
+| Ratio | Job | Employer | Where | Posted on |
 |---|---|---|---|---|
 | **1:2** | [RN Staff](https://nursingjobs.now/jobs/willis-knighton-health-system/rn-staff?utm_source=github&utm_medium=nurse-ratio-list) | Willis-Knighton Health System | Shreveport, LA | Dec 28 |
 | **1:1** | [Registered Nurse (RN) – Level I Trauma Center ICU Units](https://nursingjobs.now/jobs/lcmc-health/registered-nurse-rn-level-i-trauma-center-icu-units?utm_source=github&utm_medium=nurse-ratio-list) | LCMC Health | New Orleans, LA | Dec 19 |
@@ -28,7 +28,7 @@ description: "What 14 open nursing jobs in Louisiana say about how many patients
 
 Posted by staffing agencies, for a hospital their posting may not name.
 
-| Ratio | Job | Employer | Where | Posted |
+| Ratio | Job | Employer | Where | Posted on |
 |---|---|---|---|---|
 | **1:2** | [Travel RN - Labor & Delivery - Lake Charles, LA](https://nursingjobs.now/jobs/american-traveler/travel-rn-labor-delivery-lake-charles-la?utm_source=github&utm_medium=nurse-ratio-list) | American Traveler | Lake Charles, LA | Dec 29 |
 | **1:2** | [RN, L&D](https://nursingjobs.now/jobs/pulse-healthcare-services/rn-l-d?utm_source=github&utm_medium=nurse-ratio-list) | Pulse Healthcare Services | Lake Charles, LA and 70 more | Dec 28 |
