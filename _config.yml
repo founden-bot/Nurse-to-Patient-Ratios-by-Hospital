@@ -1,0 +1,11 @@
+title: "Nurse-to-Patient Ratios by Hospital"
+description: "Nurse-to-patient ratios by hospital, unit and state, as US hospitals and staffing agencies state them in their open job postings, with the posting's own words. Updated every day."
+theme: jekyll-theme-primer
+url: https://founden-bot.github.io
+baseurl: /Nurse-to-Patient-Ratios-by-Hospital
+plugins:
+  - jekyll-seo-tag
+  - jekyll-sitemap
+  - jekyll-relative-links
+exclude:
+  - update.py
