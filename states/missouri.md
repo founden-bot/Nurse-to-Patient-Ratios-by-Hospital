@@ -1,11 +1,11 @@
 ---
 title: "Nurse-to-Patient Ratios in Missouri"
-description: "What 86 open nursing jobs in Missouri say about how many patients one nurse gets, by unit and by hospital. Updated every day."
+description: "What 85 open nursing jobs in Missouri say about how many patients one nurse gets, by unit and by hospital. Updated every day."
 ---
 
 # Nurse-to-Patient Ratios in Missouri
 
-**86 open nursing jobs in Missouri state a ratio, 17 of them posted by the hospital or its health system. Updated Dec 29, 2026.**
+**85 open nursing jobs in Missouri state a ratio, 17 of them posted by the hospital or its health system. Updated Dec 29, 2026.**
 
 > A ratio here is what the posting says for that unit on the day it was posted, not a promise and not the hospital's average. A posting that gives one for days and another for nights is listed with its first, so open it. In the interview, ask what the ratio was on the last three shifts.
 
@@ -13,7 +13,7 @@ description: "What 86 open nursing jobs in Missouri say about how many patients 
 
 | Unit | Stated most often | Nine in ten postings within | Postings |
 |---|---|---|---:|
-| Intensive care (ICU) | **1:2** | 1:1 to 1:3 | 7 |
+| Intensive care (ICU) | **1:2** | 1:1 to 1:3 | 6 |
 | Step-down and progressive care | **1:3 to 1:4** | 1:3 to 1:5 | 12 |
 | Telemetry | **1:5** | 1:3 to 1:7 | 17 |
 | Medical-surgical | **1:6** | 1:3 to 1:6 | 29 |
@@ -75,7 +75,6 @@ Posted by staffing agencies, for a hospital their posting may not name.
 | **1:4 to 1:6** | [Travel Registered Nurse - Medical Surgical Floor - Saint Louis, MO](https://nursingjobs.now/jobs/cross-country-healthcare/travel-registered-nurse-medical-surgical-floor-saint-louis-mo?utm_source=github&utm_medium=nurse-ratio-list) | Cross Country Healthcare | St. Louis, MO | Dec 22 |
 | **1:2** | [Travel RN - ICU - Springfield, MO](https://nursingjobs.now/jobs/american-traveler/travel-rn-icu-springfield-mo?utm_source=github&utm_medium=nurse-ratio-list) | American Traveler | Springfield, MO | Dec 21 |
 | **1:3 to 1:4** | [Travel Registered Nurse - Emergency Room - Lees Summit, MO](https://nursingjobs.now/jobs/cross-country-healthcare/travel-registered-nurse-emergency-room-lees-summit-mo?utm_source=github&utm_medium=nurse-ratio-list) | Cross Country Healthcare | Lee's Summit, MO | Dec 21 |
-| **1:2** | [Travel Registered Nurse - Intensive Care Unit Neurological - Springfield, MO](https://nursingjobs.now/jobs/cross-country-healthcare/travel-registered-nurse-intensive-care-unit-neurological-springfield-mo?utm_source=github&utm_medium=nurse-ratio-list) | Cross Country Healthcare | Springfield, MO | Dec 21 |
 | **1:6** | [Travel Registered Nurse - Medical Surgical Floor - Kansas City, MO](https://nursingjobs.now/jobs/cross-country-healthcare/travel-registered-nurse-medical-surgical-floor-kansas-city-mo?utm_source=github&utm_medium=nurse-ratio-list) | Cross Country Healthcare | Kansas City, MO | Dec 21 |
 | **1:5 to 1:6** | [Travel Registered Nurse - Medical Surgical Neurology Floor - St. Louis, MO](https://nursingjobs.now/jobs/cross-country-healthcare/travel-registered-nurse-medical-surgical-neurology-floor-st-louis-mo?utm_source=github&utm_medium=nurse-ratio-list) | Cross Country Healthcare | St. Louis, MO | Dec 21 |
 | **1:2** | [Travel Registered Nurse - ICU - Columbia, MO](https://nursingjobs.now/jobs/ventura-medstaff/travel-registered-nurse-icu-columbia-mo?utm_source=github&utm_medium=nurse-ratio-list) | Ventura MedStaff | Columbia, MO | Dec 20 |

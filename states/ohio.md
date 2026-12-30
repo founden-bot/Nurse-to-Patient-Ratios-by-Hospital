@@ -1,11 +1,11 @@
 ---
 title: "Nurse-to-Patient Ratios in Ohio"
-description: "What 66 open nursing jobs in Ohio say about how many patients one nurse gets, by unit and by hospital. Updated every day."
+description: "What 65 open nursing jobs in Ohio say about how many patients one nurse gets, by unit and by hospital. Updated every day."
 ---
 
 # Nurse-to-Patient Ratios in Ohio
 
-**66 open nursing jobs in Ohio state a ratio, 19 of them posted by the hospital or its health system. Updated Dec 29, 2026.**
+**65 open nursing jobs in Ohio state a ratio, 19 of them posted by the hospital or its health system. Updated Dec 29, 2026.**
 
 > A ratio here is what the posting says for that unit on the day it was posted, not a promise and not the hospital's average. A posting that gives one for days and another for nights is listed with its first, so open it. In the interview, ask what the ratio was on the last three shifts.
 
@@ -13,7 +13,7 @@ description: "What 66 open nursing jobs in Ohio say about how many patients one 
 
 | Unit | Stated most often | Nine in ten postings within | Postings |
 |---|---|---|---:|
-| Intensive care (ICU) | **1:1 to 1:2** | 1:1 to 1:3 | 10 |
+| Intensive care (ICU) | **1:1 to 1:2** | 1:1 to 1:3 | 9 |
 | Step-down and progressive care | **1:3 to 1:4** | 1:3 to 1:6 | 16 |
 | Telemetry | **1:3** | 1:3 to 1:7 | 12 |
 | Medical-surgical | **1:4** | 1:4 to 1:7 | 17 |
@@ -58,7 +58,6 @@ Posted by staffing agencies, for a hospital their posting may not name.
 | **1:4** | [Travel RN - Med/Surg Tele - Columbus, OH](https://nursingjobs.now/jobs/american-traveler/travel-rn-med-surg-tele-columbus-oh?utm_source=github&utm_medium=nurse-ratio-list) | American Traveler | Columbus, OH | Dec 28 |
 | **1:2** | [Travel RN - Medical ICU - Columbus, OH](https://nursingjobs.now/jobs/american-traveler/travel-rn-medical-icu-columbus-oh?utm_source=github&utm_medium=nurse-ratio-list) | American Traveler | Columbus, OH | Dec 28 |
 | **1:4 to 1:5** | [RN: Telemetry](https://nursingjobs.now/jobs/atlas-medstaff/rn-telemetry?utm_source=github&utm_medium=nurse-ratio-list) | Atlas MedStaff | New Haven, CT and 292 more | Dec 28 |
-| **1:2** | [Travel Registered Nurse - Intensive Care Unit - Cincinnati, OH](https://nursingjobs.now/jobs/cross-country-healthcare/travel-registered-nurse-intensive-care-unit-cincinnati-oh?utm_source=github&utm_medium=nurse-ratio-list) | Cross Country Healthcare | Cincinnati, OH | Dec 28 |
 | **1:7** | [Med Surg/Tele - RN](https://nursingjobs.now/jobs/malone-healthcare/med-surg-tele-rn?utm_source=github&utm_medium=nurse-ratio-list) | Malone Healthcare | Chesapeake, VA and 104 more | Dec 28 |
 | **1:4 to 1:6** | [RN, Float Pool](https://nursingjobs.now/jobs/pulse-healthcare-services/rn-float-pool?utm_source=github&utm_medium=nurse-ratio-list) | Pulse Healthcare Services | Colorado Springs, CO and 32 more | Dec 28 |
 | **1:2** | [RN, L&D](https://nursingjobs.now/jobs/pulse-healthcare-services/rn-l-d?utm_source=github&utm_medium=nurse-ratio-list) | Pulse Healthcare Services | Lake Charles, LA and 70 more | Dec 28 |

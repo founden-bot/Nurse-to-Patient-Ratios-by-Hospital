@@ -1,11 +1,11 @@
 ---
 title: "Nurse-to-Patient Ratios in Oregon"
-description: "What 34 open nursing jobs in Oregon say about how many patients one nurse gets, by unit and by hospital. Updated every day."
+description: "What 32 open nursing jobs in Oregon say about how many patients one nurse gets, by unit and by hospital. Updated every day."
 ---
 
 # Nurse-to-Patient Ratios in Oregon
 
-**34 open nursing jobs in Oregon state a ratio, 7 of them posted by the hospital or its health system. Updated Dec 29, 2026.**
+**32 open nursing jobs in Oregon state a ratio, 7 of them posted by the hospital or its health system. Updated Dec 29, 2026.**
 
 > A ratio here is what the posting says for that unit on the day it was posted, not a promise and not the hospital's average. A posting that gives one for days and another for nights is listed with its first, so open it. In the interview, ask what the ratio was on the last three shifts.
 
@@ -13,7 +13,7 @@ description: "What 34 open nursing jobs in Oregon say about how many patients on
 
 | Unit | Stated most often | Nine in ten postings within | Postings |
 |---|---|---|---:|
-| Intensive care (ICU) | **1:2** | 1:1 to 1:2 | 9 |
+| Intensive care (ICU) | **1:2** | 1:1 to 1:2 | 7 |
 | Step-down and progressive care | **1:3** | 1:3 to 1:4 | 3 |
 | Telemetry | **1:4** | 1:3 to 1:5 | 9 |
 | Medical-surgical | **1:4** | 1:4 to 1:6 | 7 |
@@ -49,13 +49,11 @@ Posted by staffing agencies, for a hospital their posting may not name.
 | **1:4** | [Travel Registered Nurse - Emergency Room - Medford, OR](https://nursingjobs.now/jobs/cross-country-healthcare/travel-registered-nurse-emergency-room-medford-or?utm_source=github&utm_medium=nurse-ratio-list) | Cross Country Healthcare | Medford, OR | Dec 17 |
 | **1:4** | [Travel Registered Nurse - Emergency Room - Oregon City, OR](https://nursingjobs.now/jobs/cross-country-healthcare/travel-registered-nurse-emergency-room-oregon-city-or?utm_source=github&utm_medium=nurse-ratio-list) | Cross Country Healthcare | Oregon City, OR | Dec 17 |
 | **1:4** | [Travel Registered Nurse - Emergency Room - Springfield, OR](https://nursingjobs.now/jobs/cross-country-healthcare/travel-registered-nurse-emergency-room-springfield-or?utm_source=github&utm_medium=nurse-ratio-list) | Cross Country Healthcare | Springfield, OR | Dec 17 |
-| **1:2** | [Travel Registered Nurse - Intensive Care Unit - Portland, OR](https://nursingjobs.now/jobs/cross-country-healthcare/travel-registered-nurse-intensive-care-unit-portland-or?utm_source=github&utm_medium=nurse-ratio-list) | Cross Country Healthcare | Portland, OR | Dec 17 |
 | **1:1 to 1:3** | [Travel Registered Nurse - Labor And Delivery Department - Portland, OR](https://nursingjobs.now/jobs/cross-country-healthcare/travel-registered-nurse-labor-and-delivery-department-portland-or?utm_source=github&utm_medium=nurse-ratio-list) | Cross Country Healthcare | Portland, OR | Dec 17 |
 | **1:4** | [Travel Registered Nurse - Medical Surgical Oncology Floor - Portland, OR](https://nursingjobs.now/jobs/cross-country-healthcare/travel-registered-nurse-medical-surgical-oncology-floor-portland-or?utm_source=github&utm_medium=nurse-ratio-list) | Cross Country Healthcare | Portland, OR | Dec 17 |
 | **1:4** | [Travel Registered Nurse - Medical Surgical With Telemetry - Seaside, OR](https://nursingjobs.now/jobs/cross-country-healthcare/travel-registered-nurse-medical-surgical-with-telemetry-seaside-or?utm_source=github&utm_medium=nurse-ratio-list) | Cross Country Healthcare | Seaside, OR | Dec 17 |
 | **1:2 to 1:4** | [Travel RN Pediatric- Portland, Oregon - Portland, OR](https://nursingjobs.now/jobs/ghr-healthcare/travel-rn-pediatric-portland-oregon-portland-or?utm_source=github&utm_medium=nurse-ratio-list) | GHR Healthcare | Portland, OR | Dec 17 |
 | **1:2 to 1:4** | [Travel RN PICU- Portland, Oregon - Portland, OR](https://nursingjobs.now/jobs/ghr-healthcare/travel-rn-picu-portland-oregon-portland-or?utm_source=github&utm_medium=nurse-ratio-list) | GHR Healthcare | Portland, OR | Dec 17 |
-| **1:2** | [Travel RN - ICU - Milwaukie, OR](https://nursingjobs.now/jobs/american-traveler/travel-rn-icu-milwaukie-or?utm_source=github&utm_medium=nurse-ratio-list) | American Traveler | Milwaukie, OR | Dec 15 |
 | **1:4 to 1:6** | [Travel RN - Med/Surg - Oncology - Salem, OR](https://nursingjobs.now/jobs/american-traveler/travel-rn-med-surg-oncology-salem-or?utm_source=github&utm_medium=nurse-ratio-list) | American Traveler | Salem, OR | Dec 15 |
 | **1:4** | [Travel RN - Telemetry - Portland, OR](https://nursingjobs.now/jobs/american-traveler/travel-rn-telemetry-portland-or?utm_source=github&utm_medium=nurse-ratio-list) | American Traveler | Portland, OR | Dec 12 |
 | **1:3** | [Travel RN - Telemetry - Stepdown - Portland, OR](https://nursingjobs.now/jobs/american-traveler/travel-rn-telemetry-stepdown-portland-or?utm_source=github&utm_medium=nurse-ratio-list) | American Traveler | Portland, OR | Dec 12 |
@@ -64,6 +62,6 @@ Posted by staffing agencies, for a hospital their posting may not name.
 | **1:2** | [Travel RN - ICU - Roseburg, OR](https://nursingjobs.now/jobs/american-traveler/travel-rn-icu-roseburg-or?utm_source=github&utm_medium=nurse-ratio-list) | American Traveler | Roseburg, OR | Dec 7 |
 | **1:2** | [Travel Registered Nurse - Intensive Care Unit - Roseburg, OR](https://nursingjobs.now/jobs/cross-country-healthcare/travel-registered-nurse-intensive-care-unit-roseburg-or?utm_source=github&utm_medium=nurse-ratio-list) | Cross Country Healthcare | Roseburg, OR | Dec 4 |
 | **1:2** | [Travel RN - ICU - Medford, OR](https://nursingjobs.now/jobs/american-traveler/travel-rn-icu-medford-or?utm_source=github&utm_medium=nurse-ratio-list) | American Traveler | Medford, OR | Nov 27 |
-| **1:3** | [Travel RN - Labor & Delivery - Portland, OR](https://nursingjobs.now/jobs/american-traveler/travel-rn-labor-delivery-portland-or?utm_source=github&utm_medium=nurse-ratio-list) | American Traveler | Portland, OR | Nov 25 |
+| **1:1 to 1:3** | [Travel RN - Labor & Delivery - Portland, OR](https://nursingjobs.now/jobs/american-traveler/travel-rn-labor-delivery-portland-or?utm_source=github&utm_medium=nurse-ratio-list) | American Traveler | Portland, OR | Nov 25 |
 
 [All states](../README.md#by-state)

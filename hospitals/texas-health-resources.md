@@ -13,7 +13,8 @@ description: "The nurse-to-patient ratios Texas Health Resources states in 8 ope
 
 | Unit | Stated most often | Nine in ten postings within | Postings |
 |---|---|---|---:|
-| Step-down and progressive care | **1:4** | 1:4 | 3 |
+| Intensive care (ICU) | **1:2** | 1:2 | 3 |
+| Step-down and progressive care | **1:4** | 1:3 to 1:4 | 6 |
 | Telemetry | **1:5** | 1:4 to 1:5 | 3 |
 | Cardiac | **1:4** | 1:4 | 3 |
 

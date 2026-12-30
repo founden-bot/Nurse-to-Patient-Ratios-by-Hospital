@@ -21,7 +21,7 @@ description: "What 74 open nursing jobs in Arizona say about how many patients o
 | Labor and delivery, postpartum | **1:1** | 1:1 to 1:3 | 3 |
 | Pediatrics | **1:3 to 1:4** | 1:3 to 1:5 | 3 |
 | Cardiac | **1:3 to 1:4** | 1:3 to 1:5 | 3 |
-| Neurology | **1:3 to 1:4** | 1:3 to 1:4 | 3 |
+| Neurology | **1:3 to 1:6** | 1:3 to 1:6 | 3 |
 
 ## Posted by hospitals
 
@@ -29,13 +29,13 @@ description: "What 74 open nursing jobs in Arizona say about how many patients o
 |---|---|---|---|---|
 | **1:4** | [Registered Nurse (RN) - Main ED Days - Tucson, AZ](https://nursingjobs.now/jobs/tucson-medical-center/registered-nurse-rn-main-ed-days-tucson-az?utm_source=github&utm_medium=nurse-ratio-list) | Tucson Medical Center | Tucson, AZ | Dec 23 |
 | **1:5** | [Registered Nurse RN PCU Surgical Oncology](https://nursingjobs.now/jobs/banner-health/registered-nurse-rn-pcu-surgical-oncology?utm_source=github&utm_medium=nurse-ratio-list) | Banner Health | Sun City West, AZ | Dec 18 |
-| **1:3 to 1:4** | [Registered Nurse RN Neuro Trauma Progressive Care](https://nursingjobs.now/jobs/banner-health/registered-nurse-rn-neuro-trauma-progressive-care?utm_source=github&utm_medium=nurse-ratio-list) | Banner Health | Phoenix, AZ | Dec 17 |
+| **1:3 to 1:6** | [Registered Nurse RN Neuro Trauma Progressive Care](https://nursingjobs.now/jobs/banner-health/registered-nurse-rn-neuro-trauma-progressive-care?utm_source=github&utm_medium=nurse-ratio-list) | Banner Health | Phoenix, AZ | Dec 17 |
 | **1:4 to 1:5** | [Registered Nurse RN Cardiac PCU](https://nursingjobs.now/jobs/banner-health/registered-nurse-rn-cardiac-pcu?utm_source=github&utm_medium=nurse-ratio-list) | Banner Health | Sun City West, AZ and 1 more | Dec 16 |
-| **1:3 to 1:4** | [Registered Nurse RN Neuro Trauma PCU](https://nursingjobs.now/jobs/banner-health/registered-nurse-rn-neuro-trauma-pcu?utm_source=github&utm_medium=nurse-ratio-list) | Banner Health | Phoenix, AZ and 1 more | Dec 16 |
+| **1:3 to 1:6** | [Registered Nurse RN Neuro Trauma PCU](https://nursingjobs.now/jobs/banner-health/registered-nurse-rn-neuro-trauma-pcu?utm_source=github&utm_medium=nurse-ratio-list) | Banner Health | Phoenix, AZ and 1 more | Dec 16 |
 | **1:4** | [Registered Nurse RN Surgical Step Down](https://nursingjobs.now/jobs/banner-health/registered-nurse-rn-surgical-step-down?utm_source=github&utm_medium=nurse-ratio-list) | Banner Health | Sun City, AZ | Dec 16 |
 | **1:1 to 1:2** | [Cardiac Thoracic ICU Nurse](https://nursingjobs.now/jobs/commonspirit-health/cardiac-thoracic-icu-nurse?utm_source=github&utm_medium=nurse-ratio-list) | CommonSpirit Health | Phoenix, AZ | Dec 14 |
 | **1:4** | [Registered Nurse RN General Progressive Care](https://nursingjobs.now/jobs/banner-health/registered-nurse-rn-general-progressive-care?utm_source=github&utm_medium=nurse-ratio-list) | Banner Health | Phoenix, AZ and 1 more | Dec 9 |
-| **1:2** | [Nurse Neonatal ICU](https://nursingjobs.now/jobs/commonspirit-health/nurse-neonatal-icu?utm_source=github&utm_medium=nurse-ratio-list) | CommonSpirit Health | Chandler, AZ | Dec 9 |
+| **1:1 to 1:3** | [Nurse Neonatal ICU](https://nursingjobs.now/jobs/commonspirit-health/nurse-neonatal-icu?utm_source=github&utm_medium=nurse-ratio-list) | CommonSpirit Health | Chandler, AZ | Dec 9 |
 | **1:5** | [Registered Nurse Clinical Nurse Lead - Cardiac Care 600 - Tucson, AZ](https://nursingjobs.now/jobs/tucson-medical-center/registered-nurse-clinical-nurse-lead-cardiac-care-600-tucson-az?utm_source=github&utm_medium=nurse-ratio-list) | Tucson Medical Center | Tucson, AZ | Dec 8 |
 | **1:2** | [Registered Nurse (RN) ICU PRN](https://nursingjobs.now/jobs/lifepoint-health/registered-nurse-rn-icu-prn?utm_source=github&utm_medium=nurse-ratio-list) | LifePoint Health | Danville, VA and 5 more | Dec 7 |
 | **1:3 to 1:4** | [Registered Nurse - RN - Intermediate Medical Care - IMC](https://nursingjobs.now/jobs/lifepoint-health/registered-nurse-rn-intermediate-medical-care-imc?utm_source=github&utm_medium=nurse-ratio-list) | LifePoint Health | Lake Havasu City, AZ and 2 more | Nov 23 |
@@ -60,7 +60,7 @@ Posted by staffing agencies, for a hospital their posting may not name.
 | **1:5** | [Travel Registered Nurse - Medical Surgical With Telemetry - Prescott, AZ](https://nursingjobs.now/jobs/cross-country-healthcare/travel-registered-nurse-medical-surgical-with-telemetry-prescott-az?utm_source=github&utm_medium=nurse-ratio-list) | Cross Country Healthcare | Prescott, AZ | Dec 27 |
 | **1:6** | [Travel Registered Nurse - Medical Surgical With Telemetry - Tucson, AZ](https://nursingjobs.now/jobs/cross-country-healthcare/travel-registered-nurse-medical-surgical-with-telemetry-tucson-az?utm_source=github&utm_medium=nurse-ratio-list) | Cross Country Healthcare | Tucson, AZ | Dec 27 |
 | **1:2** | [Travel RN - Cardiovascular ICU - Phoenix, AZ](https://nursingjobs.now/jobs/american-traveler/travel-rn-cardiovascular-icu-phoenix-az?utm_source=github&utm_medium=nurse-ratio-list) | American Traveler | Phoenix, AZ | Dec 25 |
-| **1:2** | [Travel RN - ICU - Chandler, AZ](https://nursingjobs.now/jobs/american-traveler/travel-rn-icu-chandler-az?utm_source=github&utm_medium=nurse-ratio-list) | American Traveler | Chandler, AZ | Dec 25 |
+| **1:1 to 1:2** | [Travel RN - ICU - Chandler, AZ](https://nursingjobs.now/jobs/american-traveler/travel-rn-icu-chandler-az?utm_source=github&utm_medium=nurse-ratio-list) | American Traveler | Chandler, AZ | Dec 25 |
 | **1:5 to 1:6** | [Travel RN - Med/Surg Tele - Prescott Valley, AZ](https://nursingjobs.now/jobs/american-traveler/travel-rn-med-surg-tele-prescott-valley-az?utm_source=github&utm_medium=nurse-ratio-list) | American Traveler | Prescott Valley, AZ | Dec 25 |
 | **1:1 to 1:2** | [Travel Registered Nurse - Intensive Care Unit - Chandler, AZ](https://nursingjobs.now/jobs/cross-country-healthcare/travel-registered-nurse-intensive-care-unit-chandler-az?utm_source=github&utm_medium=nurse-ratio-list) | Cross Country Healthcare | Chandler, AZ | Dec 25 |
 | **1:1 to 1:2** | [Travel Registered Nurse - Intensive Care Unit - Prescott, AZ](https://nursingjobs.now/jobs/cross-country-healthcare/travel-registered-nurse-intensive-care-unit-prescott-az?utm_source=github&utm_medium=nurse-ratio-list) | Cross Country Healthcare | Prescott, AZ | Dec 25 |

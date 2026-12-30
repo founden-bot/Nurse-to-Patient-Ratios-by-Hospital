@@ -1733,25 +1733,6 @@
    "url": "https://nursingjobs.now/jobs/cross-country-healthcare/travel-registered-nurse-emergency-room-san-tan-valley-az"
   },
   {
-   "title": "Travel Registered Nurse - Intensive Care Unit - Cincinnati, OH",
-   "employer": "Cross Country Healthcare",
-   "employer_slug": "cross-country-healthcare",
-   "agency": true,
-   "units": [
-    "icu"
-   ],
-   "patients_low": 2,
-   "patients_high": 2,
-   "quote": "...and medicine overflow patients Typical nurse-to-patient ratios are 1:2 and 1:3 for lower-acuity patients Floating to equivalent Intensive Care Unit (ICU)...",
-   "place": "Cincinnati, OH",
-   "states": [
-    "OH"
-   ],
-   "pay": "$2,234–$2,375/wk",
-   "posted": "2026-12-28",
-   "url": "https://nursingjobs.now/jobs/cross-country-healthcare/travel-registered-nurse-intensive-care-unit-cincinnati-oh"
-  },
-  {
    "title": "Travel Registered Nurse - Intensive Care Unit - Lincoln, NE",
    "employer": "Cross Country Healthcare",
    "employer_slug": "cross-country-healthcare",
@@ -2840,7 +2821,7 @@
     "cardiac"
    ],
    "patients_low": 1,
-   "patients_high": 1,
+   "patients_high": 2,
    "quote": "...adult, with occasional adult CHD patients Nurse to patient ratio is 1:1 and 1:2 for ICU status, 1:3 for stepdown/non-ICU Night shift schedule from 18:45 to...",
    "place": "Austin, TX",
    "states": [
@@ -2877,7 +2858,7 @@
    "units": [
     "icu"
    ],
-   "patients_low": 2,
+   "patients_low": 1,
    "patients_high": 2,
    "quote": "...surgeries. The unit consists of 16 beds with a patient ratio of 1:2, and 1:1 for certain device patients. The care team includes an intensivist available...",
    "place": "Nashville, TN",
@@ -4360,7 +4341,7 @@
    "units": [
     "icu"
    ],
-   "patients_low": 2,
+   "patients_low": 1,
    "patients_high": 2,
    "quote": "...ICU with a 12-bed overflow unit Nurse:Patient ratios of 1:2 and 1:1 Days shift schedule at 36 hours per week Weekend requirement of 3 shifts per...",
    "place": "Chandler, AZ",
@@ -5055,9 +5036,9 @@
    "units": [
     "nicu"
    ],
-   "patients_low": 2,
-   "patients_high": 2,
-   "quote": "...in the NICU setting. Experience managing patient ratios of 1:1, 1:2, or 1:3. Certifications/Licensure Current BLS certification. Neonatal Resuscitation...",
+   "patients_low": 1,
+   "patients_high": 3,
+   "quote": "...in the NICU setting. Experience managing patient ratios of 1:1, 1:2, or 1:3. Certifications/Licensure Current BLS certification. Neonatal...",
    "place": "Spokane, WA",
    "states": [
     "WA"
@@ -6014,7 +5995,7 @@
     "nicu"
    ],
    "patients_low": 1,
-   "patients_high": 1,
+   "patients_high": 2,
    "quote": "...with 20 beds in an acute care hospital setting Patient ratios of 1:1 and 1:2 Common diagnoses include congenital abnormalities, feeders/growers, and...",
    "place": "San Bernadino, CA",
    "states": [
@@ -8144,7 +8125,7 @@
     "med-surg"
    ],
    "patients_low": 5,
-   "patients_high": 5,
+   "patients_high": 6,
    "quote": "...198-bed, Level III trauma center 43-bed unit with patient ratios of 1:5 and 1:6 Adult patient population (18 years and older) Common diagnoses include...",
    "place": "Farmington, NM",
    "states": [
@@ -9318,7 +9299,7 @@
    "units": [
     "icu"
    ],
-   "patients_low": 2,
+   "patients_low": 1,
    "patients_high": 2,
    "quote": "...patients across two floors. Expected nurse-to-patient ratios are 1:2, or 1:1 when patient acuity requires. Common patient conditions include sepsis,...",
    "place": "Springfield, MA",
@@ -9414,7 +9395,7 @@
     "med-surg"
    ],
    "patients_low": 5,
-   "patients_high": 5,
+   "patients_high": 6,
    "quote": "...Medical unit with approximately 43 beds. Typical patient ratios are 1:5 and 1:6. Patient population includes adults and geriatric patients. Common diagnoses...",
    "place": "Farmington, NM",
    "states": [
@@ -9661,9 +9642,9 @@
     "icu",
     "pediatrics"
    ],
-   "patients_low": 2,
+   "patients_low": 1,
    "patients_high": 2,
-   "quote": "...a 12- bed intensive care unit. The staffing ratio is ideally 1:1, or 1:2 depending on the acuity of the patients. Our patient population consists of actual or...",
+   "quote": "...is a 12- bed intensive care unit. The staffing ratio is ideally 1:1, or 1:2 depending on the acuity of the patients. Our patient population consists of...",
    "place": "Greenville, NC",
    "states": [
     "NC"
@@ -10250,7 +10231,7 @@
     "icu"
    ],
    "patients_low": 1,
-   "patients_high": 1,
+   "patients_high": 2,
    "quote": "...preferred (CABG/TAVR 24-48 hrs post op) RN to patient ratios of 1:1, 1:2, and rarely 1:3 based on acuity 12-hour day shifts totaling 36 hours per week on...",
    "place": "Rapid City, SD",
    "states": [
@@ -10306,8 +10287,8 @@
    "units": [
     "labor-and-delivery"
    ],
-   "patients_low": 2,
-   "patients_high": 2,
+   "patients_low": 1,
+   "patients_high": 3,
    "quote": "...in the LDRP unit of an acute care hospital Couplet care ratios of 1:2, 1:1, and 1:3 High-risk OB and high-risk antepartum patient population Night shift,...",
    "place": "Florence, SC",
    "states": [
@@ -10713,7 +10694,7 @@
     "icu",
     "nicu"
    ],
-   "patients_low": 3,
+   "patients_low": 1,
    "patients_high": 3,
    "quote": "...includes 1 charge nurse and up to 4 RNs per shift Patient ratios of 1:3 and 1:1 depending on acuity Uses HFNC, ventilators, SiPAP, HFOV, central lines, PIVs,...",
    "place": "Brownsville, TX",
@@ -11499,23 +11480,6 @@
    "pay": null,
    "posted": "2026-12-22",
    "url": "https://nursingjobs.now/jobs/baylor-scott-and-white-health/rn-ecmo-icu"
-  },
-  {
-   "title": "RN ECMO Specialist",
-   "employer": "Baylor Scott & White Health",
-   "employer_slug": "baylor-scott-and-white-health",
-   "agency": false,
-   "units": [],
-   "patients_low": 3,
-   "patients_high": 3,
-   "quote": "...post cardiac arrest. Patient Ratios: ECMO Specialist to pump ratio 1:3 Department Specifics: 10 dedicated ECMO beds located inside CTTICU, dedicated ICU...",
-   "place": "Dallas, TX",
-   "states": [
-    "TX"
-   ],
-   "pay": null,
-   "posted": "2026-12-22",
-   "url": "https://nursingjobs.now/jobs/baylor-scott-and-white-health/rn-ecmo-specialist"
   },
   {
    "title": "RN IMC FT Nights",
@@ -12312,7 +12276,7 @@
     "cardiac"
    ],
    "patients_low": 3,
-   "patients_high": 3,
+   "patients_high": 4,
    "quote": "...sees open-heart patients post-op. Typical nurse to patient ratio is 1:3, or 1:4, with a free charge available on all shifts. This is a great unit for anyone...",
    "place": "Spartanburg, SC",
    "states": [
@@ -13142,7 +13106,7 @@
    "units": [
     "operating-room"
    ],
-   "patients_low": 5,
+   "patients_low": 1,
    "patients_high": 5,
    "quote": "...and thoracic cases Patient ratios vary per ASPAN guidelines: 1:5, 1:1, 1:2, and 1:3 Shifts are 3x12 hours on evenings or nights with start times...",
    "place": "Bellingham, WA",
@@ -13300,7 +13264,7 @@
     "telemetry"
    ],
    "patients_low": 3,
-   "patients_high": 3,
+   "patients_high": 4,
    "quote": "...and transplant patients 38-bed unit with average patient ratios of 1:3, 1:4, or 1:4-5 for MedSurg patients Night shift schedule: 12-hour shifts, 7p-7:30a,...",
    "place": "Boston, MA",
    "states": [
@@ -14546,26 +14510,6 @@
    "pay": "$1,680/wk",
    "posted": "2026-12-21",
    "url": "https://nursingjobs.now/jobs/cross-country-healthcare/travel-registered-nurse-intensive-care-unit-kingwood-tx"
-  },
-  {
-   "title": "Travel Registered Nurse - Intensive Care Unit Neurological - Springfield, MO",
-   "employer": "Cross Country Healthcare",
-   "employer_slug": "cross-country-healthcare",
-   "agency": true,
-   "units": [
-    "icu",
-    "neuro"
-   ],
-   "patients_low": 2,
-   "patients_high": 2,
-   "quote": "...health information. Patient assignments may include ratios of 1:2 and 1:3 for step-down patients. Black scrubs are required. Influenza vaccination or...",
-   "place": "Springfield, MO",
-   "states": [
-    "MO"
-   ],
-   "pay": "$1,843/wk",
-   "posted": "2026-12-21",
-   "url": "https://nursingjobs.now/jobs/cross-country-healthcare/travel-registered-nurse-intensive-care-unit-neurological-springfield-mo"
   },
   {
    "title": "Travel Registered Nurse - Intensive Care Unit - Texas City, TX",
@@ -16644,9 +16588,9 @@
    "units": [
     "nicu"
    ],
-   "patients_low": 2,
-   "patients_high": 2,
-   "quote": "...nurse on each shift. The unit operates with patient ratios of 1:1, 1:2, or 1:3, allowing for focused and attentive care. The preferred documentation system...",
+   "patients_low": 1,
+   "patients_high": 3,
+   "quote": "...charge nurse on each shift. The unit operates with patient ratios of 1:1, 1:2, or 1:3, allowing for focused and attentive care. The preferred documentation...",
    "place": "Riverside, CA",
    "states": [
     "CA"
@@ -20431,7 +20375,7 @@
     "icu"
    ],
    "patients_low": 1,
-   "patients_high": 1,
+   "patients_high": 2,
    "quote": "...ICU within a Level III trauma center Adult patient population with 1:1 and 1:2 patient ratios Uses Cerner EHR system 7A-7P shift schedule with 36 guaranteed...",
    "place": "Farmington, NM",
    "states": [
@@ -21483,7 +21427,7 @@
     "neuro"
    ],
    "patients_low": 3,
-   "patients_high": 4,
+   "patients_high": 6,
    "quote": "...nurses in the plan of care for the patient. Ratios flex between 1:3-4 and 1:6 in an RN/LPN team model. This is a Night shift and will require 3 shifts...",
    "place": "Phoenix, AZ",
    "states": [
@@ -22163,9 +22107,9 @@
     "icu",
     "cardiac"
    ],
-   "patients_low": 2,
+   "patients_low": 1,
    "patients_high": 2,
-   "quote": "...required. Additional Information: Typical patient ratios are 1:1 and 1:2. Patient population includes post-open-heart surgery, vascular surgery,...",
+   "quote": "...may be required. Additional Information: Typical patient ratios are 1:1 and 1:2. Patient population includes post-open-heart surgery, vascular surgery,...",
    "place": "Spokane, WA",
    "states": [
     "WA"
@@ -22385,25 +22329,6 @@
    "pay": "$2,264/wk",
    "posted": "2026-12-17",
    "url": "https://nursingjobs.now/jobs/cross-country-healthcare/travel-registered-nurse-intensive-care-unit-neurological-olympia-wa"
-  },
-  {
-   "title": "Travel Registered Nurse - Intensive Care Unit - Portland, OR",
-   "employer": "Cross Country Healthcare",
-   "employer_slug": "cross-country-healthcare",
-   "agency": true,
-   "units": [
-    "icu"
-   ],
-   "patients_low": 2,
-   "patients_high": 2,
-   "quote": "...before the start of the shift. Expected patient ratios are 1:1, 1:2, or 1:3 for medical-surgical overflow patients. Patient population includes adults...",
-   "place": "Portland, OR",
-   "states": [
-    "OR"
-   ],
-   "pay": "$2,340–$2,881/wk",
-   "posted": "2026-12-17",
-   "url": "https://nursingjobs.now/jobs/cross-country-healthcare/travel-registered-nurse-intensive-care-unit-portland-or"
   },
   {
    "title": "Travel Registered Nurse - Intensive Care Unit - Reston, VA",
@@ -23135,9 +23060,9 @@
     "icu",
     "nicu"
    ],
-   "patients_low": 2,
-   "patients_high": 2,
-   "quote": "...for neonatal patients with typical nurse-to-patient ratios of 1:1, 1:2, or 1:3. Responsibilities may include neonatal ventilator management, high-flow...",
+   "patients_low": 1,
+   "patients_high": 3,
+   "quote": "...care for neonatal patients with typical nurse-to-patient ratios of 1:1, 1:2, or 1:3. Responsibilities may include neonatal ventilator management, high-flow...",
    "place": "Spokane, WA",
    "states": [
     "WA"
@@ -25725,7 +25650,7 @@
     "labor-and-delivery"
    ],
    "patients_low": 1,
-   "patients_high": 1,
+   "patients_high": 2,
    "quote": "...PCTs, CSTs, and RNs on both day and night shifts Patient ratios of 1:1 and 1:2 Equipment used includes Baxter pumps and Philips electronic fetal monitoring...",
    "place": "Asheville, NC",
    "states": [
@@ -25763,7 +25688,7 @@
     "labor-and-delivery"
    ],
    "patients_low": 1,
-   "patients_high": 1,
+   "patients_high": 3,
    "quote": "...additional beds for triage and outpatient testing Patient ratios of 1:1, 1:2, and 1:3 depending on acuity Night shift schedule, 7:00PM-7:00AM 10-week...",
    "place": "Thousand Oaks, CA",
    "states": [
@@ -25975,7 +25900,7 @@
     "med-surg",
     "oncology"
    ],
-   "patients_low": 5,
+   "patients_low": 4,
    "patients_high": 5,
    "quote": "...though chemo administration is not required Patient ratios of 1:5, or 1:4 when a patient is receiving chemo Uses Cerner EMR 12-hour day shifts...",
    "place": "Redding, CA",
@@ -26208,7 +26133,7 @@
     "pediatrics"
    ],
    "patients_low": 1,
-   "patients_high": 1,
+   "patients_high": 2,
    "quote": "...and blood disorder cases RN to patient ratios vary by acuity: 2:1, 1:1, or 1:2 12-hour night shifts, 1900-0700, 36 hours per week Weekend rotation every...",
    "place": "Charlotte, NC",
    "states": [
@@ -26464,7 +26389,7 @@
     "neuro"
    ],
    "patients_low": 3,
-   "patients_high": 4,
+   "patients_high": 6,
    "quote": "...nurses in the plan of care for the patient. Ratios flex between 1:3-4 and 1:6 in an RN/LPN team model. This opening is for full time day shift positions...",
    "place": "Phoenix, AZ and 1 more",
    "states": [
@@ -26511,23 +26436,6 @@
    "pay": null,
    "posted": "2026-12-16",
    "url": "https://nursingjobs.now/jobs/baylor-scott-and-white-health/cvicu-rn-nights"
-  },
-  {
-   "title": "ECMO Specialist RN",
-   "employer": "Baylor Scott & White Health",
-   "employer_slug": "baylor-scott-and-white-health",
-   "agency": false,
-   "units": [],
-   "patients_low": 3,
-   "patients_high": 3,
-   "quote": "...post cardiac arrest. Patient Ratios: ECMO Specialist to pump ratio 1:3 SHIFT : 7:00pm -7:00am FT Night Department Specifics: 10 dedicated ECMO beds located...",
-   "place": "Dallas, TX",
-   "states": [
-    "TX"
-   ],
-   "pay": null,
-   "posted": "2026-12-16",
-   "url": "https://nursingjobs.now/jobs/baylor-scott-and-white-health/ecmo-specialist-rn"
   },
   {
    "title": "L&D Nights RN",
@@ -27535,6 +27443,25 @@
    "url": "https://nursingjobs.now/jobs/american-traveler/travel-rn-icu-chattanooga-tn"
   },
   {
+   "title": "Travel RN - ICU - Dallas, TX",
+   "employer": "American Traveler",
+   "employer_slug": "american-traveler",
+   "agency": true,
+   "units": [
+    "icu"
+   ],
+   "patients_low": 1,
+   "patients_high": 2,
+   "quote": "...28-bed Cardiovascular Intensive Care Unit (CVICU) Patient ratios of 1:1 to 1:2, with 1:3 when holding PCU patients Equipment used includes PA catheters,...",
+   "place": "Dallas, TX",
+   "states": [
+    "TX"
+   ],
+   "pay": "$1,845–$1,931/wk",
+   "posted": "2026-12-15",
+   "url": "https://nursingjobs.now/jobs/american-traveler/travel-rn-icu-dallas-tx"
+  },
+  {
    "title": "Travel RN - ICU Float - Glendale, AZ",
    "employer": "American Traveler",
    "employer_slug": "american-traveler",
@@ -27573,7 +27500,7 @@
    "url": "https://nursingjobs.now/jobs/american-traveler/travel-rn-icu-lafayette-in"
   },
   {
-   "title": "Travel RN - ICU - Milwaukie, OR",
+   "title": "Travel RN - ICU - Odessa, TX",
    "employer": "American Traveler",
    "employer_slug": "american-traveler",
    "agency": true,
@@ -27581,15 +27508,15 @@
     "icu"
    ],
    "patients_low": 2,
-   "patients_high": 2,
-   "quote": "...transferred to a larger Providence facility Patient ratios of 1:1, 1:2, or 1:3 for Med Surg overflow patients Night shift schedule, 4x12 hours from 20:00 to...",
-   "place": "Milwaukie, OR",
+   "patients_high": 3,
+   "quote": "...AM to 7:00 PM 36 or 48 hours per week considered Patient ratio of 1:2-3 Must be willing to float to MS/Tele and ER for CC holds Cerner charting system...",
+   "place": "Odessa, TX",
    "states": [
-    "OR"
+    "TX"
    ],
-   "pay": "$2,519–$3,219/wk",
+   "pay": "$2,900–$3,056/wk",
    "posted": "2026-12-15",
-   "url": "https://nursingjobs.now/jobs/american-traveler/travel-rn-icu-milwaukie-or"
+   "url": "https://nursingjobs.now/jobs/american-traveler/travel-rn-icu-odessa-tx"
   },
   {
    "title": "Travel RN - ICU - Orangeburg, SC",
@@ -27693,7 +27620,7 @@
     "labor-and-delivery"
    ],
    "patients_low": 1,
-   "patients_high": 1,
+   "patients_high": 2,
    "quote": "...diabetes, preeclampsia, and hypertension RN to patient ratios of 1:1 and 1:2 per AWHONN standards Supported by surgical tech, charge nurse, phlebotomy,...",
    "place": "High Point, NC",
    "states": [
@@ -28004,9 +27931,9 @@
    "units": [
     "operating-room"
    ],
-   "patients_low": 2,
+   "patients_low": 1,
    "patients_high": 2,
-   "quote": "...anesthesia Patient ratios follow ASPAN standards, ranging from 1:1, 1:2, or 2:1 Uses cardiac monitors, IV equipment, SCDs, nasal O2, Omni Cell, and blanket...",
+   "quote": "...anesthesia Patient ratios follow ASPAN standards, ranging from 1:1, 1:2, or 2:1 Uses cardiac monitors, IV equipment, SCDs, nasal O2, Omni Cell, and...",
    "place": "Wilson, NC",
    "states": [
     "NC"
@@ -28911,7 +28838,7 @@
     "oncology"
    ],
    "patients_low": 1,
-   "patients_high": 1,
+   "patients_high": 3,
    "quote": "...for hematology and bone marrow transplant patients Patient ratios of 1:1, 1:2, and 1:3 depending on acuity Equipment includes vents, Alaris pumps, Phillips...",
    "place": "Indianapolis, IN",
    "states": [
@@ -29047,7 +28974,7 @@
     "operating-room"
    ],
    "patients_low": 1,
-   "patients_high": 1,
+   "patients_high": 2,
    "quote": "...Care Unit (PACU) of an acute care hospital Patient ratios of 1:1 and 1:2 Day shift, 4x10-hour shifts, alternating weekdays with alternating start...",
    "place": "Orangeburg, SC",
    "states": [
@@ -30450,7 +30377,7 @@
     "icu"
    ],
    "patients_low": 1,
-   "patients_high": 1,
+   "patients_high": 2,
    "quote": "...other weekend required 6-week contract length Patient ratios of 1:1, 1:2, and occasionally 1:3 Nurses are expected to support both critical and...",
    "place": "Elmhurst, IL",
    "states": [
@@ -31392,7 +31319,7 @@
    "units": [
     "icu"
    ],
-   "patients_low": 2,
+   "patients_low": 1,
    "patients_high": 2,
    "quote": "...SICU/MICU unit with 35 MICU beds and 34 SICU beds Patient ratios of 1:2 and 1:1 Unit staffed with one secretary in SICU and one PCT in MICU Uses tele...",
    "place": "Riverside, CA",
@@ -32211,7 +32138,7 @@
     "med-surg"
    ],
    "patients_low": 4,
-   "patients_high": 4,
+   "patients_high": 5,
    "quote": "...the 2nd floor of an acute care hospital, 34 beds Patient ratios of 1:4 and 1:5 Cares for orthopedic patients (hips, knees, shoulders, spine, fractures) and...",
    "place": "Silverdale, WA",
    "states": [
@@ -32481,8 +32408,8 @@
     "icu",
     "nicu"
    ],
-   "patients_low": 2,
-   "patients_high": 2,
+   "patients_low": 1,
+   "patients_high": 3,
    "quote": "...ensures optimal care with dedicated nurse-to-patient ratios (1:1, 1:2, or 1:3 based on acuity). To be successful in this role, you will possess keen...",
    "place": "Chandler, AZ",
    "states": [
@@ -34682,7 +34609,7 @@
    "units": [
     "icu"
    ],
-   "patients_low": 5,
+   "patients_low": 1,
    "patients_high": 5,
    "quote": "...staffed beds PACU/Recovery Room unit with 16 beds Patient ratios of 1:5, 1:1, 1:2, and 1:3 per ASPAN guidelines Cares for patients across the lifespan...",
    "place": "Bellingham, WA",
@@ -36167,7 +36094,7 @@
     "cardiac"
    ],
    "patients_low": 2,
-   "patients_high": 2,
+   "patients_high": 3,
    "quote": "...and thoracic surgeries. The nurse patient ratio is a mix of 1:2 and 1:3 on all shifts. We are a dynamic team that is focused on promoting a welcoming...",
    "place": "Minneapolis, MN",
    "states": [
@@ -36206,7 +36133,7 @@
     "neuro"
    ],
    "patients_low": 4,
-   "patients_high": 4,
+   "patients_high": 5,
    "quote": "...patient acuity needs, with ideal nurse-to-patient assignments of 1:4, and 1:5-6 for lower acuity patients, ensuring the delivery of exceptional,...",
    "place": "Charlotte, NC",
    "states": [
@@ -36514,9 +36441,9 @@
     "icu",
     "nicu"
    ],
-   "patients_low": 2,
-   "patients_high": 2,
-   "quote": "...1900-0700, 36 hours per week Patient ratios vary by acuity: 1:1, 1:2, 1:3 Treats respiratory, cardiac, neuro, GI/GU, musculoskeletal, and endocrine...",
+   "patients_low": 1,
+   "patients_high": 3,
+   "quote": "...shifts, 1900-0700, 36 hours per week Patient ratios vary by acuity: 1:1, 1:2, 1:3 Treats respiratory, cardiac, neuro, GI/GU, musculoskeletal, and endocrine...",
    "place": "Charlotte, NC",
    "states": [
     "NC"
@@ -37804,25 +37731,6 @@
    "url": "https://nursingjobs.now/jobs/american-traveler/travel-rn-med-surg-waupun-wi"
   },
   {
-   "title": "Travel RN - PACU - Bismarck, ND",
-   "employer": "American Traveler",
-   "employer_slug": "american-traveler",
-   "agency": true,
-   "units": [
-    "operating-room"
-   ],
-   "patients_low": 2,
-   "patients_high": 2,
-   "quote": "...covering both Phase 1 and Phase 2 recovery Nurse-to-patient ratio of 1:2, or 1:1 for pediatric or higher acuity patients Mixed patient population including...",
-   "place": "Bismarck, ND",
-   "states": [
-    "ND"
-   ],
-   "pay": "$2,467/wk",
-   "posted": "2026-11-26",
-   "url": "https://nursingjobs.now/jobs/american-traveler/travel-rn-pacu-bismarck-nd"
-  },
-  {
    "title": "Travel RN - Pediatric ICU - Omaha, NE",
    "employer": "American Traveler",
    "employer_slug": "american-traveler",
@@ -37984,9 +37892,9 @@
    "units": [
     "labor-and-delivery"
    ],
-   "patients_low": 3,
+   "patients_low": 1,
    "patients_high": 3,
-   "quote": "...per month High Risk OB patient population Patient ratios of 1:1 and 1:3 Day shift (3a-3p) and night shift (11a-11p), 3x12-hour schedules Every other weekend...",
+   "quote": "...births per month High Risk OB patient population Patient ratios of 1:1 and 1:3 Day shift (3a-3p) and night shift (11a-11p), 3x12-hour schedules Every other...",
    "place": "Portland, OR",
    "states": [
     "OR"
@@ -38371,7 +38279,7 @@
     "cardiac"
    ],
    "patients_low": 3,
-   "patients_high": 3,
+   "patients_high": 4,
    "quote": "...sees open-heart patients post-op. Typical nurse to patient ratio is 1:3, or 1:4, with a free charge available on all shifts. This is a great unit for anyone...",
    "place": "Spartanburg, SC",
    "states": [
@@ -38623,7 +38531,7 @@
     "pediatrics"
    ],
    "patients_low": 1,
-   "patients_high": 1,
+   "patients_high": 2,
    "quote": "...trauma, or complex post-surgical needs Nurse-to-patient ratios of 1:1 and 1:2 in PICU, 1:1 to 1:3 in NICU, and 1:3-4 in General Pediatrics Utilizes Epic...",
    "place": "Fargo, ND",
    "states": [
@@ -38931,7 +38839,7 @@
     "cardiac"
    ],
    "patients_low": 2,
-   "patients_high": 2,
+   "patients_high": 3,
    "quote": "...IMC is a 22 bed unit. The nurse patient ratio is a mix of 1:2 and 1:3 on all shifts. Patients require cardiac monitoring and some form of...",
    "place": "Minneapolis, MN",
    "states": [
@@ -39023,7 +38931,7 @@
    "employer_slug": "cross-country-healthcare",
    "agency": true,
    "units": [],
-   "patients_low": 2,
+   "patients_low": 1,
    "patients_high": 2,
    "quote": "...patients treated daily. Typical nurse-to-patient ratios are 1:2, or 1:1 for pediatric and higher-acuity patients. The unit provides recovery care for...",
    "place": "Bismarck, ND",
@@ -39277,7 +39185,7 @@
     "cardiac"
    ],
    "patients_low": 1,
-   "patients_high": 1,
+   "patients_high": 2,
    "quote": "...replacement therapy) RN to patient ratios vary by acuity: 2:1, 1:1, or 1:2 12-hour night shifts, 1900-0700, 36 hours per week on a 6-week schedule cycle...",
    "place": "Charlotte, NC",
    "states": [
@@ -39544,7 +39452,7 @@
     "pediatrics"
    ],
    "patients_low": 3,
-   "patients_high": 3,
+   "patients_high": 5,
    "quote": "...pediatric oncology patients in a 19-bed unit with patient ratios of 1:3, 1:4, and 1:5. The role requires attention to detail, organization, and pediatric...",
    "place": "Asheville, NC",
    "states": [
