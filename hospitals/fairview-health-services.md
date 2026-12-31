@@ -5,7 +5,7 @@ description: "The nurse-to-patient ratios Fairview Health Services states in 5 o
 
 # Fairview Health Services Nurse-to-Patient Ratios
 
-**Fairview Health Services states 1:1 to 1:5 across 5 open nursing jobs in Minnesota. Updated Dec 29, 2026.**
+**Fairview Health Services states 1:1 to 1:5 across 5 open nursing jobs in Minnesota. Updated Dec 30, 2026.**
 
 > A ratio here is what the posting says for that unit on the day it was posted, not a promise and not the hospital's average. A posting that gives one for days and another for nights is listed with its first, so open it. In the interview, ask what the ratio was on the last three shifts.
 

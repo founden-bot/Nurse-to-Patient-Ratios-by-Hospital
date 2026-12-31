@@ -5,7 +5,7 @@ description: "The nurse-to-patient ratios Duke Health states in 3 open nursing j
 
 # Duke Health Nurse-to-Patient Ratios
 
-**Duke Health states 1:3 to 1:5 across 3 open nursing jobs in North Carolina. Updated Dec 29, 2026.**
+**Duke Health states 1:3 to 1:5 across 3 open nursing jobs in North Carolina. Updated Dec 30, 2026.**
 
 > A ratio here is what the posting says for that unit on the day it was posted, not a promise and not the hospital's average. A posting that gives one for days and another for nights is listed with its first, so open it. In the interview, ask what the ratio was on the last three shifts.
 

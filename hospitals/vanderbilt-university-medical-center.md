@@ -1,11 +1,11 @@
 ---
 title: "Vanderbilt University Medical Center Nurse-to-Patient Ratios"
-description: "The nurse-to-patient ratios Vanderbilt University Medical Center states in 15 open nursing jobs, by unit. Updated every day."
+description: "The nurse-to-patient ratios Vanderbilt University Medical Center states in 16 open nursing jobs, by unit. Updated every day."
 ---
 
 # Vanderbilt University Medical Center Nurse-to-Patient Ratios
 
-**Vanderbilt University Medical Center states 1:2 to 1:6 across 15 open nursing jobs in Tennessee. Updated Dec 29, 2026.**
+**Vanderbilt University Medical Center states 1:2 to 1:6 across 16 open nursing jobs in Tennessee. Updated Dec 30, 2026.**
 
 > A ratio here is what the posting says for that unit on the day it was posted, not a promise and not the hospital's average. A posting that gives one for days and another for nights is listed with its first, so open it. In the interview, ask what the ratio was on the last three shifts.
 
@@ -17,6 +17,7 @@ description: "The nurse-to-patient ratios Vanderbilt University Medical Center s
 
 ## The jobs, in the postings' own words
 
+- **1:5 to 1:6** [Registered Nurse, Acute Care of the Elderly, Nights (Premium Pay) - VUH](https://nursingjobs.now/jobs/vanderbilt-university-medical-center/registered-nurse-acute-care-of-the-elderly-nights-premium-pay-vuh?utm_source=github&utm_medium=nurse-ratio-list), Nashville, TN, posted Dec 29: "... YOU'LL DO On 7RW, we are a 22 bed unit with a ratio of 1:5-6. We care for individuals aged 65 and older, with complex conditions, including:"
 - **1:5 to 1:6** [Assistant Nurse Manager, Acute Care of the Elderly Nights - VUH](https://nursingjobs.now/jobs/vanderbilt-university-medical-center/assistant-nurse-manager-acute-care-of-the-elderly-nights-vuh?utm_source=github&utm_medium=nurse-ratio-list), Nashville, TN, posted Dec 28: "... UNIT This is 22 bed unit with a nurse to patient ratio of 1:5-6. We generally care for patients who are 65 years of age or older who may ..."
 - **1:5 to 1:6** [Assistant Nurse Manager (CSL), Medical Surgical (6RW), Nights - VUH](https://nursingjobs.now/jobs/vanderbilt-university-medical-center/assistant-nurse-manager-csl-medical-surgical-6rw-nights-vuh?utm_source=github&utm_medium=nurse-ratio-list), Nashville, TN, posted Dec 28: "... UNIT This is 16 bed unit with a nurse to patient ratio of 1:5-6. We care for adult patients age 18 and older who are being treated for various"
 - **1:4** [Registered Nurse, 9N Surgical Stepdown, Nights - VUH](https://nursingjobs.now/jobs/vanderbilt-university-medical-center/registered-nurse-9n-surgical-stepdown-nights-vuh?utm_source=github&utm_medium=nurse-ratio-list), Nashville, TN, posted Dec 28: "... North is a 31 bed Surgical Stepdown unit with a ratio of 1:4. We care for patients requiring surgical intervention, including: thoracic ..."

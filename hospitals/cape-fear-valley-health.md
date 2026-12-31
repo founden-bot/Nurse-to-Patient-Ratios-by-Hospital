@@ -5,7 +5,7 @@ description: "The nurse-to-patient ratios Cape Fear Valley Health states in 9 op
 
 # Cape Fear Valley Health Nurse-to-Patient Ratios
 
-**Cape Fear Valley Health states 1:4 to 1:6 across 9 open nursing jobs in North Carolina. Updated Dec 29, 2026.**
+**Cape Fear Valley Health states 1:4 to 1:6 across 9 open nursing jobs in North Carolina. Updated Dec 30, 2026.**
 
 > A ratio here is what the posting says for that unit on the day it was posted, not a promise and not the hospital's average. A posting that gives one for days and another for nights is listed with its first, so open it. In the interview, ask what the ratio was on the last three shifts.
 

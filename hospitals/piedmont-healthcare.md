@@ -5,7 +5,7 @@ description: "The nurse-to-patient ratios Piedmont Healthcare states in 4 open n
 
 # Piedmont Healthcare Nurse-to-Patient Ratios
 
-**Piedmont Healthcare states 1:1 to 1:6 across 4 open nursing jobs in Georgia. Updated Dec 29, 2026.**
+**Piedmont Healthcare states 1:1 to 1:6 across 4 open nursing jobs in Georgia. Updated Dec 30, 2026.**
 
 > A ratio here is what the posting says for that unit on the day it was posted, not a promise and not the hospital's average. A posting that gives one for days and another for nights is listed with its first, so open it. In the interview, ask what the ratio was on the last three shifts.
 

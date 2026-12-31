@@ -1,11 +1,11 @@
 ---
 title: "Nurse-to-Patient Ratios in Oklahoma"
-description: "What 22 open nursing jobs in Oklahoma say about how many patients one nurse gets, by unit and by hospital. Updated every day."
+description: "What 24 open nursing jobs in Oklahoma say about how many patients one nurse gets, by unit and by hospital. Updated every day."
 ---
 
 # Nurse-to-Patient Ratios in Oklahoma
 
-**22 open nursing jobs in Oklahoma state a ratio, 1 of them posted by the hospital or its health system. Updated Dec 29, 2026.**
+**24 open nursing jobs in Oklahoma state a ratio, 1 of them posted by the hospital or its health system. Updated Dec 30, 2026.**
 
 > A ratio here is what the posting says for that unit on the day it was posted, not a promise and not the hospital's average. A posting that gives one for days and another for nights is listed with its first, so open it. In the interview, ask what the ratio was on the last three shifts.
 
@@ -13,7 +13,7 @@ description: "What 22 open nursing jobs in Oklahoma say about how many patients 
 
 | Unit | Stated most often | Nine in ten postings within | Postings |
 |---|---|---|---:|
-| Intensive care (ICU) | **1:2** | 1:2 | 3 |
+| Intensive care (ICU) | **1:2** | 1:1 to 1:2 | 5 |
 | Step-down and progressive care | **1:4** | 1:3 to 1:5 | 4 |
 | Medical-surgical | **1:5** | 1:5 to 1:6 | 8 |
 
@@ -32,18 +32,20 @@ Posted by staffing agencies, for a hospital their posting may not name.
 | **1:2** | [Travel RN ICU — Tulsa, OK — $2303 Est. Wkly - Tulsa, OK](https://nursingjobs.now/jobs/armstaffing/travel-rn-icu-tulsa-ok-2303-est-wkly-tulsa-ok?utm_source=github&utm_medium=nurse-ratio-list) | ARMStaffing | Tulsa, OK | Dec 28 |
 | **1:5** | [Travel Registered Nurse - Medical Surgical Floor - Lawton, OK](https://nursingjobs.now/jobs/cross-country-healthcare/travel-registered-nurse-medical-surgical-floor-lawton-ok?utm_source=github&utm_medium=nurse-ratio-list) | Cross Country Healthcare | Lawton, OK | Dec 28 |
 | **1:5** | [Travel RN - Telemetry - Intermediate Care - Enid, OK](https://nursingjobs.now/jobs/american-traveler/travel-rn-telemetry-intermediate-care-enid-ok?utm_source=github&utm_medium=nurse-ratio-list) | American Traveler | Enid, OK | Dec 24 |
+| **1:6** | [Med Surg/Ortho - RN](https://nursingjobs.now/jobs/malone-healthcare/med-surg-ortho-rn?utm_source=github&utm_medium=nurse-ratio-list) | Malone Healthcare | Greensboro, NC and 11 more | Dec 24 |
 | **1:5 to 1:6** | [Travel RN MedSurg — Tulsa, OK — $1847 Est. Wkly - Tulsa, OK](https://nursingjobs.now/jobs/armstaffing/travel-rn-medsurg-tulsa-ok-1847-est-wkly-tulsa-ok?utm_source=github&utm_medium=nurse-ratio-list) | ARMStaffing | Tulsa, OK | Dec 23 |
 | **1:4** | [Travel RN PCU — Tulsa, OK — $1943 Est. Wkly - Tulsa, OK](https://nursingjobs.now/jobs/armstaffing/travel-rn-pcu-tulsa-ok-1943-est-wkly-tulsa-ok?utm_source=github&utm_medium=nurse-ratio-list) | ARMStaffing | Tulsa, OK | Dec 23 |
 | **1:2** | [Travel Registered Nurse - Post Anesthesia Care Unit - Tulsa, OK](https://nursingjobs.now/jobs/cross-country-healthcare/travel-registered-nurse-post-anesthesia-care-unit-tulsa-ok?utm_source=github&utm_medium=nurse-ratio-list) | Cross Country Healthcare | Tulsa, OK | Dec 22 |
+| **1:2** | [Neuro ICU - RN](https://nursingjobs.now/jobs/malone-healthcare/neuro-icu-rn?utm_source=github&utm_medium=nurse-ratio-list) | Malone Healthcare | Phoenix, AZ and 17 more | Dec 22 |
 | **1:5 to 1:6** | [Travel RN Ortho — Tulsa, OK — $1847 Est. Wkly - Tulsa, OK](https://nursingjobs.now/jobs/armstaffing/travel-rn-ortho-tulsa-ok-1847-est-wkly-tulsa-ok?utm_source=github&utm_medium=nurse-ratio-list) | ARMStaffing | Tulsa, OK | Dec 21 |
 | **1:5** | [Travel Registered Nurse - Medical Surgical Floor - Guthrie, OK](https://nursingjobs.now/jobs/cross-country-healthcare/travel-registered-nurse-medical-surgical-floor-guthrie-ok?utm_source=github&utm_medium=nurse-ratio-list) | Cross Country Healthcare | Guthrie, OK | Dec 21 |
 | **1:5 to 1:6** | [Travel Registered Nurse - Medical Surgical Orthopedic Floor - Tulsa, OK](https://nursingjobs.now/jobs/cross-country-healthcare/travel-registered-nurse-medical-surgical-orthopedic-floor-tulsa-ok?utm_source=github&utm_medium=nurse-ratio-list) | Cross Country Healthcare | Tulsa, OK | Dec 21 |
 | **1:6** | [Travel Registered Nurse - Psychiatric Unit - Cushing, OK](https://nursingjobs.now/jobs/cross-country-healthcare/travel-registered-nurse-psychiatric-unit-cushing-ok?utm_source=github&utm_medium=nurse-ratio-list) | Cross Country Healthcare | Cushing, OK | Dec 21 |
+| **1:1 to 1:2** | [CVICU - RN](https://nursingjobs.now/jobs/malone-healthcare/cvicu-rn?utm_source=github&utm_medium=nurse-ratio-list) | Malone Healthcare | Prescott, AZ and 43 more | Dec 19 |
 | **1:5** | [Travel RN MedSurg — Duncan, OK — $1658 Est. Wkly - Duncan, OK](https://nursingjobs.now/jobs/armstaffing/travel-rn-medsurg-duncan-ok-1658-est-wkly-duncan-ok?utm_source=github&utm_medium=nurse-ratio-list) | ARMStaffing | Duncan, OK | Dec 17 |
 | **1:2** | [Travel Registered Nurse - Intensive Care Unit Cardiovascular - Tulsa, OK](https://nursingjobs.now/jobs/cross-country-healthcare/travel-registered-nurse-intensive-care-unit-cardiovascular-tulsa-ok?utm_source=github&utm_medium=nurse-ratio-list) | Cross Country Healthcare | Tulsa, OK | Dec 17 |
 | **1:1 to 1:2** | [Travel Registered Nurse - Labor And Delivery Department - Oklahoma City, OK](https://nursingjobs.now/jobs/cross-country-healthcare/travel-registered-nurse-labor-and-delivery-department-oklahoma-city-ok?utm_source=github&utm_medium=nurse-ratio-list) | Cross Country Healthcare | Oklahoma City, OK | Dec 17 |
 | **1:2** | [Travel RN ICU- Tulsa, Oklahoma - Tulsa, OK](https://nursingjobs.now/jobs/ghr-healthcare/travel-rn-icu-tulsa-oklahoma-tulsa-ok?utm_source=github&utm_medium=nurse-ratio-list) | GHR Healthcare | Tulsa, OK | Dec 17 |
-| **1:5 to 1:6** | [Travel RN Med/Surg- Tulsa, Oklahoma - Tulsa, OK](https://nursingjobs.now/jobs/ghr-healthcare/travel-rn-med-surg-tulsa-oklahoma-tulsa-ok?utm_source=github&utm_medium=nurse-ratio-list) | GHR Healthcare | Tulsa, OK | Dec 17 |
 | **1:5 to 1:6** | [Travel RN Orthopedic- Tulsa, Oklahoma - Tulsa, OK](https://nursingjobs.now/jobs/ghr-healthcare/travel-rn-orthopedic-tulsa-oklahoma-tulsa-ok?utm_source=github&utm_medium=nurse-ratio-list) | GHR Healthcare | Tulsa, OK | Dec 17 |
 | **1:6** | [Travel RN - Med/Surg - Cushing, OK](https://nursingjobs.now/jobs/american-traveler/travel-rn-med-surg-cushing-ok?utm_source=github&utm_medium=nurse-ratio-list) | American Traveler | Cushing, OK | Dec 16 |
 | **1:3 to 1:4** | [Travel RN - Neonatal ICU - Tulsa, OK](https://nursingjobs.now/jobs/american-traveler/travel-rn-neonatal-icu-tulsa-ok?utm_source=github&utm_medium=nurse-ratio-list) | American Traveler | Tulsa, OK | Dec 15 |

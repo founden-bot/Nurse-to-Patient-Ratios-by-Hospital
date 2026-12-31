@@ -1,11 +1,11 @@
 ---
 title: "Nurse-to-Patient Ratios in Louisiana"
-description: "What 14 open nursing jobs in Louisiana say about how many patients one nurse gets, by unit and by hospital. Updated every day."
+description: "What 13 open nursing jobs in Louisiana say about how many patients one nurse gets, by unit and by hospital. Updated every day."
 ---
 
 # Nurse-to-Patient Ratios in Louisiana
 
-**14 open nursing jobs in Louisiana state a ratio, 3 of them posted by the hospital or its health system. Updated Dec 29, 2026.**
+**13 open nursing jobs in Louisiana state a ratio, 3 of them posted by the hospital or its health system. Updated Dec 30, 2026.**
 
 > A ratio here is what the posting says for that unit on the day it was posted, not a promise and not the hospital's average. A posting that gives one for days and another for nights is listed with its first, so open it. In the interview, ask what the ratio was on the last three shifts.
 
@@ -31,7 +31,6 @@ Posted by staffing agencies, for a hospital their posting may not name.
 | Ratio | Job | Employer | Where | Posted on |
 |---|---|---|---|---|
 | **1:2** | [Travel RN - Labor & Delivery - Lake Charles, LA](https://nursingjobs.now/jobs/american-traveler/travel-rn-labor-delivery-lake-charles-la?utm_source=github&utm_medium=nurse-ratio-list) | American Traveler | Lake Charles, LA | Dec 29 |
-| **1:2** | [RN, L&D](https://nursingjobs.now/jobs/pulse-healthcare-services/rn-l-d?utm_source=github&utm_medium=nurse-ratio-list) | Pulse Healthcare Services | Lake Charles, LA and 70 more | Dec 28 |
 | **1:4** | [Travel RN - ICU - Metairie, LA](https://nursingjobs.now/jobs/american-traveler/travel-rn-icu-metairie-la?utm_source=github&utm_medium=nurse-ratio-list) | American Traveler | Metairie, LA | Dec 24 |
 | **1:3** | [Travel RN - Emergency Dept - Metairie, LA](https://nursingjobs.now/jobs/american-traveler/travel-rn-emergency-dept-metairie-la?utm_source=github&utm_medium=nurse-ratio-list) | American Traveler | Metairie, LA | Dec 22 |
 | **1:1 to 1:2** | [Travel Registered Nurse - Pediatric Intensive Care Unit - Alexandria, LA](https://nursingjobs.now/jobs/cross-country-healthcare/travel-registered-nurse-pediatric-intensive-care-unit-alexandria-la?utm_source=github&utm_medium=nurse-ratio-list) | Cross Country Healthcare | Alexandria, LA | Dec 21 |

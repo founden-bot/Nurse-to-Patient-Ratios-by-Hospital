@@ -5,7 +5,7 @@ description: "What 21 open nursing jobs in North Dakota say about how many patie
 
 # Nurse-to-Patient Ratios in North Dakota
 
-**21 open nursing jobs in North Dakota state a ratio, 1 of them posted by the hospital or its health system. Updated Dec 29, 2026.**
+**21 open nursing jobs in North Dakota state a ratio, 1 of them posted by the hospital or its health system. Updated Dec 30, 2026.**
 
 > A ratio here is what the posting says for that unit on the day it was posted, not a promise and not the hospital's average. A posting that gives one for days and another for nights is listed with its first, so open it. In the interview, ask what the ratio was on the last three shifts.
 
@@ -34,7 +34,7 @@ Posted by staffing agencies, for a hospital their posting may not name.
 | **1:3 to 1:6** | [Travel Registered Nurse - Telemetry - Valley City, ND](https://nursingjobs.now/jobs/cross-country-healthcare/travel-registered-nurse-telemetry-valley-city-nd?utm_source=github&utm_medium=nurse-ratio-list) | Cross Country Healthcare | Valley City, ND | Dec 26 |
 | **1:1 to 1:2** | [Travel Registered Nurse - Pediatric Intensive Care Unit - Fargo, ND](https://nursingjobs.now/jobs/cross-country-healthcare/travel-registered-nurse-pediatric-intensive-care-unit-fargo-nd?utm_source=github&utm_medium=nurse-ratio-list) | Cross Country Healthcare | Fargo, ND | Dec 21 |
 | **1:2 to 1:3** | [Travel RN - Neuro ICU - Fargo, ND](https://nursingjobs.now/jobs/american-traveler/travel-rn-neuro-icu-fargo-nd?utm_source=github&utm_medium=nurse-ratio-list) | American Traveler | Fargo, ND | Dec 19 |
-| **1:3 to 1:5** | [Pediatric - RN](https://nursingjobs.now/jobs/malone-healthcare/pediatric-rn?utm_source=github&utm_medium=nurse-ratio-list) | Malone Healthcare | Hastings, NE and 23 more | Dec 18 |
+| **1:3 to 1:5** | [Pediatric - RN](https://nursingjobs.now/jobs/malone-healthcare/pediatric-rn?utm_source=github&utm_medium=nurse-ratio-list) | Malone Healthcare | Hastings, NE and 24 more | Dec 18 |
 | **1:3 to 1:5** | [Travel RN - Emergency Dept - Dickinson, ND](https://nursingjobs.now/jobs/american-traveler/travel-rn-emergency-dept-dickinson-nd?utm_source=github&utm_medium=nurse-ratio-list) | American Traveler | Dickinson, ND | Dec 16 |
 | **1:3 to 1:5** | [Travel Registered Nurse - Emergency Room - Dickinson, ND](https://nursingjobs.now/jobs/cross-country-healthcare/travel-registered-nurse-emergency-room-dickinson-nd?utm_source=github&utm_medium=nurse-ratio-list) | Cross Country Healthcare | Dickinson, ND | Dec 16 |
 | **1:1 to 1:2** | [Travel RN - Labor & Delivery - LDRP - Bismarck, ND](https://nursingjobs.now/jobs/american-traveler/travel-rn-labor-delivery-ldrp-bismarck-nd?utm_source=github&utm_medium=nurse-ratio-list) | American Traveler | Bismarck, ND | Dec 9 |

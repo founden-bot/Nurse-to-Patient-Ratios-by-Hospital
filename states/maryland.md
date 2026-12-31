@@ -1,11 +1,11 @@
 ---
 title: "Nurse-to-Patient Ratios in Maryland"
-description: "What 50 open nursing jobs in Maryland say about how many patients one nurse gets, by unit and by hospital. Updated every day."
+description: "What 48 open nursing jobs in Maryland say about how many patients one nurse gets, by unit and by hospital. Updated every day."
 ---
 
 # Nurse-to-Patient Ratios in Maryland
 
-**50 open nursing jobs in Maryland state a ratio, 0 of them posted by the hospital or its health system. Updated Dec 29, 2026.**
+**48 open nursing jobs in Maryland state a ratio, 0 of them posted by the hospital or its health system. Updated Dec 30, 2026.**
 
 > A ratio here is what the posting says for that unit on the day it was posted, not a promise and not the hospital's average. A posting that gives one for days and another for nights is listed with its first, so open it. In the interview, ask what the ratio was on the last three shifts.
 
@@ -15,8 +15,8 @@ description: "What 50 open nursing jobs in Maryland say about how many patients 
 |---|---|---|---:|
 | Intensive care (ICU) | **1:1 to 1:2** | 1:1 to 1:4 | 5 |
 | Step-down and progressive care | **1:4** | 1:4 to 1:6 | 8 |
-| Telemetry | **1:4** | 1:4 to 1:6 | 27 |
-| Medical-surgical | **1:5** | 1:5 to 1:6 | 17 |
+| Telemetry | **1:4** | 1:4 to 1:6 | 25 |
+| Medical-surgical | **1:5** | 1:5 to 1:6 | 16 |
 | Emergency | **1:4** | 1:4 | 6 |
 
 ## Travel and contract assignments
@@ -27,7 +27,6 @@ Posted by staffing agencies, for a hospital their posting may not name.
 |---|---|---|---|---|
 | **1:6** | [Travel RN - Home Health - Silver Springs, MD](https://nursingjobs.now/jobs/american-traveler/travel-rn-home-health-silver-springs-md?utm_source=github&utm_medium=nurse-ratio-list) | American Traveler | Silver Springs, MD | Dec 28 |
 | **1:4** | [Travel RN TELE — Baltimore, MD — $2246 Est. Wkly - Baltimore, MD](https://nursingjobs.now/jobs/armstaffing/travel-rn-tele-baltimore-md-2246-est-wkly-baltimore-md?utm_source=github&utm_medium=nurse-ratio-list) | ARMStaffing | Baltimore, MD | Dec 28 |
-| **1:4 to 1:5** | [RN: Telemetry](https://nursingjobs.now/jobs/atlas-medstaff/rn-telemetry?utm_source=github&utm_medium=nurse-ratio-list) | Atlas MedStaff | New Haven, CT and 292 more | Dec 28 |
 | **1:5 to 1:6** | [Travel RN - Med/Surg Tele - Clinton, MD](https://nursingjobs.now/jobs/american-traveler/travel-rn-med-surg-tele-clinton-md?utm_source=github&utm_medium=nurse-ratio-list) | American Traveler | Clinton, MD | Dec 26 |
 | **1:4** | [Travel RN - Telemetry - Baltimore, MD](https://nursingjobs.now/jobs/american-traveler/travel-rn-telemetry-baltimore-md?utm_source=github&utm_medium=nurse-ratio-list) | American Traveler | Baltimore, MD | Dec 26 |
 | **1:4** | [Travel RN - Telemetry - Pediatric Stepdown - Baltimore, MD](https://nursingjobs.now/jobs/american-traveler/travel-rn-telemetry-pediatric-stepdown-baltimore-md?utm_source=github&utm_medium=nurse-ratio-list) | American Traveler | Baltimore, MD | Dec 26 |
@@ -41,7 +40,6 @@ Posted by staffing agencies, for a hospital their posting may not name.
 | **1:5 to 1:6** | [Travel RN MedSurg/Tele — Frederick, MD — $2015 Est. Wkly - Frederick, MD](https://nursingjobs.now/jobs/armstaffing/travel-rn-medsurg-tele-frederick-md-2015-est-wkly-frederick-md?utm_source=github&utm_medium=nurse-ratio-list) | ARMStaffing | Frederick, MD | Dec 24 |
 | **1:5** | [Travel RN MedSurg/Tele — Glen Burnie, MD — $2236 Est. Wkly - Glen Burnie, MD](https://nursingjobs.now/jobs/armstaffing/travel-rn-medsurg-tele-glen-burnie-md-2236-est-wkly-glen-burnie-md?utm_source=github&utm_medium=nurse-ratio-list) | ARMStaffing | Glen Burnie, MD | Dec 24 |
 | **1:4** | [Travel RN TELE — Upper Marlboro, MD — $2248 Est. Wkly - Upper Marlboro, MD](https://nursingjobs.now/jobs/armstaffing/travel-rn-tele-upper-marlboro-md-2248-est-wkly-upper-marlboro-md?utm_source=github&utm_medium=nurse-ratio-list) | ARMStaffing | Upper Marlboro, MD | Dec 24 |
-| **1:5** | [Travel Registered Nurse - Medical Surgical With Telemetry - Baltimore, MD](https://nursingjobs.now/jobs/cross-country-healthcare/travel-registered-nurse-medical-surgical-with-telemetry-baltimore-md?utm_source=github&utm_medium=nurse-ratio-list) | Cross Country Healthcare | Baltimore, MD | Dec 24 |
 | **1:1** | [Travel RN - Cardiovascular ICU - Baltimore, MD](https://nursingjobs.now/jobs/american-traveler/travel-rn-cardiovascular-icu-baltimore-md?utm_source=github&utm_medium=nurse-ratio-list) | American Traveler | Baltimore, MD | Dec 23 |
 | **1:4** | [Travel RN - Emergency Dept - Baltimore, MD](https://nursingjobs.now/jobs/american-traveler/travel-rn-emergency-dept-baltimore-md?utm_source=github&utm_medium=nurse-ratio-list) | American Traveler | Baltimore, MD | Dec 23 |
 | **1:5** | [Travel RN - Med/Surg Tele - Glen Burnie, MD](https://nursingjobs.now/jobs/american-traveler/travel-rn-med-surg-tele-glen-burnie-md?utm_source=github&utm_medium=nurse-ratio-list) | American Traveler | Glen Burnie, MD | Dec 23 |

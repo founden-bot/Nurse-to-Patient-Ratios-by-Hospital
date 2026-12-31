@@ -1,11 +1,11 @@
 ---
 title: "Baylor Scott & White Health Nurse-to-Patient Ratios"
-description: "The nurse-to-patient ratios Baylor Scott & White Health states in 52 open nursing jobs, by unit. Updated every day."
+description: "The nurse-to-patient ratios Baylor Scott & White Health states in 45 open nursing jobs, by unit. Updated every day."
 ---
 
 # Baylor Scott & White Health Nurse-to-Patient Ratios
 
-**Baylor Scott & White Health states 1:1 to 1:5 across 52 open nursing jobs in Texas. Updated Dec 29, 2026.**
+**Baylor Scott & White Health states 1:1 to 1:5 across 45 open nursing jobs in Texas. Updated Dec 30, 2026.**
 
 > A ratio here is what the posting says for that unit on the day it was posted, not a promise and not the hospital's average. A posting that gives one for days and another for nights is listed with its first, so open it. In the interview, ask what the ratio was on the last three shifts.
 
@@ -13,20 +13,22 @@ description: "The nurse-to-patient ratios Baylor Scott & White Health states in 
 
 | Unit | Stated most often | Nine in ten postings within | Postings |
 |---|---|---|---:|
-| Intensive care (ICU) | **1:2** | 1:1 to 1:3 | 19 |
+| Intensive care (ICU) | **1:2** | 1:1 to 1:3 | 20 |
 | Step-down and progressive care | **1:3 to 1:4** | 1:3 to 1:5 | 13 |
 | Telemetry | **1:4 to 1:5** | 1:3 to 1:5 | 18 |
 | Medical-surgical | **1:5** | 1:4 to 1:5 | 20 |
 | Emergency | **1:4** | 1:3 to 1:5 | 11 |
 | Labor and delivery, postpartum | **1:1** | 1:1 to 1:4 | 13 |
-| Newborn intensive care (NICU) | **1:1 to 1:4** | 1:1 to 1:4 | 6 |
+| Newborn intensive care (NICU) | **1:1 to 1:4** | 1:1 to 1:4 | 5 |
 | Cardiac | **1:3 to 1:4** | 1:2 to 1:5 | 7 |
 | Neurology | **1:3 to 1:5** | 1:3 to 1:5 | 4 |
 | Oncology | **1:4** | 1:4 to 1:5 | 5 |
 
 ## The jobs, in the postings' own words
 
-- **1:5** [Acute Care RN Nights](https://nursingjobs.now/jobs/baylor-scott-and-white-health/acute-care-rn-nights?utm_source=github&utm_medium=nurse-ratio-list), Brenham, TX, posted Dec 28: "and Surgical and PCU level patients. # of beds: 19 Patient Ratios: 1:5 (Med/Surg), 1:4 (PCU) Baylor Scott & White Medical Center – Brenham is a 25-bed"
+- **1:2** [RN Neuro ICU FT Day](https://nursingjobs.now/jobs/baylor-scott-and-white-health/rn-neuro-icu-ft-day?utm_source=github&utm_medium=nurse-ratio-list), Dallas, TX, posted Dec 29: "spine, Neurovascular surgeries, and seizures. Patient Ratios: 1:2 Department Specifics: 23 Beds, Certified Comprehensive Stroke facility, Unit based"
+- **1:1 to 1:3** [RN PACU PT](https://nursingjobs.now/jobs/baylor-scott-and-white-health/rn-pacu-pt?utm_source=github&utm_medium=nurse-ratio-list), Grapevine, TX, posted Dec 29: "... Patient Population: Varied Surgical Cases Patient Ratios: 1:1-3 (depending on phase) Number of Beds: 34 beds Department Specifics: Designated ..."
+- **1:2** [RN Trauma ICU](https://nursingjobs.now/jobs/baylor-scott-and-white-health/rn-trauma-icu?utm_source=github&utm_medium=nurse-ratio-list), Dallas, TX, posted Dec 29: "... and general surgical care requiring ICU Patient Ratios: 1:2 Department Specifics: 23 beds, 1 of 3 adult trauma centers in Dallas, covering ..."
 - **1:5** [RN Med Surg/Telemetry – Full-Time Nights ,  Waxahachie](https://nursingjobs.now/jobs/baylor-scott-and-white-health/rn-med-surg-telemetry-full-time-nights-waxahachie?utm_source=github&utm_medium=nurse-ratio-list), Waxahachie, TX, posted Dec 28: "unit specializing in Orthopedics and Oncology. 1:5 nurse-to-patient ratio , supporting individualized patient care. Strong support staff"
 - **1:4** [RN ED Mids](https://nursingjobs.now/jobs/baylor-scott-and-white-health/rn-ed-mids?utm_source=github&utm_medium=nurse-ratio-list), Plano, TX, posted Dec 24: "... and does not admit pediatrics or OB/L&D. Patient Ratio: 1:4 Number of Beds: 16 beds Department Specifics : &gt;90% BSN rate, 25% CEN certified"
 - **1:4** [RN Med Surg Nights C3](https://nursingjobs.now/jobs/baylor-scott-and-white-health/rn-med-surg-nights-c3?utm_source=github&utm_medium=nurse-ratio-list), Fort Worth, TX, posted Dec 24: "protocols to prevent the spread of disease." Patient Ratios: 1:4 Number of Beds: 14 Department Specifics: Upbeat, Cohesive, and positive work"
@@ -59,24 +61,15 @@ description: "The nurse-to-patient ratios Baylor Scott & White Health states in 
 - **1:5** [RN Supervisor Med Surg Ortho](https://nursingjobs.now/jobs/baylor-scott-and-white-health/rn-supervisor-med-surg-ortho?utm_source=github&utm_medium=nurse-ratio-list), Grapevine, TX, posted Dec 17: "medical-cellulitis, SBO, AMS, GI, hospice, diabetes. Patient Ratios: 1:5 Number of Beds: 40 beds Department Specifics: Diverse workforce, team oriented"
 - **1:4** [RN Tele Nights 5k Sign on Bonus](https://nursingjobs.now/jobs/baylor-scott-and-white-health/rn-tele-nights-5k-sign-on-bonus?utm_source=github&utm_medium=nurse-ratio-list), Dallas, TX, posted Dec 17: "Surgical/Interventional, Advanced heart Failure etc. Patient Ratios: 1:4 Tele/PCU Here at Baylor Scott & White Health we promote the well-being of all"
 - **1:1** [CVICU RN Nights](https://nursingjobs.now/jobs/baylor-scott-and-white-health/cvicu-rn-nights?utm_source=github&utm_medium=nurse-ratio-list), Round Rock, TX, posted Dec 16: "Intensive Care Unit (CVICU) patients. Typical ratios consist of 1:1 for high acuity patients, 1:2 for general Intensive Care Unit (ICU) patients ..."
-- **1:1 to 1:2** [L&D Nights RN](https://nursingjobs.now/jobs/baylor-scott-and-white-health/l-d-nights-rn?utm_source=github&utm_medium=nurse-ratio-list), College Station, TX, posted Dec 16: "# of beds: 6 LDR, 2 c-section suites, 3 OB ED Patient Ratios: 1:1 or 1:2-3 depending on acuity Designations: Level II Maternal Care When you’re having"
-- **1:4** [RN Acute Abd Transplant](https://nursingjobs.now/jobs/baylor-scott-and-white-health/rn-acute-abd-transplant?utm_source=github&utm_medium=nurse-ratio-list), Dallas, TX, posted Dec 16: "... special population and their loved ones. -Patient Ratios: 1:4 on days, 1:5 on nights, 1:3 for certain step-down patients around the clock ..."
 - **1:3 to 1:4** [RN Cardiovascular PCU Nights FT](https://nursingjobs.now/jobs/baylor-scott-and-white-health/rn-cardiovascular-pcu-nights-ft?utm_source=github&utm_medium=nurse-ratio-list), Grapevine, TX, posted Dec 16: "Unit Patient Population: Cardiac, Stroke, Sepsis Patient Ratios: 1:4 or 1:3 based on acuity Number of Beds: 16 beds Shift: Full Time Nights; 7pm-7am"
-- **1:4** [RN ED Evenings](https://nursingjobs.now/jobs/baylor-scott-and-white-health/rn-ed-evenings?utm_source=github&utm_medium=nurse-ratio-list), Grapevine, TX, posted Dec 16: "... ages, acuities, stages of life and types. Patient Ratios: 1:4 Number of Beds: 29 beds Department Specifics : Level II Trauma Center, Primary ..."
-- **1:2** [RN ICU FT Nights](https://nursingjobs.now/jobs/baylor-scott-and-white-health/rn-icu-ft-nights?utm_source=github&utm_medium=nurse-ratio-list), Irving, TX and 1 more, posted Dec 16: "Medical/Surgical requiring Critical Care Nursing Patient Ratios: 1:2 Number of Beds: 14 beds Department Specifics: Critical care nursing with specialties"
 - **1:2** [RN ICU Nights](https://nursingjobs.now/jobs/baylor-scott-and-white-health/rn-icu-nights?utm_source=github&utm_medium=nurse-ratio-list), Grapevine, TX and 3 more, posted Dec 16: "Medical, Surgical, Trauma, Neuro, Cardiac Patient Ratios: 1:2 Number of Beds: 20 beds Department Specifics: Level II Trauma, Primary Stroke Center,"
-- **1:2** [RN Labor and Delivery FT Nights](https://nursingjobs.now/jobs/baylor-scott-and-white-health/rn-labor-and-delivery-ft-nights?utm_source=github&utm_medium=nurse-ratio-list), Irving, TX and 1 more, posted Dec 16: "Population: OB patients &gt;20 weeks gestation Patient Ratios: 1:2 (L&D); 1:2-3 (OB Triage- contingent on OB patient acuity, phase of care and census)"
-- **1:2** [RN Labor and Delivery FT Nights 10k Sign On Bonus](https://nursingjobs.now/jobs/baylor-scott-and-white-health/rn-labor-and-delivery-ft-nights-10k-sign-on-bonus?utm_source=github&utm_medium=nurse-ratio-list), Irving, TX and 1 more, posted Dec 16: "Population: OB patients &gt;20 weeks gestation Patient Ratios: 1:2 (L&D); 1:2-3 (OB Triage- contingent on OB patient acuity, phase of care and census)"
 - **1:5** [RN Med Surg Ortho Days](https://nursingjobs.now/jobs/baylor-scott-and-white-health/rn-med-surg-ortho-days?utm_source=github&utm_medium=nurse-ratio-list), Grapevine, TX, posted Dec 16: "medical-cellulitis, SBO, AMS, GI, hospice, diabetes. Patient Ratios: 1:5 Number of Beds: 40 beds Department Specifics: Diverse workforce, team oriented"
 - **1:5** [RN Med Surg Ortho Nights](https://nursingjobs.now/jobs/baylor-scott-and-white-health/rn-med-surg-ortho-nights?utm_source=github&utm_medium=nurse-ratio-list), Grapevine, TX, posted Dec 16: "medical-cellulitis, SBO, AMS, GI, hospice, diabetes. Patient Ratios: 1:5 Number of Beds: 40 beds Department Specifics: Diverse workforce, team oriented"
 - **1:2** [RN Neuro ICU](https://nursingjobs.now/jobs/baylor-scott-and-white-health/rn-neuro-icu?utm_source=github&utm_medium=nurse-ratio-list), Dallas, TX and 1 more, posted Dec 16: "spine, Neurovascular surgeries, and seizures. Patient Ratios: 1:2 Department Specifics: 15 Beds, Certified Comprehensive Stroke facility, Unit based"
-- **1:3 to 1:4** [RN Neuro Telemetry](https://nursingjobs.now/jobs/baylor-scott-and-white-health/rn-neuro-telemetry?utm_source=github&utm_medium=nurse-ratio-list), Dallas, TX, posted Dec 16: "Mental Status, and other Neurological Disorders Patient Ratios: 1:3-4 Number of Beds: 40 Acute Care Opportunities Our Acute Care units are fast paced"
 - **1:3** [RN PRN NICU](https://nursingjobs.now/jobs/baylor-scott-and-white-health/rn-prn-nicu?utm_source=github&utm_medium=nurse-ratio-list), Round Rock, TX, posted Dec 16: "... 12hr night shift Details: 11 Beds, RN : Patient Ratio - 1:3 for feeder/growers, 1:2 if CPAP, intubated, and 1:1 for critical patients Prefers ..."
 - **1:3 to 1:4** [RN Seasonal Cardiac PCU Days](https://nursingjobs.now/jobs/baylor-scott-and-white-health/rn-seasonal-cardiac-pcu-days?utm_source=github&utm_medium=nurse-ratio-list), Grapevine, TX, posted Dec 16: "heart failure); no stroke or trauma patients Patient Ratios: PCU 1:3-4, depending on acuity Number of Beds: 20 bed unit, it is a newer unit, and is"
 - **1:3 to 1:4** [RN Seasonal Cardiovascular PCU Days](https://nursingjobs.now/jobs/baylor-scott-and-white-health/rn-seasonal-cardiovascular-pcu-days?utm_source=github&utm_medium=nurse-ratio-list), Grapevine, TX, posted Dec 16: "Unit Patient Population: Cardiac, Stroke, Sepsis Patient Ratios: 1:4 or 1:3 based on acuity Number of Beds: 16 beds Shift: Seasonal Days; 7am-7pm, 13"
 - **1:3 to 1:4** [RN Seasonal Cardiovascular PCU Nights](https://nursingjobs.now/jobs/baylor-scott-and-white-health/rn-seasonal-cardiovascular-pcu-nights?utm_source=github&utm_medium=nurse-ratio-list), Grapevine, TX, posted Dec 16: "... Patient Population: Cardiac, Stroke, Sepsis Patient Ratios: 1:4 or 1:3 based on acuity Number of Beds: 16 beds Shift: Seasonal Nights; 7pm-7am ..."
-- **1:4** [RN Seasonal ED Days](https://nursingjobs.now/jobs/baylor-scott-and-white-health/rn-seasonal-ed-days?utm_source=github&utm_medium=nurse-ratio-list), Grapevine, TX, posted Dec 16: "All ages, acuities, stages of life and types. Patient Ratios: 1:4 Number of Beds: 29 beds plus hallway beds (11a-11p) Department Specifics : Level II"
-- **1:4** [RN Seasonal ED Nights](https://nursingjobs.now/jobs/baylor-scott-and-white-health/rn-seasonal-ed-nights?utm_source=github&utm_medium=nurse-ratio-list), Grapevine, TX, posted Dec 16: "All ages, acuities, stages of life and types. Patient Ratios: 1:4 Number of Beds: 29 beds plus hallway beds (11a-11p) Department Specifics : Level II"
 - **1:2** [RN Seasonal PRN Neuro ICU](https://nursingjobs.now/jobs/baylor-scott-and-white-health/rn-seasonal-prn-neuro-icu?utm_source=github&utm_medium=nurse-ratio-list), Dallas, TX, posted Dec 16: "spine, Neurovascular surgeries, and seizures. Patient Ratios: 1:2 Department Specifics: 15 Beds, Certified Comprehensive Stroke facility, Unit based"
 
 [All hospitals](../README.md)

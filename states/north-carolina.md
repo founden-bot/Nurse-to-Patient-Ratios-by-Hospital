@@ -1,11 +1,11 @@
 ---
 title: "Nurse-to-Patient Ratios in North Carolina"
-description: "What 151 open nursing jobs in North Carolina say about how many patients one nurse gets, by unit and by hospital. Updated every day."
+description: "What 163 open nursing jobs in North Carolina say about how many patients one nurse gets, by unit and by hospital. Updated every day."
 ---
 
 # Nurse-to-Patient Ratios in North Carolina
 
-**151 open nursing jobs in North Carolina state a ratio, 30 of them posted by the hospital or its health system. Updated Dec 29, 2026.**
+**163 open nursing jobs in North Carolina state a ratio, 33 of them posted by the hospital or its health system. Updated Dec 30, 2026.**
 
 > A ratio here is what the posting says for that unit on the day it was posted, not a promise and not the hospital's average. A posting that gives one for days and another for nights is listed with its first, so open it. In the interview, ask what the ratio was on the last three shifts.
 
@@ -13,20 +13,25 @@ description: "What 151 open nursing jobs in North Carolina say about how many pa
 
 | Unit | Stated most often | Nine in ten postings within | Postings |
 |---|---|---|---:|
-| Intensive care (ICU) | **1:1 to 1:2** | 1:1 to 1:3 | 23 |
-| Step-down and progressive care | **1:4** | 1:3 to 1:6 | 27 |
-| Telemetry | **1:5 to 1:6** | 1:4 to 1:7 | 39 |
-| Medical-surgical | **1:5 to 1:6** | 1:3 to 1:7 | 34 |
-| Emergency | **1:4** | 1:4 to 1:7 | 20 |
-| Labor and delivery, postpartum | **1:1 to 1:2** | 1:1 to 1:4 | 7 |
-| Pediatrics | **1:3 to 1:5** | 1:2 to 1:5 | 9 |
-| Cardiac | **1:3** | 1:1 to 1:6 | 4 |
+| Intensive care (ICU) | **1:2** | 1:1 to 1:3 | 30 |
+| Step-down and progressive care | **1:5** | 1:3 to 1:6 | 25 |
+| Telemetry | **1:5 to 1:6** | 1:4 to 1:6 | 42 |
+| Medical-surgical | **1:6** | 1:4 to 1:6 | 40 |
+| Emergency | **1:4** | 1:4 to 1:7 | 22 |
+| Labor and delivery, postpartum | **1:1 to 1:2** | 1:1 to 1:4 | 4 |
+| Pediatrics | **1:3 to 1:5** | 1:1 to 1:5 | 10 |
+| Cardiac | **1:3** | 1:1 to 1:6 | 5 |
+| Neurology | **1:4 to 1:5** | 1:4 to 1:6 | 3 |
 | Oncology | **1:4 to 1:5** | 1:3 to 1:5 | 6 |
 
 ## Posted by hospitals
 
 | Ratio | Job | Employer | Where | Posted on |
 |---|---|---|---|---|
+| **1:4 to 1:5** | [Registered Nurse (RN) – Neurosurgical Telemetry (Nights)](https://nursingjobs.now/jobs/advocate-health/registered-nurse-rn-neurosurgical-telemetry-nights?utm_source=github&utm_medium=nurse-ratio-list) | Advocate Health | Charlotte, NC | Dec 29 |
+| **1:2** | [Registered Nurse (RN) ICU](https://nursingjobs.now/jobs/lifepoint-health/registered-nurse-rn-icu?utm_source=github&utm_medium=nurse-ratio-list) | LifePoint Health | Danville, VA and 33 more | Dec 29 |
+| **1:5 to 1:6** | [Registered Nurse (RN) Telemetry](https://nursingjobs.now/jobs/lifepoint-health/registered-nurse-rn-telemetry?utm_source=github&utm_medium=nurse-ratio-list) | LifePoint Health | Las Cruces, NM and 2 more | Dec 29 |
+| **1:1 to 1:3** | [Registered Nurse Unit Coordinator - Intensive Care Unit](https://nursingjobs.now/jobs/sentara-health/registered-nurse-unit-coordinator-intensive-care-unit?utm_source=github&utm_medium=nurse-ratio-list) | Sentara Health | Norfolk, VA and 2 more | Dec 29 |
 | **1:3** | [Registered Nurse (December 2026 Grad) - Peds Cardiac Stepdown](https://nursingjobs.now/jobs/duke-health/registered-nurse-december-2026-grad-peds-cardiac-stepdown?utm_source=github&utm_medium=nurse-ratio-list) | Duke Health | Durham, NC | Dec 28 |
 | **1:5** | [Registered Nurse (RN) - Teal A and B](https://nursingjobs.now/jobs/ecu-health/registered-nurse-rn-teal-a-and-b?utm_source=github&utm_medium=nurse-ratio-list) | ECU Health | Greenville, NC | Dec 28 |
 | **1:3 to 1:5** | [Registered Nurse (RN) - Med Surg Stepdown](https://nursingjobs.now/jobs/duke-health/registered-nurse-rn-med-surg-stepdown?utm_source=github&utm_medium=nurse-ratio-list) | Duke Health | Raleigh, NC | Dec 23 |
@@ -39,14 +44,13 @@ description: "What 151 open nursing jobs in North Carolina say about how many pa
 | **1:5** | [Licensed Practical Nurse - Acute](https://nursingjobs.now/jobs/novant-health/licensed-practical-nurse-acute?utm_source=github&utm_medium=nurse-ratio-list) | Novant Health | Winston-Salem, NC | Dec 17 |
 | **1:5** | [Registered Nurse - Telemetry Monitoring](https://nursingjobs.now/jobs/novant-health/registered-nurse-telemetry-monitoring?utm_source=github&utm_medium=nurse-ratio-list) | Novant Health | Winston-Salem, NC | Dec 17 |
 | **1:4 to 1:5** | [Registered Nurse - Intermediate Care/Step Down Unit](https://nursingjobs.now/jobs/sentara-health/registered-nurse-intermediate-care-step-down-unit?utm_source=github&utm_medium=nurse-ratio-list) | Sentara Health | Elizabeth City, NC | Dec 17 |
-| **1:5 to 1:6** | [Registered Nurse (RN), Telemetry](https://nursingjobs.now/jobs/lifepoint-health/registered-nurse-rn-telemetry?utm_source=github&utm_medium=nurse-ratio-list) | LifePoint Health | Wilson, NC and 2 more | Dec 16 |
 | **1:5** | [Registered Nurse - Pulmonary Care Unit](https://nursingjobs.now/jobs/novant-health/registered-nurse-pulmonary-care-unit?utm_source=github&utm_medium=nurse-ratio-list) | Novant Health | Charlotte, NC | Dec 11 |
 | **1:5** | [Registered Nurse-Medical Telemetry Department, Full-Time Nights](https://nursingjobs.now/jobs/cape-fear-valley-health/registered-nurse-medical-telemetry-department-full-time-nights?utm_source=github&utm_medium=nurse-ratio-list) | Cape Fear Valley Health | Fayetteville, NC | Dec 10 |
 | **1:6** | [Registered Nurse (RN) Med/Surg](https://nursingjobs.now/jobs/lifepoint-health/registered-nurse-rn-med-surg?utm_source=github&utm_medium=nurse-ratio-list) | LifePoint Health | Clyde, NC and 4 more | Dec 10 |
 | **1:5** | [Registered Nurse (RN) PCU/Telemetry - PRN](https://nursingjobs.now/jobs/lifepoint-health/registered-nurse-rn-pcu-telemetry-prn?utm_source=github&utm_medium=nurse-ratio-list) | LifePoint Health | Clyde, NC | Dec 10 |
 | **1:5** | [Registered Nurse-Post Surgical, Full Time Variable](https://nursingjobs.now/jobs/cape-fear-valley-health/registered-nurse-post-surgical-full-time-variable?utm_source=github&utm_medium=nurse-ratio-list) | Cape Fear Valley Health | Fayetteville, NC | Dec 9 |
 | **1:6** | [Licensed Practical Nurse (LPN) Med Surg](https://nursingjobs.now/jobs/lifepoint-health/licensed-practical-nurse-lpn-med-surg?utm_source=github&utm_medium=nurse-ratio-list) | LifePoint Health | Danville, VA and 4 more | Dec 7 |
-| **1:2** | [Registered Nurse (RN) ICU PRN](https://nursingjobs.now/jobs/lifepoint-health/registered-nurse-rn-icu-prn?utm_source=github&utm_medium=nurse-ratio-list) | LifePoint Health | Danville, VA and 5 more | Dec 7 |
+| **1:2** | [Registered Nurse (RN) ICU PRN](https://nursingjobs.now/jobs/lifepoint-health/registered-nurse-rn-icu-prn?utm_source=github&utm_medium=nurse-ratio-list) | LifePoint Health | Danville, VA and 4 more | Dec 7 |
 | **1:2** | [Registered Nurse, RN - Neuro ICU](https://nursingjobs.now/jobs/novant-health/registered-nurse-rn-neuro-icu?utm_source=github&utm_medium=nurse-ratio-list) | Novant Health | Charlotte, NC | Dec 7 |
 | **1:5 to 1:6** | [Registered Nurse (RN), Medsurg - Lead](https://nursingjobs.now/jobs/lifepoint-health/registered-nurse-rn-medsurg-lead?utm_source=github&utm_medium=nurse-ratio-list) | LifePoint Health | Wilson, NC | Dec 5 |
 | **1:4 to 1:5** | [Registered Nurse (RN) – Neurosurgical Telemetry (Part-time)](https://nursingjobs.now/jobs/advocate-health/registered-nurse-rn-neurosurgical-telemetry-part-time?utm_source=github&utm_medium=nurse-ratio-list) | Advocate Health | Charlotte, NC | Dec 1 |
@@ -64,8 +68,27 @@ Posted by staffing agencies, for a hospital their posting may not name.
 
 | Ratio | Job | Employer | Where | Posted on |
 |---|---|---|---|---|
-| **1:3** | [RN, PCU](https://nursingjobs.now/jobs/pulse-healthcare-services/rn-pcu?utm_source=github&utm_medium=nurse-ratio-list) | Pulse Healthcare Services | Columbus, OH and 44 more | Dec 29 |
-| **1:4** | [Travel RN - Emergency Dept - Greensboro, NC](https://nursingjobs.now/jobs/american-traveler/travel-rn-emergency-dept-greensboro-nc?utm_source=github&utm_medium=nurse-ratio-list) | American Traveler | Greensboro, NC | Dec 28 |
+| **1:4 to 1:6** | [Travel RN ER — Jefferson, NC — $1925 Est. Wkly - Jefferson, NC](https://nursingjobs.now/jobs/armstaffing/travel-rn-er-jefferson-nc-1925-est-wkly-jefferson-nc?utm_source=github&utm_medium=nurse-ratio-list) | ARMStaffing | Jefferson, NC | Dec 30 |
+| **1:4 to 1:6** | [Travel RN ER — Kernersville, NC — $2064 Est. Wkly - Kernersville, NC](https://nursingjobs.now/jobs/armstaffing/travel-rn-er-kernersville-nc-2064-est-wkly-kernersville-nc?utm_source=github&utm_medium=nurse-ratio-list) | ARMStaffing | Kernersville, NC | Dec 30 |
+| **1:6** | [Travel RN MedSurg/Tele — Greensboro, NC — $2047 Est. Wkly - Greensboro, NC](https://nursingjobs.now/jobs/armstaffing/travel-rn-medsurg-tele-greensboro-nc-2047-est-wkly-greensboro-nc?utm_source=github&utm_medium=nurse-ratio-list) | ARMStaffing | Greensboro, NC | Dec 30 |
+| **1:4 to 1:5** | [Travel RN - Emergency Dept - Greensboro, NC](https://nursingjobs.now/jobs/american-traveler/travel-rn-emergency-dept-greensboro-nc?utm_source=github&utm_medium=nurse-ratio-list) | American Traveler | Greensboro, NC | Dec 29 |
+| **1:4 to 1:6** | [Travel RN - Emergency Dept - Jefferson, NC](https://nursingjobs.now/jobs/american-traveler/travel-rn-emergency-dept-jefferson-nc?utm_source=github&utm_medium=nurse-ratio-list) | American Traveler | Jefferson, NC | Dec 29 |
+| **1:4 to 1:6** | [Travel RN - Emergency Dept - Kernersville, NC](https://nursingjobs.now/jobs/american-traveler/travel-rn-emergency-dept-kernersville-nc?utm_source=github&utm_medium=nurse-ratio-list) | American Traveler | Kernersville, NC | Dec 29 |
+| **1:6** | [Travel RN - Med/Surg Tele - Greensboro, NC](https://nursingjobs.now/jobs/american-traveler/travel-rn-med-surg-tele-greensboro-nc?utm_source=github&utm_medium=nurse-ratio-list) | American Traveler | Greensboro, NC | Dec 29 |
+| **1:6** | [Travel RN - Med/Surg Tele - Jacksonville, NC](https://nursingjobs.now/jobs/american-traveler/travel-rn-med-surg-tele-jacksonville-nc?utm_source=github&utm_medium=nurse-ratio-list) | American Traveler | Jacksonville, NC | Dec 29 |
+| **1:6** | [Travel RN - Med/Surg Tele - Wilmington, NC](https://nursingjobs.now/jobs/american-traveler/travel-rn-med-surg-tele-wilmington-nc?utm_source=github&utm_medium=nurse-ratio-list) | American Traveler | Wilmington, NC | Dec 29 |
+| **1:6** | [Travel RN - Med/Surg Tele - Winston-Salem, NC](https://nursingjobs.now/jobs/american-traveler/travel-rn-med-surg-tele-winston-salem-nc?utm_source=github&utm_medium=nurse-ratio-list) | American Traveler | Winston-Salem, NC | Dec 29 |
+| **1:4** | [Travel RN - Pediatrics Float Pool - Winston-Salem, NC](https://nursingjobs.now/jobs/american-traveler/travel-rn-pediatrics-float-pool-winston-salem-nc?utm_source=github&utm_medium=nurse-ratio-list) | American Traveler | Winston-Salem, NC | Dec 29 |
+| **1:5 to 1:6** | [Travel RN - Telemetry - Progressive Care Unit - Kings Mountain, NC](https://nursingjobs.now/jobs/american-traveler/travel-rn-telemetry-progressive-care-unit-kings-mountain-nc?utm_source=github&utm_medium=nurse-ratio-list) | American Traveler | Kings Mountain, NC | Dec 29 |
+| **1:5 to 1:6** | [Travel RN MedSurg/Tele — Burlington, NC — $2045 Est. Wkly - Burlington, NC](https://nursingjobs.now/jobs/armstaffing/travel-rn-medsurg-tele-burlington-nc-2045-est-wkly-burlington-nc?utm_source=github&utm_medium=nurse-ratio-list) | ARMStaffing | Burlington, NC | Dec 29 |
+| **1:5** | [Travel RN PCU — Burlington, NC — $2052 Est. Wkly - Burlington, NC](https://nursingjobs.now/jobs/armstaffing/travel-rn-pcu-burlington-nc-2052-est-wkly-burlington-nc?utm_source=github&utm_medium=nurse-ratio-list) | ARMStaffing | Burlington, NC | Dec 29 |
+| **1:1 to 1:4** | [Travel Registered Nurse - Pediatric Intensive Care Unit - Winston-Salem, NC](https://nursingjobs.now/jobs/cross-country-healthcare/travel-registered-nurse-pediatric-intensive-care-unit-winston-salem-nc?utm_source=github&utm_medium=nurse-ratio-list) | Cross Country Healthcare | Winston-Salem, NC | Dec 29 |
+| **1:5 to 1:6** | [Travel Registered Nurse - Progressive Care Unit - Kings Mountain, NC](https://nursingjobs.now/jobs/cross-country-healthcare/travel-registered-nurse-progressive-care-unit-kings-mountain-nc?utm_source=github&utm_medium=nurse-ratio-list) | Cross Country Healthcare | Kings Mountain, NC | Dec 29 |
+| **1:7** | [Med Surg/Tele - RN](https://nursingjobs.now/jobs/malone-healthcare/med-surg-tele-rn?utm_source=github&utm_medium=nurse-ratio-list) | Malone Healthcare | Chesapeake, VA and 107 more | Dec 29 |
+| **1:6** | [RN, Cardiac Tele](https://nursingjobs.now/jobs/pulse-healthcare-services/rn-cardiac-tele?utm_source=github&utm_medium=nurse-ratio-list) | Pulse Healthcare Services | Wilmington, NC and 4 more | Dec 29 |
+| **1:4** | [RN, Float Pool](https://nursingjobs.now/jobs/pulse-healthcare-services/rn-float-pool?utm_source=github&utm_medium=nurse-ratio-list) | Pulse Healthcare Services | Los Angeles, CA and 31 more | Dec 29 |
+| **1:1 to 1:2** | [RN, PICU](https://nursingjobs.now/jobs/pulse-healthcare-services/rn-picu?utm_source=github&utm_medium=nurse-ratio-list) | Pulse Healthcare Services | Cincinnati, OH and 10 more | Dec 29 |
+| **1:4** | [RN, Stepdown](https://nursingjobs.now/jobs/pulse-healthcare-services/rn-stepdown?utm_source=github&utm_medium=nurse-ratio-list) | Pulse Healthcare Services | Council Bluffs, IA and 36 more | Dec 29 |
 | **1:1 to 1:3** | [Travel RN - ICU - Concord, NC](https://nursingjobs.now/jobs/american-traveler/travel-rn-icu-concord-nc?utm_source=github&utm_medium=nurse-ratio-list) | American Traveler | Concord, NC | Dec 28 |
 | **1:5 to 1:6** | [Travel RN - Med/Surg Tele - Burlington, NC](https://nursingjobs.now/jobs/american-traveler/travel-rn-med-surg-tele-burlington-nc?utm_source=github&utm_medium=nurse-ratio-list) | American Traveler | Burlington, NC | Dec 28 |
 | **1:5** | [Travel RN - Med/Surg Tele - Charlotte, NC](https://nursingjobs.now/jobs/american-traveler/travel-rn-med-surg-tele-charlotte-nc?utm_source=github&utm_medium=nurse-ratio-list) | American Traveler | Charlotte, NC | Dec 28 |
@@ -73,23 +96,15 @@ Posted by staffing agencies, for a hospital their posting may not name.
 | **1:4 to 1:5** | [Travel RN - Med/Surg Tele - Goldsboro, NC](https://nursingjobs.now/jobs/american-traveler/travel-rn-med-surg-tele-goldsboro-nc?utm_source=github&utm_medium=nurse-ratio-list) | American Traveler | Goldsboro, NC | Dec 28 |
 | **1:5** | [Travel RN - Telemetry - Progressive Care Unit - Burlington, NC](https://nursingjobs.now/jobs/american-traveler/travel-rn-telemetry-progressive-care-unit-burlington-nc?utm_source=github&utm_medium=nurse-ratio-list) | American Traveler | Burlington, NC | Dec 28 |
 | **1:5** | [Travel RN - Telemetry - Progressive Care Unit - Kinston, NC](https://nursingjobs.now/jobs/american-traveler/travel-rn-telemetry-progressive-care-unit-kinston-nc?utm_source=github&utm_medium=nurse-ratio-list) | American Traveler | Kinston, NC | Dec 28 |
-| **1:4 to 1:5** | [RN: Telemetry](https://nursingjobs.now/jobs/atlas-medstaff/rn-telemetry?utm_source=github&utm_medium=nurse-ratio-list) | Atlas MedStaff | New Haven, CT and 292 more | Dec 28 |
-| **1:7** | [Med Surg/Tele - RN](https://nursingjobs.now/jobs/malone-healthcare/med-surg-tele-rn?utm_source=github&utm_medium=nurse-ratio-list) | Malone Healthcare | Chesapeake, VA and 104 more | Dec 28 |
-| **1:3** | [Mother Baby/Postpartum - RN](https://nursingjobs.now/jobs/malone-healthcare/mother-baby-postpartum-rn?utm_source=github&utm_medium=nurse-ratio-list) | Malone Healthcare | Arlington, TX and 27 more | Dec 28 |
-| **1:4 to 1:6** | [RN, Float Pool](https://nursingjobs.now/jobs/pulse-healthcare-services/rn-float-pool?utm_source=github&utm_medium=nurse-ratio-list) | Pulse Healthcare Services | Colorado Springs, CO and 32 more | Dec 28 |
-| **1:2** | [RN, L&D](https://nursingjobs.now/jobs/pulse-healthcare-services/rn-l-d?utm_source=github&utm_medium=nurse-ratio-list) | Pulse Healthcare Services | Lake Charles, LA and 70 more | Dec 28 |
-| **1:4** | [RN, Stepdown](https://nursingjobs.now/jobs/pulse-healthcare-services/rn-stepdown?utm_source=github&utm_medium=nurse-ratio-list) | Pulse Healthcare Services | Columbia, SC and 35 more | Dec 28 |
+| **1:6** | [Travel Registered Nurse - Medical Surgical Floor - Rutherfordton, NC](https://nursingjobs.now/jobs/cross-country-healthcare/travel-registered-nurse-medical-surgical-floor-rutherfordton-nc?utm_source=github&utm_medium=nurse-ratio-list) | Cross Country Healthcare | Rutherfordton, NC | Dec 28 |
 | **1:4** | [Travel RN ER — Roxboro, NC — $2087 Est. Wkly - Roxboro, NC](https://nursingjobs.now/jobs/armstaffing/travel-rn-er-roxboro-nc-2087-est-wkly-roxboro-nc?utm_source=github&utm_medium=nurse-ratio-list) | ARMStaffing | Roxboro, NC | Dec 27 |
 | **1:6** | [RN, Neuro](https://nursingjobs.now/jobs/pulse-healthcare-services/rn-neuro?utm_source=github&utm_medium=nurse-ratio-list) | Pulse Healthcare Services | Wilmington, NC and 4 more | Dec 26 |
 | **1:6 to 1:7** | [Travel RN - Emergency Dept - Winston-Salem, NC](https://nursingjobs.now/jobs/american-traveler/travel-rn-emergency-dept-winston-salem-nc?utm_source=github&utm_medium=nurse-ratio-list) | American Traveler | Winston-Salem, NC | Dec 25 |
-| **1:6 to 1:7** | [Travel RN - Med/Surg Tele - Winston-Salem, NC](https://nursingjobs.now/jobs/american-traveler/travel-rn-med-surg-tele-winston-salem-nc?utm_source=github&utm_medium=nurse-ratio-list) | American Traveler | Winston-Salem, NC | Dec 25 |
 | **1:6 to 1:7** | [Travel RN - Telemetry - ER - Hold - Winston-Salem, NC](https://nursingjobs.now/jobs/american-traveler/travel-rn-telemetry-er-hold-winston-salem-nc?utm_source=github&utm_medium=nurse-ratio-list) | American Traveler | Winston-Salem, NC | Dec 25 |
 | **1:4 to 1:5** | [Travel RN ER — Wilson, NC — $2087 Est. Wkly - Wilson, NC](https://nursingjobs.now/jobs/armstaffing/travel-rn-er-wilson-nc-2087-est-wkly-wilson-nc?utm_source=github&utm_medium=nurse-ratio-list) | ARMStaffing | Wilson, NC | Dec 25 |
-| **1:4 to 1:6** | [Travel RN ER — Kernersville, NC — $2064 Est. Wkly - Kernersville, NC](https://nursingjobs.now/jobs/armstaffing/travel-rn-er-kernersville-nc-2064-est-wkly-kernersville-nc?utm_source=github&utm_medium=nurse-ratio-list) | ARMStaffing | Kernersville, NC | Dec 24 |
 | **1:6** | [Travel RN Ortho — Greensboro, NC — $1991 Est. Wkly - Greensboro, NC](https://nursingjobs.now/jobs/armstaffing/travel-rn-ortho-greensboro-nc-1991-est-wkly-greensboro-nc?utm_source=github&utm_medium=nurse-ratio-list) | ARMStaffing | Greensboro, NC | Dec 24 |
 | **1:5** | [Travel RN PCU — Greensboro, NC — $2059 Est. Wkly - Greensboro, NC](https://nursingjobs.now/jobs/armstaffing/travel-rn-pcu-greensboro-nc-2059-est-wkly-greensboro-nc?utm_source=github&utm_medium=nurse-ratio-list) | ARMStaffing | Greensboro, NC | Dec 24 |
-| **1:2** | [RN, PICU](https://nursingjobs.now/jobs/pulse-healthcare-services/rn-picu?utm_source=github&utm_medium=nurse-ratio-list) | Pulse Healthcare Services | Atlanta, GA and 10 more | Dec 24 |
-| **1:4 to 1:6** | [Travel RN - Emergency Dept - Kernersville, NC](https://nursingjobs.now/jobs/american-traveler/travel-rn-emergency-dept-kernersville-nc?utm_source=github&utm_medium=nurse-ratio-list) | American Traveler | Kernersville, NC | Dec 23 |
+| **1:6** | [Med Surg/Ortho - RN](https://nursingjobs.now/jobs/malone-healthcare/med-surg-ortho-rn?utm_source=github&utm_medium=nurse-ratio-list) | Malone Healthcare | Greensboro, NC and 11 more | Dec 24 |
 | **1:4** | [Travel RN - Emergency Dept - Laurinburg, NC](https://nursingjobs.now/jobs/american-traveler/travel-rn-emergency-dept-laurinburg-nc?utm_source=github&utm_medium=nurse-ratio-list) | American Traveler | Laurinburg, NC | Dec 23 |
 | **1:5** | [Travel RN - Emergency Dept - Sanford, NC](https://nursingjobs.now/jobs/american-traveler/travel-rn-emergency-dept-sanford-nc?utm_source=github&utm_medium=nurse-ratio-list) | American Traveler | Sanford, NC | Dec 23 |
 | **1:1** | [Travel RN - ICU Float - Chapel Hill, NC](https://nursingjobs.now/jobs/american-traveler/travel-rn-icu-float-chapel-hill-nc?utm_source=github&utm_medium=nurse-ratio-list) | American Traveler | Chapel Hill, NC | Dec 23 |
@@ -99,23 +114,21 @@ Posted by staffing agencies, for a hospital their posting may not name.
 | **1:6** | [Travel RN - Med/Surg Tele - High Point, NC](https://nursingjobs.now/jobs/american-traveler/travel-rn-med-surg-tele-high-point-nc?utm_source=github&utm_medium=nurse-ratio-list) | American Traveler | High Point, NC | Dec 23 |
 | **1:1 to 1:2** | [Travel RN - Pediatric ICU - Winston-Salem, NC](https://nursingjobs.now/jobs/american-traveler/travel-rn-pediatric-icu-winston-salem-nc?utm_source=github&utm_medium=nurse-ratio-list) | American Traveler | Winston-Salem, NC | Dec 23 |
 | **1:5** | [Travel RN - Telemetry - Progressive Care Unit - Greensboro, NC](https://nursingjobs.now/jobs/american-traveler/travel-rn-telemetry-progressive-care-unit-greensboro-nc?utm_source=github&utm_medium=nurse-ratio-list) | American Traveler | Greensboro, NC | Dec 23 |
-| **1:4** | [Travel RN - Telemetry - Progressive Care Unit - High Point, NC](https://nursingjobs.now/jobs/american-traveler/travel-rn-telemetry-progressive-care-unit-high-point-nc?utm_source=github&utm_medium=nurse-ratio-list) | American Traveler | High Point, NC | Dec 23 |
 | **1:4 to 1:6** | [Travel Registered Nurse - Medical Surgical With Telemetry - Concord, NC](https://nursingjobs.now/jobs/cross-country-healthcare/travel-registered-nurse-medical-surgical-with-telemetry-concord-nc?utm_source=github&utm_medium=nurse-ratio-list) | Cross Country Healthcare | Concord, NC | Dec 23 |
-| **1:4** | [Travel Registered Nurse - Progressive Care Unit - High Point, NC](https://nursingjobs.now/jobs/cross-country-healthcare/travel-registered-nurse-progressive-care-unit-high-point-nc?utm_source=github&utm_medium=nurse-ratio-list) | Cross Country Healthcare | High Point, NC | Dec 23 |
+| **1:2** | [RN, CVICU](https://nursingjobs.now/jobs/pulse-healthcare-services/rn-cvicu?utm_source=github&utm_medium=nurse-ratio-list) | Pulse Healthcare Services | Cape Girardeau, MO and 16 more | Dec 23 |
 | **1:3 to 1:4** | [RN, Orthopedics](https://nursingjobs.now/jobs/pulse-healthcare-services/rn-orthopedics?utm_source=github&utm_medium=nurse-ratio-list) | Pulse Healthcare Services | Seattle, WA and 7 more | Dec 23 |
 | **1:5** | [Travel RN - Emergency Dept - Mooresville, NC](https://nursingjobs.now/jobs/american-traveler/travel-rn-emergency-dept-mooresville-nc?utm_source=github&utm_medium=nurse-ratio-list) | American Traveler | Mooresville, NC | Dec 22 |
 | **1:3 to 1:4** | [Travel RN - Pediatrics - Pediatric Oncology - Winston-Salem, NC](https://nursingjobs.now/jobs/american-traveler/travel-rn-pediatrics-pediatric-oncology-winston-salem-nc?utm_source=github&utm_medium=nurse-ratio-list) | American Traveler | Winston-Salem, NC | Dec 22 |
 | **1:5 to 1:6** | [Travel Registered Nurse - Medical Surgical With Telemetry - Charlotte, NC](https://nursingjobs.now/jobs/cross-country-healthcare/travel-registered-nurse-medical-surgical-with-telemetry-charlotte-nc?utm_source=github&utm_medium=nurse-ratio-list) | Cross Country Healthcare | Charlotte, NC | Dec 22 |
 | **1:3 to 1:4** | [Travel Registered Nurse - Pediatric Hematology Oncology - Winston-Salem, NC](https://nursingjobs.now/jobs/cross-country-healthcare/travel-registered-nurse-pediatric-hematology-oncology-winston-salem-nc?utm_source=github&utm_medium=nurse-ratio-list) | Cross Country Healthcare | Winston-Salem, NC | Dec 22 |
+| **1:2** | [Neuro ICU - RN](https://nursingjobs.now/jobs/malone-healthcare/neuro-icu-rn?utm_source=github&utm_medium=nurse-ratio-list) | Malone Healthcare | Phoenix, AZ and 17 more | Dec 22 |
 | **1:1** | [Travel RN - Cardiac Cath Lab - Asheville, NC](https://nursingjobs.now/jobs/american-traveler/travel-rn-cardiac-cath-lab-asheville-nc?utm_source=github&utm_medium=nurse-ratio-list) | American Traveler | Asheville, NC | Dec 21 |
 | **1:4 to 1:6** | [Travel RN - Med/Surg Tele - Shelby, NC](https://nursingjobs.now/jobs/american-traveler/travel-rn-med-surg-tele-shelby-nc?utm_source=github&utm_medium=nurse-ratio-list) | American Traveler | Shelby, NC | Dec 21 |
 | **1:2 to 1:3** | [Travel RN - Medical ICU - Albemarle, NC](https://nursingjobs.now/jobs/american-traveler/travel-rn-medical-icu-albemarle-nc?utm_source=github&utm_medium=nurse-ratio-list) | American Traveler | Albemarle, NC | Dec 21 |
-| **1:5 to 1:6** | [Travel RN - Telemetry - Progressive Care Unit - Kings Mountain, NC](https://nursingjobs.now/jobs/american-traveler/travel-rn-telemetry-progressive-care-unit-kings-mountain-nc?utm_source=github&utm_medium=nurse-ratio-list) | American Traveler | Kings Mountain, NC | Dec 21 |
 | **1:4** | [Travel RN - Telemetry - Progressive Care Unit - Shelby, NC](https://nursingjobs.now/jobs/american-traveler/travel-rn-telemetry-progressive-care-unit-shelby-nc?utm_source=github&utm_medium=nurse-ratio-list) | American Traveler | Shelby, NC | Dec 21 |
 | **1:5** | [Travel RN ER — Greensboro, NC — $2073 Est. Wkly - Greensboro, NC](https://nursingjobs.now/jobs/armstaffing/travel-rn-er-greensboro-nc-2073-est-wkly-greensboro-nc?utm_source=github&utm_medium=nurse-ratio-list) | ARMStaffing | Greensboro, NC | Dec 21 |
 | **1:2** | [Travel RN ICU — Asheville, NC — $1931 Est. Wkly - Asheville, NC](https://nursingjobs.now/jobs/armstaffing/travel-rn-icu-asheville-nc-1931-est-wkly-asheville-nc?utm_source=github&utm_medium=nurse-ratio-list) | ARMStaffing | Asheville, NC | Dec 21 |
 | **1:5 to 1:6** | [Travel RN MedSurg/Tele — Burlington, NC — $1983 Est. Wkly - Burlington, NC](https://nursingjobs.now/jobs/armstaffing/travel-rn-medsurg-tele-burlington-nc-1983-est-wkly-burlington-nc?utm_source=github&utm_medium=nurse-ratio-list) | ARMStaffing | Burlington, NC | Dec 21 |
-| **1:6** | [Travel RN MedSurg/Tele — Jacksonville, NC — $2123 Est. Wkly - Jacksonville, NC](https://nursingjobs.now/jobs/armstaffing/travel-rn-medsurg-tele-jacksonville-nc-2123-est-wkly-jacksonville-nc?utm_source=github&utm_medium=nurse-ratio-list) | ARMStaffing | Jacksonville, NC | Dec 21 |
 | **1:5** | [Travel RN PCU — Greensboro, NC — $2019 Est. Wkly - Greensboro, NC](https://nursingjobs.now/jobs/armstaffing/travel-rn-pcu-greensboro-nc-2019-est-wkly-greensboro-nc?utm_source=github&utm_medium=nurse-ratio-list) | ARMStaffing | Greensboro, NC | Dec 21 |
 | **1:5 to 1:6** | [Travel RN TELE — Wilmington, NC — $2181 Est. Wkly - Wilmington, NC](https://nursingjobs.now/jobs/armstaffing/travel-rn-tele-wilmington-nc-2181-est-wkly-wilmington-nc?utm_source=github&utm_medium=nurse-ratio-list) | ARMStaffing | Wilmington, NC | Dec 21 |
 | **1:4** | [Travel Registered Nurse - Emergency Room - Charlotte, NC](https://nursingjobs.now/jobs/cross-country-healthcare/travel-registered-nurse-emergency-room-charlotte-nc?utm_source=github&utm_medium=nurse-ratio-list) | Cross Country Healthcare | Charlotte, NC | Dec 21 |
@@ -130,10 +143,11 @@ Posted by staffing agencies, for a hospital their posting may not name.
 | **1:3 to 1:4** | [Travel RN L&D — Asheville, NC — $2052 Est. Wkly - Asheville, NC](https://nursingjobs.now/jobs/armstaffing/travel-rn-l-d-asheville-nc-2052-est-wkly-asheville-nc?utm_source=github&utm_medium=nurse-ratio-list) | ARMStaffing | Asheville, NC | Dec 20 |
 | **1:4 to 1:5** | [Travel RN Oncology — Asheville, NC — $1944 Est. Wkly - Asheville, NC](https://nursingjobs.now/jobs/armstaffing/travel-rn-oncology-asheville-nc-1944-est-wkly-asheville-nc?utm_source=github&utm_medium=nurse-ratio-list) | ARMStaffing | Asheville, NC | Dec 20 |
 | **1:5** | [Travel RN PCU — Asheville, NC — $2278 Est. Wkly - Asheville, NC](https://nursingjobs.now/jobs/armstaffing/travel-rn-pcu-asheville-nc-2278-est-wkly-asheville-nc?utm_source=github&utm_medium=nurse-ratio-list) | ARMStaffing | Asheville, NC | Dec 20 |
-| **1:4** | [IMC/PCU/Stepdown - RN](https://nursingjobs.now/jobs/malone-healthcare/imc-pcu-stepdown-rn?utm_source=github&utm_medium=nurse-ratio-list) | Malone Healthcare | Parkersburg, WV and 185 more | Dec 19 |
+| **1:1 to 1:2** | [CVICU - RN](https://nursingjobs.now/jobs/malone-healthcare/cvicu-rn?utm_source=github&utm_medium=nurse-ratio-list) | Malone Healthcare | Prescott, AZ and 43 more | Dec 19 |
 | **1:5 to 1:6** | [Travel RN - Cardiac Telemetry - Wilmington, NC](https://nursingjobs.now/jobs/american-traveler/travel-rn-cardiac-telemetry-wilmington-nc?utm_source=github&utm_medium=nurse-ratio-list) | American Traveler | Wilmington, NC | Dec 18 |
+| **1:4** | [Travel RN - Emergency Dept - Burlington, NC](https://nursingjobs.now/jobs/american-traveler/travel-rn-emergency-dept-burlington-nc?utm_source=github&utm_medium=nurse-ratio-list) | American Traveler | Burlington, NC | Dec 18 |
 | **1:2** | [Travel RN - Neonatal ICU - Pinehurst, NC](https://nursingjobs.now/jobs/american-traveler/travel-rn-neonatal-icu-pinehurst-nc?utm_source=github&utm_medium=nurse-ratio-list) | American Traveler | Pinehurst, NC | Dec 18 |
-| **1:3 to 1:5** | [Pediatric - RN](https://nursingjobs.now/jobs/malone-healthcare/pediatric-rn?utm_source=github&utm_medium=nurse-ratio-list) | Malone Healthcare | Hastings, NE and 23 more | Dec 18 |
+| **1:3 to 1:5** | [Pediatric - RN](https://nursingjobs.now/jobs/malone-healthcare/pediatric-rn?utm_source=github&utm_medium=nurse-ratio-list) | Malone Healthcare | Hastings, NE and 24 more | Dec 18 |
 | **1:4 to 1:5** | [Travel RN - Emergency Dept - Lenoir, NC](https://nursingjobs.now/jobs/american-traveler/travel-rn-emergency-dept-lenoir-nc?utm_source=github&utm_medium=nurse-ratio-list) | American Traveler | Lenoir, NC | Dec 17 |
 | **1:4 to 1:5** | [Travel RN - Emergency Dept - Wilson, NC](https://nursingjobs.now/jobs/american-traveler/travel-rn-emergency-dept-wilson-nc?utm_source=github&utm_medium=nurse-ratio-list) | American Traveler | Wilson, NC | Dec 17 |
 | **1:2 to 1:3** | [Travel RN - ICU - Albemarle, NC](https://nursingjobs.now/jobs/american-traveler/travel-rn-icu-albemarle-nc?utm_source=github&utm_medium=nurse-ratio-list) | American Traveler | Albemarle, NC | Dec 17 |
@@ -154,9 +168,8 @@ Posted by staffing agencies, for a hospital their posting may not name.
 | **1:1 to 1:2** | [Travel RN - Pediatric ICU - Charlotte, NC](https://nursingjobs.now/jobs/american-traveler/travel-rn-pediatric-icu-charlotte-nc?utm_source=github&utm_medium=nurse-ratio-list) | American Traveler | Charlotte, NC | Dec 16 |
 | **1:2** | [Travel Registered Nurse - Intensive Care Unit - Greenville, NC](https://nursingjobs.now/jobs/cross-country-healthcare/travel-registered-nurse-intensive-care-unit-greenville-nc?utm_source=github&utm_medium=nurse-ratio-list) | Cross Country Healthcare | Greenville, NC | Dec 16 |
 | **1:5 to 1:6** | [Travel Registered Nurse - Medical Surgical With Telemetry - Albemarle, NC](https://nursingjobs.now/jobs/cross-country-healthcare/travel-registered-nurse-medical-surgical-with-telemetry-albemarle-nc?utm_source=github&utm_medium=nurse-ratio-list) | Cross Country Healthcare | Albemarle, NC | Dec 16 |
-| **1:1 to 1:2** | [Travel RN - Labor & Delivery - High Point, NC](https://nursingjobs.now/jobs/american-traveler/travel-rn-labor-delivery-high-point-nc?utm_source=github&utm_medium=nurse-ratio-list) | American Traveler | High Point, NC | Dec 15 |
+| **1:1 to 1:2** | [Travel Registered Nurse - Pediatric Intensive Care Unit - Charlotte, NC](https://nursingjobs.now/jobs/cross-country-healthcare/travel-registered-nurse-pediatric-intensive-care-unit-charlotte-nc?utm_source=github&utm_medium=nurse-ratio-list) | Cross Country Healthcare | Charlotte, NC | Dec 16 |
 | **1:1 to 1:2** | [Travel RN - PACU - Wilson, NC](https://nursingjobs.now/jobs/american-traveler/travel-rn-pacu-wilson-nc?utm_source=github&utm_medium=nurse-ratio-list) | American Traveler | Wilson, NC | Dec 15 |
-| **1:5 to 1:6** | [Travel RN - Telemetry - Salisbury, NC](https://nursingjobs.now/jobs/american-traveler/travel-rn-telemetry-salisbury-nc?utm_source=github&utm_medium=nurse-ratio-list) | American Traveler | Salisbury, NC | Dec 15 |
 | **1:2 to 1:3** | [Travel RN - Acute Dialysis - Shelby, NC](https://nursingjobs.now/jobs/american-traveler/travel-rn-acute-dialysis-shelby-nc?utm_source=github&utm_medium=nurse-ratio-list) | American Traveler | Shelby, NC | Dec 14 |
 | **1:5** | [Travel RN - Emergency Dept - Henderson, NC](https://nursingjobs.now/jobs/american-traveler/travel-rn-emergency-dept-henderson-nc?utm_source=github&utm_medium=nurse-ratio-list) | American Traveler | Henderson, NC | Dec 14 |
 | **1:1 to 1:3** | [Travel RN - ICU - Chapel Hill, NC](https://nursingjobs.now/jobs/american-traveler/travel-rn-icu-chapel-hill-nc?utm_source=github&utm_medium=nurse-ratio-list) | American Traveler | Chapel Hill, NC | Dec 14 |

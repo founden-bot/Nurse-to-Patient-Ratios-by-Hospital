@@ -1,11 +1,11 @@
 ---
 title: "Nurse-to-Patient Ratios in California"
-description: "What 179 open nursing jobs in California say about how many patients one nurse gets, by unit and by hospital. Updated every day."
+description: "What 181 open nursing jobs in California say about how many patients one nurse gets, by unit and by hospital. Updated every day."
 ---
 
 # Nurse-to-Patient Ratios in California
 
-**179 open nursing jobs in California state a ratio, 3 of them posted by the hospital or its health system. Updated Dec 29, 2026.**
+**181 open nursing jobs in California state a ratio, 3 of them posted by the hospital or its health system. Updated Dec 30, 2026.**
 
 > A ratio here is what the posting says for that unit on the day it was posted, not a promise and not the hospital's average. A posting that gives one for days and another for nights is listed with its first, so open it. In the interview, ask what the ratio was on the last three shifts.
 
@@ -13,14 +13,14 @@ description: "What 179 open nursing jobs in California say about how many patien
 
 | Unit | Stated most often | Nine in ten postings within | Postings |
 |---|---|---|---:|
-| Intensive care (ICU) | **1:2** | 1:1 to 1:2 | 32 |
-| Step-down and progressive care | **1:3** | 1:3 to 1:5 | 20 |
-| Telemetry | **1:4** | 1:3 to 1:5 | 51 |
-| Medical-surgical | **1:5** | 1:3 to 1:6 | 30 |
-| Emergency | **1:4** | 1:4 | 31 |
-| Labor and delivery, postpartum | **1:2** | 1:1 to 1:4 | 11 |
-| Newborn intensive care (NICU) | **1:1 to 1:2** | 1:1 to 1:4 | 8 |
-| Pediatrics | **1:4** | 1:2 to 1:5 | 6 |
+| Intensive care (ICU) | **1:2** | 1:1 to 1:2 | 36 |
+| Step-down and progressive care | **1:3** | 1:3 to 1:5 | 17 |
+| Telemetry | **1:4** | 1:3 to 1:5 | 44 |
+| Medical-surgical | **1:5** | 1:3 to 1:6 | 34 |
+| Emergency | **1:4** | 1:1 to 1:4 | 31 |
+| Labor and delivery, postpartum | **1:2** | 1:1 to 1:4 | 12 |
+| Newborn intensive care (NICU) | **1:1 to 1:2** | 1:1 to 1:3 | 8 |
+| Pediatrics | **1:2** | 1:1 to 1:5 | 6 |
 | Operating room and perioperative | **1:2** | 1:1 to 1:2 | 5 |
 | Cardiac | **1:4** | 1:2 to 1:4 | 4 |
 | Oncology | **1:4** | 1:3 to 1:5 | 7 |
@@ -39,20 +39,33 @@ Posted by staffing agencies, for a hospital their posting may not name.
 
 | Ratio | Job | Employer | Where | Posted on |
 |---|---|---|---|---|
+| **1:4** | [Travel RN - Emergency Dept - Novato, CA](https://nursingjobs.now/jobs/american-traveler/travel-rn-emergency-dept-novato-ca?utm_source=github&utm_medium=nurse-ratio-list) | American Traveler | Novato, CA | Dec 29 |
+| **1:4** | [Travel RN - Emergency Dept - Oxnard, CA](https://nursingjobs.now/jobs/american-traveler/travel-rn-emergency-dept-oxnard-ca?utm_source=github&utm_medium=nurse-ratio-list) | American Traveler | Oxnard, CA | Dec 29 |
+| **1:1 to 1:4** | [Travel RN - Emergency Dept - Santa Maria, CA](https://nursingjobs.now/jobs/american-traveler/travel-rn-emergency-dept-santa-maria-ca?utm_source=github&utm_medium=nurse-ratio-list) | American Traveler | Santa Maria, CA | Dec 29 |
 | **1:4** | [Travel RN - Emergency Dept - Tracy, CA](https://nursingjobs.now/jobs/american-traveler/travel-rn-emergency-dept-tracy-ca?utm_source=github&utm_medium=nurse-ratio-list) | American Traveler | Tracy, CA | Dec 29 |
+| **1:1 to 1:2** | [Travel RN - ICU - Bakersfield, CA](https://nursingjobs.now/jobs/american-traveler/travel-rn-icu-bakersfield-ca?utm_source=github&utm_medium=nurse-ratio-list) | American Traveler | Bakersfield, CA | Dec 29 |
+| **1:2** | [Travel RN - ICU - Mission Viejo, CA](https://nursingjobs.now/jobs/american-traveler/travel-rn-icu-mission-viejo-ca?utm_source=github&utm_medium=nurse-ratio-list) | American Traveler | Mission Viejo, CA | Dec 29 |
+| **1:1 to 1:2** | [Travel RN - ICU - Redding, CA](https://nursingjobs.now/jobs/american-traveler/travel-rn-icu-redding-ca?utm_source=github&utm_medium=nurse-ratio-list) | American Traveler | Redding, CA | Dec 29 |
+| **1:1 to 1:2** | [Travel RN - ICU - Santa Cruz, CA](https://nursingjobs.now/jobs/american-traveler/travel-rn-icu-santa-cruz-ca?utm_source=github&utm_medium=nurse-ratio-list) | American Traveler | Santa Cruz, CA | Dec 29 |
+| **1:1** | [Travel RN - Labor & Delivery - Bakersfield, CA](https://nursingjobs.now/jobs/american-traveler/travel-rn-labor-delivery-bakersfield-ca?utm_source=github&utm_medium=nurse-ratio-list) | American Traveler | Bakersfield, CA | Dec 29 |
+| **1:2** | [Travel RN - Labor & Delivery - Roseville, CA](https://nursingjobs.now/jobs/american-traveler/travel-rn-labor-delivery-roseville-ca?utm_source=github&utm_medium=nurse-ratio-list) | American Traveler | Roseville, CA | Dec 29 |
+| **1:5** | [Travel RN - Med/Surg - Orthopedics - Redding, CA](https://nursingjobs.now/jobs/american-traveler/travel-rn-med-surg-orthopedics-redding-ca?utm_source=github&utm_medium=nurse-ratio-list) | American Traveler | Redding, CA | Dec 29 |
+| **1:5** | [Travel RN - Med/Surg - Redding, CA](https://nursingjobs.now/jobs/american-traveler/travel-rn-med-surg-redding-ca?utm_source=github&utm_medium=nurse-ratio-list) | American Traveler | Redding, CA | Dec 29 |
+| **1:5** | [Travel RN - Med/Surg Tele - Long Beach, CA](https://nursingjobs.now/jobs/american-traveler/travel-rn-med-surg-tele-long-beach-ca?utm_source=github&utm_medium=nurse-ratio-list) | American Traveler | Long Beach, CA | Dec 29 |
+| **1:4** | [Travel RN - Med/Surg Tele - Los Angeles, CA](https://nursingjobs.now/jobs/american-traveler/travel-rn-med-surg-tele-los-angeles-ca?utm_source=github&utm_medium=nurse-ratio-list) | American Traveler | Los Angeles, CA | Dec 29 |
+| **1:2** | [Travel Registered Nurse - Intensive Care Unit - Mission Viejo, CA](https://nursingjobs.now/jobs/cross-country-healthcare/travel-registered-nurse-intensive-care-unit-mission-viejo-ca?utm_source=github&utm_medium=nurse-ratio-list) | Cross Country Healthcare | Mission Viejo, CA | Dec 29 |
+| **1:5** | [Travel Registered Nurse - Medical Surgical With Telemetry - Long Beach, CA](https://nursingjobs.now/jobs/cross-country-healthcare/travel-registered-nurse-medical-surgical-with-telemetry-long-beach-ca?utm_source=github&utm_medium=nurse-ratio-list) | Cross Country Healthcare | Long Beach, CA | Dec 29 |
+| **1:7** | [Med Surg/Tele - RN](https://nursingjobs.now/jobs/malone-healthcare/med-surg-tele-rn?utm_source=github&utm_medium=nurse-ratio-list) | Malone Healthcare | Chesapeake, VA and 107 more | Dec 29 |
+| **1:4** | [RN, Float Pool](https://nursingjobs.now/jobs/pulse-healthcare-services/rn-float-pool?utm_source=github&utm_medium=nurse-ratio-list) | Pulse Healthcare Services | Los Angeles, CA and 31 more | Dec 29 |
+| **1:1 to 1:2** | [RN, PICU](https://nursingjobs.now/jobs/pulse-healthcare-services/rn-picu?utm_source=github&utm_medium=nurse-ratio-list) | Pulse Healthcare Services | Cincinnati, OH and 10 more | Dec 29 |
+| **1:6 to 1:7** | [RN, Rehab](https://nursingjobs.now/jobs/pulse-healthcare-services/rn-rehab?utm_source=github&utm_medium=nurse-ratio-list) | Pulse Healthcare Services | Chesterfield, MO and 16 more | Dec 29 |
+| **1:4** | [RN, Stepdown](https://nursingjobs.now/jobs/pulse-healthcare-services/rn-stepdown?utm_source=github&utm_medium=nurse-ratio-list) | Pulse Healthcare Services | Council Bluffs, IA and 36 more | Dec 29 |
 | **1:1 to 1:2** | [Travel RN - ICU - Merced, CA](https://nursingjobs.now/jobs/american-traveler/travel-rn-icu-merced-ca?utm_source=github&utm_medium=nurse-ratio-list) | American Traveler | Merced, CA | Dec 28 |
 | **1:4 to 1:5** | [Travel RN - Med/Surg Tele - Carmichael, CA](https://nursingjobs.now/jobs/american-traveler/travel-rn-med-surg-tele-carmichael-ca?utm_source=github&utm_medium=nurse-ratio-list) | American Traveler | Carmichael, CA | Dec 28 |
-| **1:5** | [Travel RN - Med/Surg Tele - Long Beach, CA](https://nursingjobs.now/jobs/american-traveler/travel-rn-med-surg-tele-long-beach-ca?utm_source=github&utm_medium=nurse-ratio-list) | American Traveler | Long Beach, CA | Dec 28 |
 | **1:5** | [Travel RN - Telemetry - Camarillo, CA](https://nursingjobs.now/jobs/american-traveler/travel-rn-telemetry-camarillo-ca?utm_source=github&utm_medium=nurse-ratio-list) | American Traveler | Camarillo, CA | Dec 28 |
-| **1:4 to 1:5** | [RN: Telemetry](https://nursingjobs.now/jobs/atlas-medstaff/rn-telemetry?utm_source=github&utm_medium=nurse-ratio-list) | Atlas MedStaff | New Haven, CT and 292 more | Dec 28 |
-| **1:5** | [Travel Registered Nurse - Medical Surgical With Telemetry - Long Beach, CA](https://nursingjobs.now/jobs/cross-country-healthcare/travel-registered-nurse-medical-surgical-with-telemetry-long-beach-ca?utm_source=github&utm_medium=nurse-ratio-list) | Cross Country Healthcare | Long Beach, CA | Dec 28 |
+| **1:5** | [Travel Registered Nurse - Medical Surgical Floor - Placentia, CA](https://nursingjobs.now/jobs/cross-country-healthcare/travel-registered-nurse-medical-surgical-floor-placentia-ca?utm_source=github&utm_medium=nurse-ratio-list) | Cross Country Healthcare | Placentia, CA | Dec 28 |
 | **1:5** | [Travel Registered Nurse - Medical Surgical With Telemetry - West Hills, CA](https://nursingjobs.now/jobs/cross-country-healthcare/travel-registered-nurse-medical-surgical-with-telemetry-west-hills-ca?utm_source=github&utm_medium=nurse-ratio-list) | Cross Country Healthcare | Los Angeles, CA | Dec 28 |
-| **1:7** | [Med Surg/Tele - RN](https://nursingjobs.now/jobs/malone-healthcare/med-surg-tele-rn?utm_source=github&utm_medium=nurse-ratio-list) | Malone Healthcare | Chesapeake, VA and 104 more | Dec 28 |
-| **1:3** | [Mother Baby/Postpartum - RN](https://nursingjobs.now/jobs/malone-healthcare/mother-baby-postpartum-rn?utm_source=github&utm_medium=nurse-ratio-list) | Malone Healthcare | Arlington, TX and 27 more | Dec 28 |
 | **1:4** | [RN, Cardiology](https://nursingjobs.now/jobs/pulse-healthcare-services/rn-cardiology?utm_source=github&utm_medium=nurse-ratio-list) | Pulse Healthcare Services | Chico, CA | Dec 28 |
-| **1:4 to 1:6** | [RN, Float Pool](https://nursingjobs.now/jobs/pulse-healthcare-services/rn-float-pool?utm_source=github&utm_medium=nurse-ratio-list) | Pulse Healthcare Services | Colorado Springs, CO and 32 more | Dec 28 |
-| **1:2** | [RN, L&D](https://nursingjobs.now/jobs/pulse-healthcare-services/rn-l-d?utm_source=github&utm_medium=nurse-ratio-list) | Pulse Healthcare Services | Lake Charles, LA and 70 more | Dec 28 |
-| **1:4** | [RN, Stepdown](https://nursingjobs.now/jobs/pulse-healthcare-services/rn-stepdown?utm_source=github&utm_medium=nurse-ratio-list) | Pulse Healthcare Services | Columbia, SC and 35 more | Dec 28 |
 | **1:1 to 1:2** | [Travel RN ER — San Jose, CA — $2445 Est. Wkly - San Jose, CA](https://nursingjobs.now/jobs/armstaffing/travel-rn-er-san-jose-ca-2445-est-wkly-san-jose-ca?utm_source=github&utm_medium=nurse-ratio-list) | ARMStaffing | San Jose, CA | Dec 27 |
 | **1:1 to 1:2** | [Travel Registered Nurse - Intensive Care Unit - Glendale, CA](https://nursingjobs.now/jobs/cross-country-healthcare/travel-registered-nurse-intensive-care-unit-glendale-ca?utm_source=github&utm_medium=nurse-ratio-list) | Cross Country Healthcare | Glendale, CA | Dec 27 |
 | **1:2** | [Travel Registered Nurse - Labor And Delivery Department - Grass Valley, CA](https://nursingjobs.now/jobs/cross-country-healthcare/travel-registered-nurse-labor-and-delivery-department-grass-valley-ca?utm_source=github&utm_medium=nurse-ratio-list) | Cross Country Healthcare | Grass Valley, CA | Dec 27 |
@@ -70,22 +83,24 @@ Posted by staffing agencies, for a hospital their posting may not name.
 | **1:4** | [Travel Registered Nurse - Progressive Care Unit - Chico, CA](https://nursingjobs.now/jobs/cross-country-healthcare/travel-registered-nurse-progressive-care-unit-chico-ca?utm_source=github&utm_medium=nurse-ratio-list) | Cross Country Healthcare | Chico, CA | Dec 25 |
 | **1:3** | [Travel Registered Nurse - Progressive Care Unit - San Diego, CA](https://nursingjobs.now/jobs/cross-country-healthcare/travel-registered-nurse-progressive-care-unit-san-diego-ca?utm_source=github&utm_medium=nurse-ratio-list) | Cross Country Healthcare | San Diego, CA | Dec 25 |
 | **1:4** | [Travel Registered Nurse - Telemetry - Los Alamitos, CA](https://nursingjobs.now/jobs/cross-country-healthcare/travel-registered-nurse-telemetry-los-alamitos-ca?utm_source=github&utm_medium=nurse-ratio-list) | Cross Country Healthcare | Los Alamitos, CA | Dec 25 |
+| **1:4 to 1:5** | [Med Surg/Neuro - RN](https://nursingjobs.now/jobs/malone-healthcare/med-surg-neuro-rn?utm_source=github&utm_medium=nurse-ratio-list) | Malone Healthcare | Lakewood, CO and 11 more | Dec 25 |
+| **1:2** | [PICU - RN](https://nursingjobs.now/jobs/malone-healthcare/picu-rn?utm_source=github&utm_medium=nurse-ratio-list) | Malone Healthcare | Atlanta, GA and 22 more | Dec 25 |
 | **1:4** | [Travel RN - Emergency Dept - Los Angeles, CA](https://nursingjobs.now/jobs/american-traveler/travel-rn-emergency-dept-los-angeles-ca?utm_source=github&utm_medium=nurse-ratio-list) | American Traveler | Los Angeles, CA | Dec 24 |
 | **1:4** | [Travel RN - Emergency Dept - San Andreas, CA](https://nursingjobs.now/jobs/american-traveler/travel-rn-emergency-dept-san-andreas-ca?utm_source=github&utm_medium=nurse-ratio-list) | American Traveler | San Andreas, CA | Dec 24 |
 | **1:5** | [Travel RN - Med/Surg Tele - Arroyo Grande, CA](https://nursingjobs.now/jobs/american-traveler/travel-rn-med-surg-tele-arroyo-grande-ca?utm_source=github&utm_medium=nurse-ratio-list) | American Traveler | Arroyo Grande, CA | Dec 24 |
 | **1:1 to 1:2** | [Travel RN - Neonatal ICU - San Bernadino, CA](https://nursingjobs.now/jobs/american-traveler/travel-rn-neonatal-icu-san-bernadino-ca?utm_source=github&utm_medium=nurse-ratio-list) | American Traveler | San Bernadino, CA | Dec 24 |
-| **1:4** | [Travel RN - Telemetry - La Jolla, CA](https://nursingjobs.now/jobs/american-traveler/travel-rn-telemetry-la-jolla-ca?utm_source=github&utm_medium=nurse-ratio-list) | American Traveler | San Diego, CA | Dec 24 |
 | **1:5** | [Travel RN - Telemetry - Progressive Care Unit - Pasadena, CA](https://nursingjobs.now/jobs/american-traveler/travel-rn-telemetry-progressive-care-unit-pasadena-ca?utm_source=github&utm_medium=nurse-ratio-list) | American Traveler | Pasadena, CA | Dec 24 |
 | **1:4** | [Travel Registered Nurse - Emergency Room - Palm Springs, CA](https://nursingjobs.now/jobs/cross-country-healthcare/travel-registered-nurse-emergency-room-palm-springs-ca?utm_source=github&utm_medium=nurse-ratio-list) | Cross Country Healthcare | Palm Springs, CA | Dec 24 |
 | **1:4** | [Travel Registered Nurse - Telemetry - Fountain Valley, CA](https://nursingjobs.now/jobs/cross-country-healthcare/travel-registered-nurse-telemetry-fountain-valley-ca?utm_source=github&utm_medium=nurse-ratio-list) | Cross Country Healthcare | Fountain Valley, CA | Dec 24 |
-| **1:2** | [RN, PICU](https://nursingjobs.now/jobs/pulse-healthcare-services/rn-picu?utm_source=github&utm_medium=nurse-ratio-list) | Pulse Healthcare Services | Atlanta, GA and 10 more | Dec 24 |
+| **1:6** | [Med Surg/Ortho - RN](https://nursingjobs.now/jobs/malone-healthcare/med-surg-ortho-rn?utm_source=github&utm_medium=nurse-ratio-list) | Malone Healthcare | Greensboro, NC and 11 more | Dec 24 |
+| **1:2** | [NICU - RN](https://nursingjobs.now/jobs/malone-healthcare/nicu-rn?utm_source=github&utm_medium=nurse-ratio-list) | Malone Healthcare | East Stroudsburg, PA and 52 more | Dec 24 |
 | **1:4** | [Travel RN - Emergency Dept - Folsom, CA](https://nursingjobs.now/jobs/american-traveler/travel-rn-emergency-dept-folsom-ca?utm_source=github&utm_medium=nurse-ratio-list) | American Traveler | Folsom, CA | Dec 23 |
 | **1:2** | [Travel RN - ICU - Tracy, CA](https://nursingjobs.now/jobs/american-traveler/travel-rn-icu-tracy-ca?utm_source=github&utm_medium=nurse-ratio-list) | American Traveler | Tracy, CA | Dec 23 |
 | **1:1** | [Travel RN - Interventional Radiology/IR - San Francisco, CA](https://nursingjobs.now/jobs/american-traveler/travel-rn-interventional-radiology-ir-san-francisco-ca?utm_source=github&utm_medium=nurse-ratio-list) | American Traveler | San Francisco, CA | Dec 23 |
 | **1:3** | [Travel RN - Telemetry - Progressive Care Unit - Ventura, CA](https://nursingjobs.now/jobs/american-traveler/travel-rn-telemetry-progressive-care-unit-ventura-ca?utm_source=github&utm_medium=nurse-ratio-list) | American Traveler | Ventura, CA | Dec 23 |
 | **1:3** | [Travel RN - Telemetry - Stepdown - Ventura, CA](https://nursingjobs.now/jobs/american-traveler/travel-rn-telemetry-stepdown-ventura-ca?utm_source=github&utm_medium=nurse-ratio-list) | American Traveler | Ventura, CA | Dec 23 |
 | **1:1 to 1:2** | [Travel RN ER — San Jose, CA — $2363 Est. Wkly - San Jose, CA](https://nursingjobs.now/jobs/armstaffing/travel-rn-er-san-jose-ca-2363-est-wkly-san-jose-ca?utm_source=github&utm_medium=nurse-ratio-list) | ARMStaffing | San Jose, CA | Dec 23 |
-| **1:2** | [Travel Registered Nurse - Intensive Care Unit - Mission Viejo, CA](https://nursingjobs.now/jobs/cross-country-healthcare/travel-registered-nurse-intensive-care-unit-mission-viejo-ca?utm_source=github&utm_medium=nurse-ratio-list) | Cross Country Healthcare | Mission Viejo, CA | Dec 23 |
+| **1:2** | [RN, CVICU](https://nursingjobs.now/jobs/pulse-healthcare-services/rn-cvicu?utm_source=github&utm_medium=nurse-ratio-list) | Pulse Healthcare Services | Cape Girardeau, MO and 16 more | Dec 23 |
 | **1:4** | [Travel RN - Emergency Dept - Red Bluff, CA](https://nursingjobs.now/jobs/american-traveler/travel-rn-emergency-dept-red-bluff-ca?utm_source=github&utm_medium=nurse-ratio-list) | American Traveler | Red Bluff, CA | Dec 22 |
 | **1:4** | [Travel RN - Emergency Dept - San Francisco, CA](https://nursingjobs.now/jobs/american-traveler/travel-rn-emergency-dept-san-francisco-ca?utm_source=github&utm_medium=nurse-ratio-list) | American Traveler | San Francisco, CA | Dec 22 |
 | **1:2** | [Travel RN - ICU Float - San Francisco, CA](https://nursingjobs.now/jobs/american-traveler/travel-rn-icu-float-san-francisco-ca?utm_source=github&utm_medium=nurse-ratio-list) | American Traveler | San Francisco, CA | Dec 22 |
@@ -93,14 +108,12 @@ Posted by staffing agencies, for a hospital their posting may not name.
 | **1:4** | [Travel RN - Med/Surg Tele - San Francisco, CA](https://nursingjobs.now/jobs/american-traveler/travel-rn-med-surg-tele-san-francisco-ca?utm_source=github&utm_medium=nurse-ratio-list) | American Traveler | San Francisco, CA | Dec 22 |
 | **1:2** | [Travel RN - Pediatric ICU - Ventura, CA](https://nursingjobs.now/jobs/american-traveler/travel-rn-pediatric-icu-ventura-ca?utm_source=github&utm_medium=nurse-ratio-list) | American Traveler | Ventura, CA | Dec 22 |
 | **1:4** | [Travel RN - Telemetry - Glendale, CA](https://nursingjobs.now/jobs/american-traveler/travel-rn-telemetry-glendale-ca?utm_source=github&utm_medium=nurse-ratio-list) | American Traveler | Glendale, CA | Dec 22 |
-| **1:4** | [Travel RN - Telemetry - Santa Rosa, CA](https://nursingjobs.now/jobs/american-traveler/travel-rn-telemetry-santa-rosa-ca?utm_source=github&utm_medium=nurse-ratio-list) | American Traveler | Santa Rosa, CA | Dec 22 |
 | **1:1 to 1:2** | [Travel Registered Nurse - Emergency Room - San Jose, CA](https://nursingjobs.now/jobs/cross-country-healthcare/travel-registered-nurse-emergency-room-san-jose-ca?utm_source=github&utm_medium=nurse-ratio-list) | Cross Country Healthcare | San Jose, CA | Dec 22 |
 | **1:2** | [Travel Registered Nurse - Intensive Care Unit - Burbank, CA](https://nursingjobs.now/jobs/cross-country-healthcare/travel-registered-nurse-intensive-care-unit-burbank-ca?utm_source=github&utm_medium=nurse-ratio-list) | Cross Country Healthcare | Burbank, CA | Dec 22 |
 | **1:4** | [Travel Registered Nurse - Medical Surgical With Telemetry - San Francisco, CA](https://nursingjobs.now/jobs/cross-country-healthcare/travel-registered-nurse-medical-surgical-with-telemetry-san-francisco-ca?utm_source=github&utm_medium=nurse-ratio-list) | Cross Country Healthcare | San Francisco, CA | Dec 22 |
 | **1:2** | [Travel Registered Nurse - Operating Room Open Heart - Mission Hills, CA](https://nursingjobs.now/jobs/cross-country-healthcare/travel-registered-nurse-operating-room-open-heart-mission-hills-ca?utm_source=github&utm_medium=nurse-ratio-list) | Cross Country Healthcare | Los Angeles, CA | Dec 22 |
 | **1:4** | [Travel Registered Nurse - Telemetry - San Pedro, CA](https://nursingjobs.now/jobs/cross-country-healthcare/travel-registered-nurse-telemetry-san-pedro-ca?utm_source=github&utm_medium=nurse-ratio-list) | Cross Country Healthcare | Los Angeles, CA | Dec 22 |
-| **1:4** | [Travel RN - Emergency Dept - Irvine, CA](https://nursingjobs.now/jobs/american-traveler/travel-rn-emergency-dept-irvine-ca?utm_source=github&utm_medium=nurse-ratio-list) | American Traveler | Irvine, CA | Dec 21 |
-| **1:4** | [Travel RN - Emergency Dept - Redding, CA](https://nursingjobs.now/jobs/american-traveler/travel-rn-emergency-dept-redding-ca?utm_source=github&utm_medium=nurse-ratio-list) | American Traveler | Redding, CA | Dec 21 |
+| **1:2** | [Neuro ICU - RN](https://nursingjobs.now/jobs/malone-healthcare/neuro-icu-rn?utm_source=github&utm_medium=nurse-ratio-list) | Malone Healthcare | Phoenix, AZ and 17 more | Dec 22 |
 | **1:2** | [Travel RN - ICU - Valencia, CA](https://nursingjobs.now/jobs/american-traveler/travel-rn-icu-valencia-ca?utm_source=github&utm_medium=nurse-ratio-list) | American Traveler | Valencia, CA | Dec 21 |
 | **1:6** | [Travel RN - Med/Surg - Infusion - San Francisco, CA](https://nursingjobs.now/jobs/american-traveler/travel-rn-med-surg-infusion-san-francisco-ca?utm_source=github&utm_medium=nurse-ratio-list) | American Traveler | San Francisco, CA | Dec 21 |
 | **1:4** | [Travel RN TELE — Pomona, CA — $2057 Est. Wkly - Pomona, CA](https://nursingjobs.now/jobs/armstaffing/travel-rn-tele-pomona-ca-2057-est-wkly-pomona-ca?utm_source=github&utm_medium=nurse-ratio-list) | ARMStaffing | Pomona, CA | Dec 21 |
@@ -116,18 +129,13 @@ Posted by staffing agencies, for a hospital their posting may not name.
 | **1:2** | [Travel RN - PACU - Orange, CA](https://nursingjobs.now/jobs/american-traveler/travel-rn-pacu-orange-ca?utm_source=github&utm_medium=nurse-ratio-list) | American Traveler | Orange, CA | Dec 19 |
 | **1:4** | [Travel Registered Nurse - Emergency Room - Folsom, CA](https://nursingjobs.now/jobs/cross-country-healthcare/travel-registered-nurse-emergency-room-folsom-ca?utm_source=github&utm_medium=nurse-ratio-list) | Cross Country Healthcare | Folsom, CA | Dec 19 |
 | **1:4** | [Travel Registered Nurse - Emergency Room - Merced, CA](https://nursingjobs.now/jobs/cross-country-healthcare/travel-registered-nurse-emergency-room-merced-ca?utm_source=github&utm_medium=nurse-ratio-list) | Cross Country Healthcare | Merced, CA | Dec 19 |
-| **1:4** | [IMC/PCU/Stepdown - RN](https://nursingjobs.now/jobs/malone-healthcare/imc-pcu-stepdown-rn?utm_source=github&utm_medium=nurse-ratio-list) | Malone Healthcare | Parkersburg, WV and 185 more | Dec 19 |
+| **1:1 to 1:2** | [CVICU - RN](https://nursingjobs.now/jobs/malone-healthcare/cvicu-rn?utm_source=github&utm_medium=nurse-ratio-list) | Malone Healthcare | Prescott, AZ and 43 more | Dec 19 |
 | **1:4** | [Travel RN - Emergency Dept - Castro Valley, CA](https://nursingjobs.now/jobs/american-traveler/travel-rn-emergency-dept-castro-valley-ca?utm_source=github&utm_medium=nurse-ratio-list) | American Traveler | Castro Valley, CA | Dec 18 |
 | **1:4** | [Travel RN - Emergency Dept - Ventura, CA](https://nursingjobs.now/jobs/american-traveler/travel-rn-emergency-dept-ventura-ca?utm_source=github&utm_medium=nurse-ratio-list) | American Traveler | Ventura, CA | Dec 18 |
 | **1:1 to 1:2** | [Travel RN - ICU - Glendale, CA](https://nursingjobs.now/jobs/american-traveler/travel-rn-icu-glendale-ca?utm_source=github&utm_medium=nurse-ratio-list) | American Traveler | Glendale, CA | Dec 18 |
-| **1:2** | [Travel RN - ICU - San Francisco, CA](https://nursingjobs.now/jobs/american-traveler/travel-rn-icu-san-francisco-ca?utm_source=github&utm_medium=nurse-ratio-list) | American Traveler | San Francisco, CA | Dec 18 |
 | **1:2** | [Travel RN - ICU - San Mateo, CA](https://nursingjobs.now/jobs/american-traveler/travel-rn-icu-san-mateo-ca?utm_source=github&utm_medium=nurse-ratio-list) | American Traveler | San Mateo, CA | Dec 18 |
-| **1:4** | [Travel RN - Telemetry - Bakersfield, CA](https://nursingjobs.now/jobs/american-traveler/travel-rn-telemetry-bakersfield-ca?utm_source=github&utm_medium=nurse-ratio-list) | American Traveler | Bakersfield, CA | Dec 18 |
-| **1:5** | [Travel RN - Telemetry - Direct Observation Unit - Valencia, CA](https://nursingjobs.now/jobs/american-traveler/travel-rn-telemetry-direct-observation-unit-valencia-ca?utm_source=github&utm_medium=nurse-ratio-list) | American Traveler | Valencia, CA | Dec 18 |
 | **1:4** | [Travel RN - Telemetry - Los Alamitos, CA](https://nursingjobs.now/jobs/american-traveler/travel-rn-telemetry-los-alamitos-ca?utm_source=github&utm_medium=nurse-ratio-list) | American Traveler | Los Alamitos, CA | Dec 18 |
-| **1:6** | [Med Surg/Neuro - RN](https://nursingjobs.now/jobs/malone-healthcare/med-surg-neuro-rn?utm_source=github&utm_medium=nurse-ratio-list) | Malone Healthcare | Parkersburg, WV and 11 more | Dec 18 |
-| **1:1 to 1:4** | [NICU - RN](https://nursingjobs.now/jobs/malone-healthcare/nicu-rn?utm_source=github&utm_medium=nurse-ratio-list) | Malone Healthcare | Austin, TX and 51 more | Dec 18 |
-| **1:3 to 1:5** | [Pediatric - RN](https://nursingjobs.now/jobs/malone-healthcare/pediatric-rn?utm_source=github&utm_medium=nurse-ratio-list) | Malone Healthcare | Hastings, NE and 23 more | Dec 18 |
+| **1:3 to 1:5** | [Pediatric - RN](https://nursingjobs.now/jobs/malone-healthcare/pediatric-rn?utm_source=github&utm_medium=nurse-ratio-list) | Malone Healthcare | Hastings, NE and 24 more | Dec 18 |
 | **1:4** | [Travel RN - Emergency Dept - Grass Valley, CA](https://nursingjobs.now/jobs/american-traveler/travel-rn-emergency-dept-grass-valley-ca?utm_source=github&utm_medium=nurse-ratio-list) | American Traveler | Grass Valley, CA | Dec 17 |
 | **1:4** | [Travel RN - Emergency Dept - Roseville, CA](https://nursingjobs.now/jobs/american-traveler/travel-rn-emergency-dept-roseville-ca?utm_source=github&utm_medium=nurse-ratio-list) | American Traveler | Roseville, CA | Dec 17 |
 | **1:2** | [Travel RN - ICU - Berkeley, CA](https://nursingjobs.now/jobs/american-traveler/travel-rn-icu-berkeley-ca?utm_source=github&utm_medium=nurse-ratio-list) | American Traveler | Berkeley, CA | Dec 17 |
@@ -139,12 +147,12 @@ Posted by staffing agencies, for a hospital their posting may not name.
 | **1:4** | [Travel RN Ortho — Santa Monica, CA — $1904 Est. Wkly - Santa Monica, CA](https://nursingjobs.now/jobs/armstaffing/travel-rn-ortho-santa-monica-ca-1904-est-wkly-santa-monica-ca?utm_source=github&utm_medium=nurse-ratio-list) | ARMStaffing | Santa Monica, CA | Dec 17 |
 | **1:4** | [Travel Registered Nurse - Emergency Room - Fullerton, CA](https://nursingjobs.now/jobs/cross-country-healthcare/travel-registered-nurse-emergency-room-fullerton-ca?utm_source=github&utm_medium=nurse-ratio-list) | Cross Country Healthcare | Fullerton, CA | Dec 17 |
 | **1:4** | [Travel Registered Nurse - Emergency Room - Red Bluff, CA](https://nursingjobs.now/jobs/cross-country-healthcare/travel-registered-nurse-emergency-room-red-bluff-ca?utm_source=github&utm_medium=nurse-ratio-list) | Cross Country Healthcare | Red Bluff, CA | Dec 17 |
-| **1:4** | [Travel Registered Nurse - Emergency Room - Tracy, CA](https://nursingjobs.now/jobs/cross-country-healthcare/travel-registered-nurse-emergency-room-tracy-ca?utm_source=github&utm_medium=nurse-ratio-list) | Cross Country Healthcare | Tracy, CA | Dec 17 |
 | **1:4** | [Travel Registered Nurse - Emergency Room - West Hills, CA](https://nursingjobs.now/jobs/cross-country-healthcare/travel-registered-nurse-emergency-room-west-hills-ca?utm_source=github&utm_medium=nurse-ratio-list) | Cross Country Healthcare | Los Angeles, CA | Dec 17 |
 | **1:2** | [Travel Registered Nurse - Intensive Care Unit - Crescent City, CA](https://nursingjobs.now/jobs/cross-country-healthcare/travel-registered-nurse-intensive-care-unit-crescent-city-ca?utm_source=github&utm_medium=nurse-ratio-list) | Cross Country Healthcare | Crescent City, CA | Dec 17 |
 | **1:2** | [Travel Registered Nurse - Intensive Care Unit - Napa, CA](https://nursingjobs.now/jobs/cross-country-healthcare/travel-registered-nurse-intensive-care-unit-napa-ca?utm_source=github&utm_medium=nurse-ratio-list) | Cross Country Healthcare | Napa, CA | Dec 17 |
 | **1:2** | [Travel Registered Nurse - Intensive Care Unit Neurological - Castro Valley, CA](https://nursingjobs.now/jobs/cross-country-healthcare/travel-registered-nurse-intensive-care-unit-neurological-castro-valley-ca?utm_source=github&utm_medium=nurse-ratio-list) | Cross Country Healthcare | Castro Valley, CA | Dec 17 |
 | **1:4** | [Travel Registered Nurse - Labor And Delivery Department - Berkeley, CA](https://nursingjobs.now/jobs/cross-country-healthcare/travel-registered-nurse-labor-and-delivery-department-berkeley-ca?utm_source=github&utm_medium=nurse-ratio-list) | Cross Country Healthcare | Berkeley, CA | Dec 17 |
+| **1:2** | [Travel Registered Nurse - Labor And Delivery Department - Carmichael, CA](https://nursingjobs.now/jobs/cross-country-healthcare/travel-registered-nurse-labor-and-delivery-department-carmichael-ca?utm_source=github&utm_medium=nurse-ratio-list) | Cross Country Healthcare | Carmichael, CA | Dec 17 |
 | **1:4** | [Travel Registered Nurse - Labor And Delivery Department - Santa Maria, CA](https://nursingjobs.now/jobs/cross-country-healthcare/travel-registered-nurse-labor-and-delivery-department-santa-maria-ca?utm_source=github&utm_medium=nurse-ratio-list) | Cross Country Healthcare | Santa Maria, CA | Dec 17 |
 | **1:4** | [Travel Registered Nurse - Medical Surgical Oncology Floor - Oakland, CA](https://nursingjobs.now/jobs/cross-country-healthcare/travel-registered-nurse-medical-surgical-oncology-floor-oakland-ca?utm_source=github&utm_medium=nurse-ratio-list) | Cross Country Healthcare | Oakland, CA | Dec 17 |
 | **1:5** | [Travel Registered Nurse - Medical Surgical With Telemetry - Orange, CA](https://nursingjobs.now/jobs/cross-country-healthcare/travel-registered-nurse-medical-surgical-with-telemetry-orange-ca?utm_source=github&utm_medium=nurse-ratio-list) | Cross Country Healthcare | Orange, CA | Dec 17 |
@@ -162,10 +170,8 @@ Posted by staffing agencies, for a hospital their posting may not name.
 | **1:1 to 1:2** | [Travel RN - ICU - Northridge, CA](https://nursingjobs.now/jobs/american-traveler/travel-rn-icu-northridge-ca?utm_source=github&utm_medium=nurse-ratio-list) | American Traveler | Los Angeles, CA | Dec 16 |
 | **1:1 to 1:3** | [Travel RN - Labor & Delivery - Thousand Oaks, CA](https://nursingjobs.now/jobs/american-traveler/travel-rn-labor-delivery-thousand-oaks-ca?utm_source=github&utm_medium=nurse-ratio-list) | American Traveler | Thousand Oaks, CA | Dec 16 |
 | **1:4 to 1:5** | [Travel RN - Med/Surg - Oncology - Redding, CA](https://nursingjobs.now/jobs/american-traveler/travel-rn-med-surg-oncology-redding-ca?utm_source=github&utm_medium=nurse-ratio-list) | American Traveler | Redding, CA | Dec 16 |
-| **1:3** | [Travel RN - Telemetry - Progressive Care Unit - Valencia, CA](https://nursingjobs.now/jobs/american-traveler/travel-rn-telemetry-progressive-care-unit-valencia-ca?utm_source=github&utm_medium=nurse-ratio-list) | American Traveler | Valencia, CA | Dec 16 |
 | **1:1 to 1:3** | [Travel Registered Nurse - Labor And Delivery Department - Thousand Oaks, CA](https://nursingjobs.now/jobs/cross-country-healthcare/travel-registered-nurse-labor-and-delivery-department-thousand-oaks-ca?utm_source=github&utm_medium=nurse-ratio-list) | Cross Country Healthcare | Thousand Oaks, CA | Dec 16 |
 | **1:4** | [Travel RN - Emergency Dept - Los Alamitos, CA](https://nursingjobs.now/jobs/american-traveler/travel-rn-emergency-dept-los-alamitos-ca?utm_source=github&utm_medium=nurse-ratio-list) | American Traveler | Los Alamitos, CA | Dec 15 |
-| **1:4** | [Travel RN - Pediatrics - Long Beach, CA](https://nursingjobs.now/jobs/american-traveler/travel-rn-pediatrics-long-beach-ca?utm_source=github&utm_medium=nurse-ratio-list) | American Traveler | Long Beach, CA | Dec 15 |
 | **1:2** | [Travel RN - Neuro ICU - Ventura, CA](https://nursingjobs.now/jobs/american-traveler/travel-rn-neuro-icu-ventura-ca?utm_source=github&utm_medium=nurse-ratio-list) | American Traveler | Ventura, CA | Dec 14 |
 | **1:4** | [Travel RN - Telemetry - Oxnard, CA](https://nursingjobs.now/jobs/american-traveler/travel-rn-telemetry-oxnard-ca?utm_source=github&utm_medium=nurse-ratio-list) | American Traveler | Oxnard, CA | Dec 14 |
 | **1:5** | [Travel Registered Nurse - Medical Surgical Rehabilitation Floor - Northridge, CA](https://nursingjobs.now/jobs/cross-country-healthcare/travel-registered-nurse-medical-surgical-rehabilitation-floor-northridge-ca?utm_source=github&utm_medium=nurse-ratio-list) | Cross Country Healthcare | Los Angeles, CA | Dec 14 |
@@ -181,7 +187,6 @@ Posted by staffing agencies, for a hospital their posting may not name.
 | **1:2** | [Travel RN - ICU - Burlingame, CA](https://nursingjobs.now/jobs/american-traveler/travel-rn-icu-burlingame-ca?utm_source=github&utm_medium=nurse-ratio-list) | American Traveler | Burlingame, CA | Dec 9 |
 | **1:3** | [Travel RN - Telemetry - Direct Observation Unit - Ventura, CA](https://nursingjobs.now/jobs/american-traveler/travel-rn-telemetry-direct-observation-unit-ventura-ca?utm_source=github&utm_medium=nurse-ratio-list) | American Traveler | Ventura, CA | Dec 9 |
 | **1:4** | [Travel RN - Emergency Dept - Santa Monica, CA](https://nursingjobs.now/jobs/american-traveler/travel-rn-emergency-dept-santa-monica-ca?utm_source=github&utm_medium=nurse-ratio-list) | American Traveler | Santa Monica, CA | Dec 8 |
-| **1:4** | [Travel RN - ICU - Pasadena, CA](https://nursingjobs.now/jobs/american-traveler/travel-rn-icu-pasadena-ca?utm_source=github&utm_medium=nurse-ratio-list) | American Traveler | Pasadena, CA | Dec 8 |
 | **1:5** | [Travel RN - Med/Surg - Oncology - Modesto, CA](https://nursingjobs.now/jobs/american-traveler/travel-rn-med-surg-oncology-modesto-ca?utm_source=github&utm_medium=nurse-ratio-list) | American Traveler | Modesto, CA | Dec 8 |
 | **1:5** | [Travel RN - Telemetry - Antioch, CA](https://nursingjobs.now/jobs/american-traveler/travel-rn-telemetry-antioch-ca?utm_source=github&utm_medium=nurse-ratio-list) | American Traveler | Antioch, CA | Dec 8 |
 | **1:2** | [Travel RN - Trauma ICU - Ventura, CA](https://nursingjobs.now/jobs/american-traveler/travel-rn-trauma-icu-ventura-ca?utm_source=github&utm_medium=nurse-ratio-list) | American Traveler | Ventura, CA | Dec 8 |
@@ -192,7 +197,6 @@ Posted by staffing agencies, for a hospital their posting may not name.
 | **1:2** | [Travel RN - Labor & Delivery - Porterville, CA](https://nursingjobs.now/jobs/american-traveler/travel-rn-labor-delivery-porterville-ca?utm_source=github&utm_medium=nurse-ratio-list) | American Traveler | Porterville, CA | Dec 4 |
 | **1:5** | [Travel RN - Med/Surg - Wound/Ostomy Care - Long Beach, CA](https://nursingjobs.now/jobs/american-traveler/travel-rn-med-surg-wound-ostomy-care-long-beach-ca?utm_source=github&utm_medium=nurse-ratio-list) | American Traveler | Long Beach, CA | Dec 4 |
 | **1:3** | [Travel RN - Med/Surg - Infusion - Crescent City, CA](https://nursingjobs.now/jobs/american-traveler/travel-rn-med-surg-infusion-crescent-city-ca?utm_source=github&utm_medium=nurse-ratio-list) | American Traveler | Crescent City, CA | Dec 3 |
-| **1:2** | [Travel RN - ICU - Camarillo, CA](https://nursingjobs.now/jobs/american-traveler/travel-rn-icu-camarillo-ca?utm_source=github&utm_medium=nurse-ratio-list) | American Traveler | Camarillo, CA | Dec 2 |
 | **1:1 to 1:2** | [Travel RN - ICU - Santa Maria, CA](https://nursingjobs.now/jobs/american-traveler/travel-rn-icu-santa-maria-ca?utm_source=github&utm_medium=nurse-ratio-list) | American Traveler | Santa Maria, CA | Dec 2 |
 | **1:4** | [Travel RN - Telemetry - Progressive Care Unit - Lakewood, CA](https://nursingjobs.now/jobs/american-traveler/travel-rn-telemetry-progressive-care-unit-lakewood-ca?utm_source=github&utm_medium=nurse-ratio-list) | American Traveler | Lakewood, CA | Dec 2 |
 | **1:4** | [Travel RN - Med/Surg - Oncology - Chemo Certified - San Francisco, CA](https://nursingjobs.now/jobs/american-traveler/travel-rn-med-surg-oncology-chemo-certified-san-francisco-ca?utm_source=github&utm_medium=nurse-ratio-list) | American Traveler | San Francisco, CA | Dec 1 |
@@ -213,7 +217,5 @@ Posted by staffing agencies, for a hospital their posting may not name.
 | **1:2** | [Travel RN - Neuro ICU - Castro Valley, CA](https://nursingjobs.now/jobs/american-traveler/travel-rn-neuro-icu-castro-valley-ca?utm_source=github&utm_medium=nurse-ratio-list) | American Traveler | Castro Valley, CA | Nov 20 |
 | **1:4** | [Travel Registered Nurse - Telemetry - Merced, CA](https://nursingjobs.now/jobs/cross-country-healthcare/travel-registered-nurse-telemetry-merced-ca?utm_source=github&utm_medium=nurse-ratio-list) | Cross Country Healthcare | Merced, CA | Nov 19 |
 | **1:1 to 1:3** | [Travel RN - Neonatal ICU - Santa Cruz, CA](https://nursingjobs.now/jobs/american-traveler/travel-rn-neonatal-icu-santa-cruz-ca?utm_source=github&utm_medium=nurse-ratio-list) | American Traveler | Santa Cruz, CA | Nov 18 |
-| **1:4** | [Travel RN - Med/Surg Tele - Los Alamitos, CA](https://nursingjobs.now/jobs/american-traveler/travel-rn-med-surg-tele-los-alamitos-ca?utm_source=github&utm_medium=nurse-ratio-list) | American Traveler | Los Alamitos, CA | Nov 14 |
-| **1:3** | [Travel RN - Telemetry - Progressive Care Unit - Fountain Valley, CA](https://nursingjobs.now/jobs/american-traveler/travel-rn-telemetry-progressive-care-unit-fountain-valley-ca?utm_source=github&utm_medium=nurse-ratio-list) | American Traveler | Fountain Valley, CA | Nov 14 |
 
 [All states](../README.md#by-state)

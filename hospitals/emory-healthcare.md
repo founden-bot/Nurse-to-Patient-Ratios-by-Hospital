@@ -5,7 +5,7 @@ description: "The nurse-to-patient ratios Emory Healthcare states in 12 open nur
 
 # Emory Healthcare Nurse-to-Patient Ratios
 
-**Emory Healthcare states 1:2 to 1:4 across 12 open nursing jobs in Georgia. Updated Dec 29, 2026.**
+**Emory Healthcare states 1:2 to 1:4 across 12 open nursing jobs in Georgia. Updated Dec 30, 2026.**
 
 > A ratio here is what the posting says for that unit on the day it was posted, not a promise and not the hospital's average. A posting that gives one for days and another for nights is listed with its first, so open it. In the interview, ask what the ratio was on the last three shifts.
 

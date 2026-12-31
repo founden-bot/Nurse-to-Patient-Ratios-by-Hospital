@@ -1,11 +1,11 @@
 ---
 title: "Nurse-to-Patient Ratios in Oregon"
-description: "What 32 open nursing jobs in Oregon say about how many patients one nurse gets, by unit and by hospital. Updated every day."
+description: "What 34 open nursing jobs in Oregon say about how many patients one nurse gets, by unit and by hospital. Updated every day."
 ---
 
 # Nurse-to-Patient Ratios in Oregon
 
-**32 open nursing jobs in Oregon state a ratio, 7 of them posted by the hospital or its health system. Updated Dec 29, 2026.**
+**34 open nursing jobs in Oregon state a ratio, 8 of them posted by the hospital or its health system. Updated Dec 30, 2026.**
 
 > A ratio here is what the posting says for that unit on the day it was posted, not a promise and not the hospital's average. A posting that gives one for days and another for nights is listed with its first, so open it. In the interview, ask what the ratio was on the last three shifts.
 
@@ -13,10 +13,10 @@ description: "What 32 open nursing jobs in Oregon say about how many patients on
 
 | Unit | Stated most often | Nine in ten postings within | Postings |
 |---|---|---|---:|
-| Intensive care (ICU) | **1:2** | 1:1 to 1:2 | 7 |
+| Intensive care (ICU) | **1:2** | 1:1 to 1:2 | 9 |
 | Step-down and progressive care | **1:3** | 1:3 to 1:4 | 3 |
-| Telemetry | **1:4** | 1:3 to 1:5 | 9 |
-| Medical-surgical | **1:4** | 1:4 to 1:6 | 7 |
+| Telemetry | **1:4** | 1:3 to 1:4 | 10 |
+| Medical-surgical | **1:4** | 1:4 to 1:6 | 9 |
 | Emergency | **1:4** | 1:1 to 1:5 | 6 |
 | Oncology | **1:3** | 1:3 to 1:6 | 4 |
 
@@ -24,6 +24,7 @@ description: "What 32 open nursing jobs in Oregon say about how many patients on
 
 | Ratio | Job | Employer | Where | Posted on |
 |---|---|---|---|---|
+| **1:2** | [Registered Nurse (RN) ICU](https://nursingjobs.now/jobs/lifepoint-health/registered-nurse-rn-icu?utm_source=github&utm_medium=nurse-ratio-list) | LifePoint Health | Danville, VA and 33 more | Dec 29 |
 | **1:1 to 1:5** | [RN, Adult Emergency Department](https://nursingjobs.now/jobs/ohsu/rn-adult-emergency-department?utm_source=github&utm_medium=nurse-ratio-list) | OHSU | Portland, OR | Dec 17 |
 | **1:1 to 1:2** | [RN, Cardiovascular ICU](https://nursingjobs.now/jobs/ohsu/rn-cardiovascular-icu?utm_source=github&utm_medium=nurse-ratio-list) | OHSU | Portland, OR | Dec 17 |
 | **1:2** | [RN, Critical Care Float Pool](https://nursingjobs.now/jobs/ohsu/rn-critical-care-float-pool?utm_source=github&utm_medium=nurse-ratio-list) | OHSU | Portland, OR | Dec 17 |
@@ -38,12 +39,13 @@ Posted by staffing agencies, for a hospital their posting may not name.
 
 | Ratio | Job | Employer | Where | Posted on |
 |---|---|---|---|---|
-| **1:4 to 1:5** | [RN: Telemetry](https://nursingjobs.now/jobs/atlas-medstaff/rn-telemetry?utm_source=github&utm_medium=nurse-ratio-list) | Atlas MedStaff | New Haven, CT and 292 more | Dec 28 |
-| **1:5** | [RN, House Supervisor](https://nursingjobs.now/jobs/pulse-healthcare-services/rn-house-supervisor?utm_source=github&utm_medium=nurse-ratio-list) | Pulse Healthcare Services | Missoula, MT and 5 more | Dec 28 |
+| **1:4** | [Travel RN - Med/Surg Tele - Oregon City, OR](https://nursingjobs.now/jobs/american-traveler/travel-rn-med-surg-tele-oregon-city-or?utm_source=github&utm_medium=nurse-ratio-list) | American Traveler | Oregon City, OR | Dec 29 |
+| **1:4** | [Travel RN - Med/Surg Tele - Salem, OR](https://nursingjobs.now/jobs/american-traveler/travel-rn-med-surg-tele-salem-or?utm_source=github&utm_medium=nurse-ratio-list) | American Traveler | Salem, OR | Dec 29 |
 | **1:4 to 1:5** | [Travel RN MedSurg — Portland, OR — $2513 Est. Wkly - Portland, OR](https://nursingjobs.now/jobs/armstaffing/travel-rn-medsurg-portland-or-2513-est-wkly-portland-or?utm_source=github&utm_medium=nurse-ratio-list) | ARMStaffing | Portland, OR | Dec 25 |
 | **1:4** | [Travel Registered Nurse - Medical Surgical With Telemetry - Portland, OR](https://nursingjobs.now/jobs/cross-country-healthcare/travel-registered-nurse-medical-surgical-with-telemetry-portland-or?utm_source=github&utm_medium=nurse-ratio-list) | Cross Country Healthcare | Portland, OR | Dec 24 |
 | **1:3** | [Travel RN - Telemetry - Intermediate Care - Portland, OR](https://nursingjobs.now/jobs/american-traveler/travel-rn-telemetry-intermediate-care-portland-or?utm_source=github&utm_medium=nurse-ratio-list) | American Traveler | Portland, OR | Dec 23 |
 | **1:4** | [Travel Registered Nurse - Medical Surgical With Telemetry - Oregon City, OR](https://nursingjobs.now/jobs/cross-country-healthcare/travel-registered-nurse-medical-surgical-with-telemetry-oregon-city-or?utm_source=github&utm_medium=nurse-ratio-list) | Cross Country Healthcare | Oregon City, OR | Dec 23 |
+| **1:2** | [RN, CVICU](https://nursingjobs.now/jobs/pulse-healthcare-services/rn-cvicu?utm_source=github&utm_medium=nurse-ratio-list) | Pulse Healthcare Services | Cape Girardeau, MO and 16 more | Dec 23 |
 | **1:3 to 1:4** | [Travel RN - Telemetry - Progressive Care Unit - Salem, OR](https://nursingjobs.now/jobs/american-traveler/travel-rn-telemetry-progressive-care-unit-salem-or?utm_source=github&utm_medium=nurse-ratio-list) | American Traveler | Salem, OR | Dec 19 |
 | **1:4** | [Travel RN - Emergency Dept - Oregon City, OR](https://nursingjobs.now/jobs/american-traveler/travel-rn-emergency-dept-oregon-city-or?utm_source=github&utm_medium=nurse-ratio-list) | American Traveler | Oregon City, OR | Dec 17 |
 | **1:4** | [Travel Registered Nurse - Emergency Room - Medford, OR](https://nursingjobs.now/jobs/cross-country-healthcare/travel-registered-nurse-emergency-room-medford-or?utm_source=github&utm_medium=nurse-ratio-list) | Cross Country Healthcare | Medford, OR | Dec 17 |
