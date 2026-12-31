@@ -1,11 +1,11 @@
 ---
 title: "Nurse-to-Patient Ratios in Iowa"
-description: "What 24 open nursing jobs in Iowa say about how many patients one nurse gets, by unit and by hospital. Updated every day."
+description: "What 27 open nursing jobs in Iowa say about how many patients one nurse gets, by unit and by hospital. Updated every day."
 ---
 
 # Nurse-to-Patient Ratios in Iowa
 
-**24 open nursing jobs in Iowa state a ratio, 4 of them posted by the hospital or its health system. Updated Dec 30, 2026.**
+**27 open nursing jobs in Iowa state a ratio, 4 of them posted by the hospital or its health system. Updated Dec 31, 2026.**
 
 > A ratio here is what the posting says for that unit on the day it was posted, not a promise and not the hospital's average. A posting that gives one for days and another for nights is listed with its first, so open it. In the interview, ask what the ratio was on the last three shifts.
 
@@ -14,11 +14,12 @@ description: "What 24 open nursing jobs in Iowa say about how many patients one 
 | Unit | Stated most often | Nine in ten postings within | Postings |
 |---|---|---|---:|
 | Intensive care (ICU) | **1:1 to 1:2** | 1:1 to 1:3 | 3 |
-| Step-down and progressive care | **1:4** | 1:3 to 1:4 | 4 |
-| Telemetry | **1:4** | 1:4 to 1:7 | 4 |
-| Medical-surgical | **1:5** | 1:4 to 1:7 | 9 |
+| Step-down and progressive care | **1:3 to 1:4** | 1:3 to 1:4 | 4 |
+| Telemetry | **1:4** | 1:4 to 1:6 | 3 |
+| Medical-surgical | **1:5** | 1:4 to 1:6 | 10 |
+| Emergency | **1:6** | 1:5 to 1:6 | 3 |
 | Labor and delivery, postpartum | **1:1** | 1:1 | 3 |
-| Operating room and perioperative | **1:1** | 1:1 | 3 |
+| Operating room and perioperative | **1:1** | 1:1 to 1:2 | 4 |
 
 ## Posted by hospitals
 
@@ -35,18 +36,21 @@ Posted by staffing agencies, for a hospital their posting may not name.
 
 | Ratio | Job | Employer | Where | Posted on |
 |---|---|---|---|---|
+| **1:6** | [Travel RN - Emergency Dept - Ottumwa, IA](https://nursingjobs.now/jobs/american-traveler/travel-rn-emergency-dept-ottumwa-ia?utm_source=github&utm_medium=nurse-ratio-list) | American Traveler | Ottumwa, IA | Dec 31 |
+| **1:5 to 1:6** | [Travel RN - Med/Surg - Des Moines, IA](https://nursingjobs.now/jobs/american-traveler/travel-rn-med-surg-des-moines-ia?utm_source=github&utm_medium=nurse-ratio-list) | American Traveler | Des Moines, IA | Dec 30 |
+| **1:4 to 1:5** | [Travel Registered Nurse - Medical Surgical Floor - Cedar Rapids, IA](https://nursingjobs.now/jobs/cross-country-healthcare/travel-registered-nurse-medical-surgical-floor-cedar-rapids-ia?utm_source=github&utm_medium=nurse-ratio-list) | Cross Country Healthcare | Cedar Rapids, IA | Dec 30 |
+| **1:5 to 1:6** | [Travel Registered Nurse - Medical Surgical Floor - Des Moines, IA](https://nursingjobs.now/jobs/cross-country-healthcare/travel-registered-nurse-medical-surgical-floor-des-moines-ia?utm_source=github&utm_medium=nurse-ratio-list) | Cross Country Healthcare | Des Moines, IA | Dec 30 |
+| **1:1 to 1:2** | [RN, ICU](https://nursingjobs.now/jobs/pulse-healthcare-services/rn-icu?utm_source=github&utm_medium=nurse-ratio-list) | Pulse Healthcare Services | Salem, OR and 105 more | Dec 30 |
+| **1:2** | [RN, PACU](https://nursingjobs.now/jobs/pulse-healthcare-services/rn-pacu?utm_source=github&utm_medium=nurse-ratio-list) | Pulse Healthcare Services | Springfield, MO and 25 more | Dec 30 |
+| **1:3 to 1:4** | [RN, Stepdown](https://nursingjobs.now/jobs/pulse-healthcare-services/rn-stepdown?utm_source=github&utm_medium=nurse-ratio-list) | Pulse Healthcare Services | St. Louis, MO and 37 more | Dec 30 |
 | **1:1** | [Travel RN - Labor & Delivery - Dubuque, IA](https://nursingjobs.now/jobs/american-traveler/travel-rn-labor-delivery-dubuque-ia?utm_source=github&utm_medium=nurse-ratio-list) | American Traveler | Dubuque, IA | Dec 29 |
 | **1:4** | [Travel RN - Telemetry - Progressive Care Unit - Council Bluffs, IA](https://nursingjobs.now/jobs/american-traveler/travel-rn-telemetry-progressive-care-unit-council-bluffs-ia?utm_source=github&utm_medium=nurse-ratio-list) | American Traveler | Council Bluffs, IA | Dec 29 |
-| **1:7** | [Med Surg/Tele - RN](https://nursingjobs.now/jobs/malone-healthcare/med-surg-tele-rn?utm_source=github&utm_medium=nurse-ratio-list) | Malone Healthcare | Chesapeake, VA and 107 more | Dec 29 |
-| **1:4** | [RN, Stepdown](https://nursingjobs.now/jobs/pulse-healthcare-services/rn-stepdown?utm_source=github&utm_medium=nurse-ratio-list) | Pulse Healthcare Services | Council Bluffs, IA and 36 more | Dec 29 |
 | **1:1** | [Travel RN - Operating Room - Des Moines, IA](https://nursingjobs.now/jobs/american-traveler/travel-rn-operating-room-des-moines-ia?utm_source=github&utm_medium=nurse-ratio-list) | American Traveler | Des Moines, IA | Dec 25 |
 | **1:4** | [Travel Registered Nurse - Step Down Unit - Council Bluffs, IA](https://nursingjobs.now/jobs/cross-country-healthcare/travel-registered-nurse-step-down-unit-council-bluffs-ia?utm_source=github&utm_medium=nurse-ratio-list) | Cross Country Healthcare | Council Bluffs, IA | Dec 25 |
 | **1:5** | [Travel RN - Med/Surg - Orthopedics - Council Bluffs, IA](https://nursingjobs.now/jobs/american-traveler/travel-rn-med-surg-orthopedics-council-bluffs-ia?utm_source=github&utm_medium=nurse-ratio-list) | American Traveler | Council Bluffs, IA | Dec 24 |
 | **1:1** | [Travel Registered Nurse - Labor And Delivery Department - Dubuque, IA](https://nursingjobs.now/jobs/cross-country-healthcare/travel-registered-nurse-labor-and-delivery-department-dubuque-ia?utm_source=github&utm_medium=nurse-ratio-list) | Cross Country Healthcare | Dubuque, IA | Dec 24 |
-| **1:6 to 1:7** | [Travel Registered Nurse - Medical Surgical Floor - Des Moines, IA](https://nursingjobs.now/jobs/cross-country-healthcare/travel-registered-nurse-medical-surgical-floor-des-moines-ia?utm_source=github&utm_medium=nurse-ratio-list) | Cross Country Healthcare | Des Moines, IA | Dec 24 |
 | **1:5** | [Travel Registered Nurse - Medical Surgical Floor - West Des Moines, IA](https://nursingjobs.now/jobs/cross-country-healthcare/travel-registered-nurse-medical-surgical-floor-west-des-moines-ia?utm_source=github&utm_medium=nurse-ratio-list) | Cross Country Healthcare | West Des Moines, IA | Dec 24 |
 | **1:5** | [Travel Registered Nurse - Medical Surgical Orthopedic Floor - Council Bluffs, IA](https://nursingjobs.now/jobs/cross-country-healthcare/travel-registered-nurse-medical-surgical-orthopedic-floor-council-bluffs-ia?utm_source=github&utm_medium=nurse-ratio-list) | Cross Country Healthcare | Council Bluffs, IA | Dec 21 |
-| **1:1 to 1:2** | [CVICU - RN](https://nursingjobs.now/jobs/malone-healthcare/cvicu-rn?utm_source=github&utm_medium=nurse-ratio-list) | Malone Healthcare | Prescott, AZ and 43 more | Dec 19 |
 | **1:1** | [Travel Registered Nurse - Operating Room ,  Ankeny, Iowa - Ankeny, IA](https://nursingjobs.now/jobs/soliant-health/travel-registered-nurse-operating-room-ankeny-iowa-ankeny-ia?utm_source=github&utm_medium=nurse-ratio-list) | Soliant Health | Ankeny, IA | Dec 19 |
 | **1:6** | [Travel RN - Med/Surg Float Pool - Waterloo, IA](https://nursingjobs.now/jobs/american-traveler/travel-rn-med-surg-float-pool-waterloo-ia?utm_source=github&utm_medium=nurse-ratio-list) | American Traveler | Waterloo, IA | Dec 17 |
 | **1:4** | [Travel Registered Nurse - Telemetry Medical Surgical Float - Des Moines, IA](https://nursingjobs.now/jobs/cross-country-healthcare/travel-registered-nurse-telemetry-medical-surgical-float-des-moines-ia?utm_source=github&utm_medium=nurse-ratio-list) | Cross Country Healthcare | Des Moines, IA | Dec 17 |

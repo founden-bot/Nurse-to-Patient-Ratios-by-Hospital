@@ -1,11 +1,11 @@
 ---
 title: "Spartanburg Regional Healthcare System Nurse-to-Patient Ratios"
-description: "The nurse-to-patient ratios Spartanburg Regional Healthcare System states in 36 open nursing jobs, by unit. Updated every day."
+description: "The nurse-to-patient ratios Spartanburg Regional Healthcare System states in 35 open nursing jobs, by unit. Updated every day."
 ---
 
 # Spartanburg Regional Healthcare System Nurse-to-Patient Ratios
 
-**Spartanburg Regional Healthcare System states 1:2 to 1:6 across 36 open nursing jobs in South Carolina. Updated Dec 30, 2026.**
+**Spartanburg Regional Healthcare System states 1:2 to 1:6 across 35 open nursing jobs in South Carolina. Updated Dec 31, 2026.**
 
 > A ratio here is what the posting says for that unit on the day it was posted, not a promise and not the hospital's average. A posting that gives one for days and another for nights is listed with its first, so open it. In the interview, ask what the ratio was on the last three shifts.
 
@@ -14,8 +14,8 @@ description: "The nurse-to-patient ratios Spartanburg Regional Healthcare System
 | Unit | Stated most often | Nine in ten postings within | Postings |
 |---|---|---|---:|
 | Intensive care (ICU) | **1:2** | 1:2 to 1:3 | 8 |
-| Step-down and progressive care | **1:3 to 1:4** | 1:3 to 1:5 | 4 |
-| Telemetry | **1:3 to 1:4** | 1:3 to 1:5 | 4 |
+| Step-down and progressive care | **1:3 to 1:4** | 1:3 to 1:5 | 3 |
+| Telemetry | **1:5** | 1:3 to 1:5 | 3 |
 | Medical-surgical | **1:4 to 1:5** | 1:4 to 1:6 | 5 |
 | Emergency | **1:4** | 1:4 | 6 |
 
@@ -30,7 +30,6 @@ description: "The nurse-to-patient ratios Spartanburg Regional Healthcare System
 - **1:2 to 1:3** [Registered Nurse (RN) - PRN MB ICU](https://nursingjobs.now/jobs/spartanburg-regional-healthcare-system/registered-nurse-rn-prn-mb-icu?utm_source=github&utm_medium=nurse-ratio-list), Spartanburg, SC, posted Dec 23: "... possible to our patients. Our Nurse-to-Patient Ratio is 1:2 or 1:3 depending upon acuity. We work with medical and surgical ICU cases ..."
 - **1:2** [Registered Nurse (RN) ICU Nights - Cherokee Medical Center](https://nursingjobs.now/jobs/spartanburg-regional-healthcare-system/registered-nurse-rn-icu-nights-cherokee-medical-center?utm_source=github&utm_medium=nurse-ratio-list), Gaffney, SC, posted Dec 22: "... Full-Time; 7pm to 7am Our Intensive Care Unit has 12 beds and a 1:2 nurse to patient ratio. We utilize the latest technology such as Omnicell ..."
 - **1:4 to 1:5** [Registered Nurse (RN)- MB Med Surg 3](https://nursingjobs.now/jobs/spartanburg-regional-healthcare-system/registered-nurse-rn-mb-med-surg-3?utm_source=github&utm_medium=nurse-ratio-list), Spartanburg, SC, posted Dec 22: "... 3 Tower-Multi-Specialty MedSurg Nurse to Patient Ratio- 1:4 or 1:5 depending on acuity Beds: 22 Case types: General Medical Surgical, Pneumonia"
-- **1:3 to 1:4** [Registered Nurse (RN) Part Time -4 Heart Cardiovascular Surgery Telemetry Step-Down](https://nursingjobs.now/jobs/spartanburg-regional-healthcare-system/registered-nurse-rn-part-time-4-heart-cardiovascular-surgery-telemetry-step-down?utm_source=github&utm_medium=nurse-ratio-list), Spartanburg, SC, posted Dec 22: "... open-heart patients post-op. Typical nurse to patient ratio is 1:3, or 1:4, with a free charge available on all shifts. This is a great unit for ..."
 - **1:4** [Registered Nurse (RN) PRN Tier 2- MB Emergency Department](https://nursingjobs.now/jobs/spartanburg-regional-healthcare-system/registered-nurse-rn-prn-tier-2-mb-emergency-department?utm_source=github&utm_medium=nurse-ratio-list), Spartanburg, SC, posted Dec 22: "... New Grads, this ER sees about 120-125 patient per day. 1:4 and in fast track 1:6 patient ratio Position Summary The Acute Care Registered ..."
 - **1:2** [PRN Registered Nurse (RN) Tier 1 - ICU Pelham Medical Center](https://nursingjobs.now/jobs/spartanburg-regional-healthcare-system/prn-registered-nurse-rn-tier-1-icu-pelham-medical-center?utm_source=github&utm_medium=nurse-ratio-list), Greer, SC, posted Dec 16: "of collaboration, autonomy, and exceptional patient care. With a 1:2 nurse-to-patient ratio , modern accommodations , and a highly engaged team of"
 - **1:5** [PRN Registered Nurse (RN) Tier I- 3BV Pelham Medical Center](https://nursingjobs.now/jobs/spartanburg-regional-healthcare-system/prn-registered-nurse-rn-tier-i-3bv-pelham-medical-center?utm_source=github&utm_medium=nurse-ratio-list), Greer, SC, posted Dec 16: "Pneumonia, Heart Failure cases Nurse-to-patient ratio: 1:5 Spacious rooms with advanced monitoring technology What You’ll Do: Deliver"

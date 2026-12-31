@@ -1,11 +1,11 @@
 ---
 title: "Nurse-to-Patient Ratios in Massachusetts"
-description: "What 39 open nursing jobs in Massachusetts say about how many patients one nurse gets, by unit and by hospital. Updated every day."
+description: "What 40 open nursing jobs in Massachusetts say about how many patients one nurse gets, by unit and by hospital. Updated every day."
 ---
 
 # Nurse-to-Patient Ratios in Massachusetts
 
-**39 open nursing jobs in Massachusetts state a ratio, 4 of them posted by the hospital or its health system. Updated Dec 30, 2026.**
+**40 open nursing jobs in Massachusetts state a ratio, 4 of them posted by the hospital or its health system. Updated Dec 31, 2026.**
 
 > A ratio here is what the posting says for that unit on the day it was posted, not a promise and not the hospital's average. A posting that gives one for days and another for nights is listed with its first, so open it. In the interview, ask what the ratio was on the last three shifts.
 
@@ -13,12 +13,12 @@ description: "What 39 open nursing jobs in Massachusetts say about how many pati
 
 | Unit | Stated most often | Nine in ten postings within | Postings |
 |---|---|---|---:|
-| Intensive care (ICU) | **1:1 to 1:3** | 1:1 to 1:6 | 9 |
+| Intensive care (ICU) | **1:1 to 1:3** | 1:1 to 1:6 | 8 |
 | Telemetry | **1:3 to 1:5** | 1:3 to 1:6 | 9 |
-| Medical-surgical | **1:6** | 1:3 to 1:6 | 10 |
+| Medical-surgical | **1:6** | 1:3 to 1:6 | 11 |
 | Emergency | **1:4 to 1:5** | 1:4 to 1:6 | 3 |
 | Cardiac | **1:4** | 1:3 to 1:4 | 3 |
-| Behavioral health | **1:8** | 1:3 to 1:8 | 3 |
+| Behavioral health | **1:3** | 1:3 to 1:8 | 3 |
 
 ## Posted by hospitals
 
@@ -35,18 +35,21 @@ Posted by staffing agencies, for a hospital their posting may not name.
 
 | Ratio | Job | Employer | Where | Posted on |
 |---|---|---|---|---|
+| **1:6** | [Travel RN - Med/Surg - Oncology - Boston, MA](https://nursingjobs.now/jobs/american-traveler/travel-rn-med-surg-oncology-boston-ma?utm_source=github&utm_medium=nurse-ratio-list) | American Traveler | Boston, MA | Dec 30 |
+| **1:5** | [Travel RN - Med/Surg Tele - Gardner, MA](https://nursingjobs.now/jobs/american-traveler/travel-rn-med-surg-tele-gardner-ma?utm_source=github&utm_medium=nurse-ratio-list) | American Traveler | Gardner, MA | Dec 30 |
+| **1:7 to 1:8** | [Travel RN - Psychiatric - Salem, MA](https://nursingjobs.now/jobs/american-traveler/travel-rn-psychiatric-salem-ma?utm_source=github&utm_medium=nurse-ratio-list) | American Traveler | Salem, MA | Dec 30 |
+| **1:3** | [Registered Nurse – Infusion - Intravenous Therapy N](https://nursingjobs.now/jobs/amn-healthcare/registered-nurse-infusion-intravenous-therapy-n?utm_source=github&utm_medium=nurse-ratio-list) | AMN Healthcare | Atlanta, GA and 4 more | Dec 30 |
+| **1:5 to 1:6** | [Travel Registered Nurse - Medical Surgical With Telemetry - Springfield, MA](https://nursingjobs.now/jobs/cross-country-healthcare/travel-registered-nurse-medical-surgical-with-telemetry-springfield-ma?utm_source=github&utm_medium=nurse-ratio-list) | Cross Country Healthcare | Springfield, MA | Dec 30 |
 | **1:4** | [Travel Registered Nurse - Medical Surgical With Telemetry - Boston, MA](https://nursingjobs.now/jobs/cross-country-healthcare/travel-registered-nurse-medical-surgical-with-telemetry-boston-ma?utm_source=github&utm_medium=nurse-ratio-list) | Cross Country Healthcare | Boston, MA | Dec 29 |
 | **1:2 to 1:3** | [Travel RN - ICU - Winchester, MA](https://nursingjobs.now/jobs/american-traveler/travel-rn-icu-winchester-ma?utm_source=github&utm_medium=nurse-ratio-list) | American Traveler | Winchester, MA | Dec 28 |
-| **1:5 to 1:6** | [Travel Registered Nurse - Medical Surgical With Telemetry - Springfield, MA](https://nursingjobs.now/jobs/cross-country-healthcare/travel-registered-nurse-medical-surgical-with-telemetry-springfield-ma?utm_source=github&utm_medium=nurse-ratio-list) | Cross Country Healthcare | Springfield, MA | Dec 28 |
+| **1:3** | [Mother Baby/Postpartum - RN](https://nursingjobs.now/jobs/malone-healthcare/mother-baby-postpartum-rn?utm_source=github&utm_medium=nurse-ratio-list) | Malone Healthcare | Arlington, TX and 28 more | Dec 28 |
+| **1:1 to 1:3** | [Travel RN: ICU - Burlington, MA](https://nursingjobs.now/jobs/wellspring-one/travel-rn-icu-burlington-ma?utm_source=github&utm_medium=nurse-ratio-list) | Wellspring One | Burlington, MA | Dec 28 |
 | **1:2** | [Travel RN - GI/Endoscopy - Worcester, MA](https://nursingjobs.now/jobs/american-traveler/travel-rn-gi-endoscopy-worcester-ma?utm_source=github&utm_medium=nurse-ratio-list) | American Traveler | Worcester, MA | Dec 24 |
-| **1:8** | [Travel RN - Psychiatric - Holyoke, MA](https://nursingjobs.now/jobs/american-traveler/travel-rn-psychiatric-holyoke-ma?utm_source=github&utm_medium=nurse-ratio-list) | American Traveler | Holyoke, MA | Dec 24 |
 | **1:4 to 1:6** | [Travel Registered Nurse - Intensive Care Unit - Burlington, MA](https://nursingjobs.now/jobs/cross-country-healthcare/travel-registered-nurse-intensive-care-unit-burlington-ma?utm_source=github&utm_medium=nurse-ratio-list) | Cross Country Healthcare | Burlington, MA | Dec 24 |
 | **1:4 to 1:5** | [Travel RN - Telemetry - Worcester, MA](https://nursingjobs.now/jobs/american-traveler/travel-rn-telemetry-worcester-ma?utm_source=github&utm_medium=nurse-ratio-list) | American Traveler | Worcester, MA | Dec 23 |
 | **1:1 to 1:2** | [Travel Registered Nurse - Intensive Care Unit - Springfield, MA](https://nursingjobs.now/jobs/cross-country-healthcare/travel-registered-nurse-intensive-care-unit-springfield-ma?utm_source=github&utm_medium=nurse-ratio-list) | Cross Country Healthcare | Springfield, MA | Dec 23 |
 | **1:8** | [Travel Registered Nurse - Psychiatric Unit - Holyoke, MA](https://nursingjobs.now/jobs/cross-country-healthcare/travel-registered-nurse-psychiatric-unit-holyoke-ma?utm_source=github&utm_medium=nurse-ratio-list) | Cross Country Healthcare | Holyoke, MA | Dec 23 |
 | **1:5** | [Travel RN - Med/Surg Tele - Greenfield, MA](https://nursingjobs.now/jobs/american-traveler/travel-rn-med-surg-tele-greenfield-ma?utm_source=github&utm_medium=nurse-ratio-list) | American Traveler | Greenfield, MA | Dec 22 |
-| **1:2** | [Neuro ICU - RN](https://nursingjobs.now/jobs/malone-healthcare/neuro-icu-rn?utm_source=github&utm_medium=nurse-ratio-list) | Malone Healthcare | Phoenix, AZ and 17 more | Dec 22 |
-| **1:1 to 1:3** | [Travel RN - ICU - Burlington, MA](https://nursingjobs.now/jobs/american-traveler/travel-rn-icu-burlington-ma?utm_source=github&utm_medium=nurse-ratio-list) | American Traveler | Burlington, MA | Dec 21 |
 | **1:3 to 1:5** | [Travel RN - Med/Surg Tele - Burlington, MA](https://nursingjobs.now/jobs/american-traveler/travel-rn-med-surg-tele-burlington-ma?utm_source=github&utm_medium=nurse-ratio-list) | American Traveler | Burlington, MA | Dec 21 |
 | **1:3 to 1:4** | [Travel RN - Telemetry - Stepdown - Boston, MA](https://nursingjobs.now/jobs/american-traveler/travel-rn-telemetry-stepdown-boston-ma?utm_source=github&utm_medium=nurse-ratio-list) | American Traveler | Boston, MA | Dec 21 |
 | **1:6** | [Travel RN - Med/Surg - Pittsfield, MA](https://nursingjobs.now/jobs/american-traveler/travel-rn-med-surg-pittsfield-ma?utm_source=github&utm_medium=nurse-ratio-list) | American Traveler | Pittsfield, MA | Dec 18 |
@@ -59,7 +62,6 @@ Posted by staffing agencies, for a hospital their posting may not name.
 | **1:3** | [Travel Registered Nurse - Pediatric Psychology - Salem, MA](https://nursingjobs.now/jobs/cross-country-healthcare/travel-registered-nurse-pediatric-psychology-salem-ma?utm_source=github&utm_medium=nurse-ratio-list) | Cross Country Healthcare | Salem, MA | Dec 15 |
 | **1:2 to 1:3** | [Travel RN - Neonatal ICU - Level II Nursery - Salem, MA](https://nursingjobs.now/jobs/american-traveler/travel-rn-neonatal-icu-level-ii-nursery-salem-ma?utm_source=github&utm_medium=nurse-ratio-list) | American Traveler | Salem, MA | Dec 12 |
 | **1:4 to 1:5** | [Travel RN - Medical ICU - Salem, MA](https://nursingjobs.now/jobs/american-traveler/travel-rn-medical-icu-salem-ma?utm_source=github&utm_medium=nurse-ratio-list) | American Traveler | Salem, MA | Dec 9 |
-| **1:3** | [Travel RN - GI/Endoscopy - Milton, MA](https://nursingjobs.now/jobs/american-traveler/travel-rn-gi-endoscopy-milton-ma?utm_source=github&utm_medium=nurse-ratio-list) | American Traveler | Milton, MA | Dec 8 |
 | **1:3 to 1:5** | [Travel Registered Nurse - Medical Surgical With Telemetry - Burlington, MA](https://nursingjobs.now/jobs/cross-country-healthcare/travel-registered-nurse-medical-surgical-with-telemetry-burlington-ma?utm_source=github&utm_medium=nurse-ratio-list) | Cross Country Healthcare | Burlington, MA | Dec 8 |
 | **1:6** | [Travel RN - Med/Surg - Neuro - Springfield, MA](https://nursingjobs.now/jobs/american-traveler/travel-rn-med-surg-neuro-springfield-ma?utm_source=github&utm_medium=nurse-ratio-list) | American Traveler | Springfield, MA | Dec 7 |
 | **1:6** | [Travel Registered Nurse - Medical Surgical Neurology Floor - Springfield, MA](https://nursingjobs.now/jobs/cross-country-healthcare/travel-registered-nurse-medical-surgical-neurology-floor-springfield-ma?utm_source=github&utm_medium=nurse-ratio-list) | Cross Country Healthcare | Springfield, MA | Dec 7 |
@@ -68,7 +70,6 @@ Posted by staffing agencies, for a hospital their posting may not name.
 | **1:4 to 1:6** | [Travel Registered Nurse - Emergency Room - Cambridge, MA](https://nursingjobs.now/jobs/cross-country-healthcare/travel-registered-nurse-emergency-room-cambridge-ma?utm_source=github&utm_medium=nurse-ratio-list) | Cross Country Healthcare | Cambridge, MA | Dec 1 |
 | **1:3** | [Travel Registered Nurse - Endoscopy Lab - Milton, MA](https://nursingjobs.now/jobs/cross-country-healthcare/travel-registered-nurse-endoscopy-lab-milton-ma?utm_source=github&utm_medium=nurse-ratio-list) | Cross Country Healthcare | Milton, MA | Dec 1 |
 | **1:5 to 1:6** | [Travel Registered Nurse - Emergency Room - Springfield, MA](https://nursingjobs.now/jobs/cross-country-healthcare/travel-registered-nurse-emergency-room-springfield-ma?utm_source=github&utm_medium=nurse-ratio-list) | Cross Country Healthcare | Springfield, MA | Nov 30 |
-| **1:5** | [Travel RN - Med/Surg Tele - Gardner, MA](https://nursingjobs.now/jobs/american-traveler/travel-rn-med-surg-tele-gardner-ma?utm_source=github&utm_medium=nurse-ratio-list) | American Traveler | Gardner, MA | Nov 26 |
 | **1:4 to 1:5** | [Travel Registered Nurse - Pediatric Floor - Springfield, MA](https://nursingjobs.now/jobs/cross-country-healthcare/travel-registered-nurse-pediatric-floor-springfield-ma?utm_source=github&utm_medium=nurse-ratio-list) | Cross Country Healthcare | Springfield, MA | Nov 23 |
 
 [All states](../README.md#by-state)

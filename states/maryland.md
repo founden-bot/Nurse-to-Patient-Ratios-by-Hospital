@@ -5,7 +5,7 @@ description: "What 48 open nursing jobs in Maryland say about how many patients 
 
 # Nurse-to-Patient Ratios in Maryland
 
-**48 open nursing jobs in Maryland state a ratio, 0 of them posted by the hospital or its health system. Updated Dec 30, 2026.**
+**48 open nursing jobs in Maryland state a ratio, 0 of them posted by the hospital or its health system. Updated Dec 31, 2026.**
 
 > A ratio here is what the posting says for that unit on the day it was posted, not a promise and not the hospital's average. A posting that gives one for days and another for nights is listed with its first, so open it. In the interview, ask what the ratio was on the last three shifts.
 
@@ -25,7 +25,7 @@ Posted by staffing agencies, for a hospital their posting may not name.
 
 | Ratio | Job | Employer | Where | Posted on |
 |---|---|---|---|---|
-| **1:6** | [Travel RN - Home Health - Silver Springs, MD](https://nursingjobs.now/jobs/american-traveler/travel-rn-home-health-silver-springs-md?utm_source=github&utm_medium=nurse-ratio-list) | American Traveler | Silver Springs, MD | Dec 28 |
+| **1:2** | [RN, PACU](https://nursingjobs.now/jobs/pulse-healthcare-services/rn-pacu?utm_source=github&utm_medium=nurse-ratio-list) | Pulse Healthcare Services | Springfield, MO and 25 more | Dec 30 |
 | **1:4** | [Travel RN TELE — Baltimore, MD — $2246 Est. Wkly - Baltimore, MD](https://nursingjobs.now/jobs/armstaffing/travel-rn-tele-baltimore-md-2246-est-wkly-baltimore-md?utm_source=github&utm_medium=nurse-ratio-list) | ARMStaffing | Baltimore, MD | Dec 28 |
 | **1:5 to 1:6** | [Travel RN - Med/Surg Tele - Clinton, MD](https://nursingjobs.now/jobs/american-traveler/travel-rn-med-surg-tele-clinton-md?utm_source=github&utm_medium=nurse-ratio-list) | American Traveler | Clinton, MD | Dec 26 |
 | **1:4** | [Travel RN - Telemetry - Baltimore, MD](https://nursingjobs.now/jobs/american-traveler/travel-rn-telemetry-baltimore-md?utm_source=github&utm_medium=nurse-ratio-list) | American Traveler | Baltimore, MD | Dec 26 |

@@ -1,11 +1,11 @@
 ---
 title: "Nurse-to-Patient Ratios in Utah"
-description: "What 16 open nursing jobs in Utah say about how many patients one nurse gets, by unit and by hospital. Updated every day."
+description: "What 18 open nursing jobs in Utah say about how many patients one nurse gets, by unit and by hospital. Updated every day."
 ---
 
 # Nurse-to-Patient Ratios in Utah
 
-**16 open nursing jobs in Utah state a ratio, 3 of them posted by the hospital or its health system. Updated Dec 30, 2026.**
+**18 open nursing jobs in Utah state a ratio, 2 of them posted by the hospital or its health system. Updated Dec 31, 2026.**
 
 > A ratio here is what the posting says for that unit on the day it was posted, not a promise and not the hospital's average. A posting that gives one for days and another for nights is listed with its first, so open it. In the interview, ask what the ratio was on the last three shifts.
 
@@ -13,15 +13,15 @@ description: "What 16 open nursing jobs in Utah say about how many patients one 
 
 | Unit | Stated most often | Nine in ten postings within | Postings |
 |---|---|---|---:|
-| Intensive care (ICU) | **1:2** | 1:1 to 1:2 | 4 |
+| Intensive care (ICU) | **1:1 to 1:2** | 1:1 to 1:2 | 4 |
 | Telemetry | **1:6** | 1:5 to 1:6 | 3 |
 | Emergency | **1:4** | 1:4 | 3 |
+| Newborn intensive care (NICU) | **1:1 to 1:3** | 1:1 to 1:3 | 3 |
 
 ## Posted by hospitals
 
 | Ratio | Job | Employer | Where | Posted on |
 |---|---|---|---|---|
-| **1:2** | [Registered Nurse (RN) ICU](https://nursingjobs.now/jobs/lifepoint-health/registered-nurse-rn-icu?utm_source=github&utm_medium=nurse-ratio-list) | LifePoint Health | Danville, VA and 33 more | Dec 29 |
 | **1:5 to 1:6** | [Registered Nurse Medical Surgical](https://nursingjobs.now/jobs/commonspirit-health/registered-nurse-medical-surgical?utm_source=github&utm_medium=nurse-ratio-list) | CommonSpirit Health | West Valley City, UT and 1 more | Dec 16 |
 | **1:5** | [Registered Nurse Telemetry](https://nursingjobs.now/jobs/commonspirit-health/registered-nurse-telemetry?utm_source=github&utm_medium=nurse-ratio-list) | CommonSpirit Health | West Valley City, UT | Dec 1 |
 
@@ -31,8 +31,11 @@ Posted by staffing agencies, for a hospital their posting may not name.
 
 | Ratio | Job | Employer | Where | Posted on |
 |---|---|---|---|---|
+| **1:1 to 1:3** | [Travel RN - Neonatal ICU - West Jordan, UT](https://nursingjobs.now/jobs/american-traveler/travel-rn-neonatal-icu-west-jordan-ut?utm_source=github&utm_medium=nurse-ratio-list) | American Traveler | West Jordan, UT | Dec 30 |
+| **1:1 to 1:2** | [RN, ICU](https://nursingjobs.now/jobs/pulse-healthcare-services/rn-icu?utm_source=github&utm_medium=nurse-ratio-list) | Pulse Healthcare Services | Salem, OR and 105 more | Dec 30 |
 | **1:1 to 1:2** | [Travel Registered Nurse - Intensive Care Unit - Vernal, UT](https://nursingjobs.now/jobs/cross-country-healthcare/travel-registered-nurse-intensive-care-unit-vernal-ut?utm_source=github&utm_medium=nurse-ratio-list) | Cross Country Healthcare | Vernal, UT | Dec 29 |
 | **1:4** | [Travel RN - Emergency Dept - Salt Lake City, UT](https://nursingjobs.now/jobs/american-traveler/travel-rn-emergency-dept-salt-lake-city-ut?utm_source=github&utm_medium=nurse-ratio-list) | American Traveler | Salt Lake City, UT | Dec 28 |
+| **1:3** | [Mother Baby/Postpartum - RN](https://nursingjobs.now/jobs/malone-healthcare/mother-baby-postpartum-rn?utm_source=github&utm_medium=nurse-ratio-list) | Malone Healthcare | Arlington, TX and 28 more | Dec 28 |
 | **1:1 to 1:3** | [Travel Registered Nurse - Neonatal Intensive Care Unit - West Jordan, UT](https://nursingjobs.now/jobs/cross-country-healthcare/travel-registered-nurse-neonatal-intensive-care-unit-west-jordan-ut?utm_source=github&utm_medium=nurse-ratio-list) | Cross Country Healthcare | West Jordan, UT | Dec 26 |
 | **1:2** | [Travel RN ICU — Salt Lake City, UT — $1812 Est. Wkly - Salt Lake City, UT](https://nursingjobs.now/jobs/armstaffing/travel-rn-icu-salt-lake-city-ut-1812-est-wkly-salt-lake-city-ut?utm_source=github&utm_medium=nurse-ratio-list) | ARMStaffing | Salt Lake City, UT | Dec 24 |
 | **1:6** | [Travel RN MedSurg/Tele — Salt Lake City, UT — $1683 Est. Wkly - Salt Lake City, UT](https://nursingjobs.now/jobs/armstaffing/travel-rn-medsurg-tele-salt-lake-city-ut-1683-est-wkly-salt-lake-city-ut?utm_source=github&utm_medium=nurse-ratio-list) | ARMStaffing | Salt Lake City, UT | Dec 24 |

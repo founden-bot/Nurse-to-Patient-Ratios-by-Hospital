@@ -1,11 +1,11 @@
 ---
 title: "Nurse-to-Patient Ratios in New Hampshire"
-description: "What 25 open nursing jobs in New Hampshire say about how many patients one nurse gets, by unit and by hospital. Updated every day."
+description: "What 28 open nursing jobs in New Hampshire say about how many patients one nurse gets, by unit and by hospital. Updated every day."
 ---
 
 # Nurse-to-Patient Ratios in New Hampshire
 
-**25 open nursing jobs in New Hampshire state a ratio, 9 of them posted by the hospital or its health system. Updated Dec 30, 2026.**
+**28 open nursing jobs in New Hampshire state a ratio, 9 of them posted by the hospital or its health system. Updated Dec 31, 2026.**
 
 > A ratio here is what the posting says for that unit on the day it was posted, not a promise and not the hospital's average. A posting that gives one for days and another for nights is listed with its first, so open it. In the interview, ask what the ratio was on the last three shifts.
 
@@ -16,6 +16,7 @@ description: "What 25 open nursing jobs in New Hampshire say about how many pati
 | Step-down and progressive care | **1:3** | 1:3 to 1:4 | 6 |
 | Telemetry | **1:4** | 1:3 to 1:6 | 4 |
 | Medical-surgical | **1:6** | 1:4 to 1:6 | 4 |
+| Emergency | **1:5** | 1:5 | 3 |
 
 ## Posted by hospitals
 
@@ -37,9 +38,12 @@ Posted by staffing agencies, for a hospital their posting may not name.
 
 | Ratio | Job | Employer | Where | Posted on |
 |---|---|---|---|---|
-| **1:4** | [RN, Stepdown](https://nursingjobs.now/jobs/pulse-healthcare-services/rn-stepdown?utm_source=github&utm_medium=nurse-ratio-list) | Pulse Healthcare Services | Council Bluffs, IA and 36 more | Dec 29 |
+| **1:1 to 1:2** | [RN, ICU](https://nursingjobs.now/jobs/pulse-healthcare-services/rn-icu?utm_source=github&utm_medium=nurse-ratio-list) | Pulse Healthcare Services | Salem, OR and 105 more | Dec 30 |
+| **1:3 to 1:4** | [RN, Stepdown](https://nursingjobs.now/jobs/pulse-healthcare-services/rn-stepdown?utm_source=github&utm_medium=nurse-ratio-list) | Pulse Healthcare Services | St. Louis, MO and 37 more | Dec 30 |
+| **1:5** | [Travel ED RN - Keene, NH](https://nursingjobs.now/jobs/procare-usa/travel-ed-rn-keene-nh?utm_source=github&utm_medium=nurse-ratio-list) | ProCare USA | Keene, NH | Dec 29 |
 | **1:3** | [Travel RN - Telemetry - Stepdown - Lebanon, NH](https://nursingjobs.now/jobs/american-traveler/travel-rn-telemetry-stepdown-lebanon-nh?utm_source=github&utm_medium=nurse-ratio-list) | American Traveler | Lebanon, NH | Dec 28 |
 | **1:1** | [Travel RN L&D — Peterborough, NH — $2758 Est. Wkly - Peterborough, NH](https://nursingjobs.now/jobs/armstaffing/travel-rn-l-d-peterborough-nh-2758-est-wkly-peterborough-nh?utm_source=github&utm_medium=nurse-ratio-list) | ARMStaffing | Peterborough, NH | Dec 27 |
+| **1:6 to 1:7** | [Rehab - RN](https://nursingjobs.now/jobs/malone-healthcare/rehab-rn?utm_source=github&utm_medium=nurse-ratio-list) | Malone Healthcare | Lancaster, PA and 43 more | Dec 25 |
 | **1:6** | [Travel RN - Med/Surg - Portsmouth, NH](https://nursingjobs.now/jobs/american-traveler/travel-rn-med-surg-portsmouth-nh?utm_source=github&utm_medium=nurse-ratio-list) | American Traveler | Portsmouth, NH | Dec 22 |
 | **1:6** | [Travel Registered Nurse - Medical Surgical Floor - Portsmouth, NH](https://nursingjobs.now/jobs/cross-country-healthcare/travel-registered-nurse-medical-surgical-floor-portsmouth-nh?utm_source=github&utm_medium=nurse-ratio-list) | Cross Country Healthcare | Portsmouth, NH | Dec 22 |
 | **1:5** | [Travel RN ER — Derry, NH — $2075 Est. Wkly - Derry, NH](https://nursingjobs.now/jobs/armstaffing/travel-rn-er-derry-nh-2075-est-wkly-derry-nh?utm_source=github&utm_medium=nurse-ratio-list) | ARMStaffing | Derry, NH | Dec 20 |

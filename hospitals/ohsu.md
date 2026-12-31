@@ -5,7 +5,7 @@ description: "The nurse-to-patient ratios OHSU states in 7 open nursing jobs, by
 
 # OHSU Nurse-to-Patient Ratios
 
-**OHSU states 1:1 to 1:5 across 7 open nursing jobs in Oregon. Updated Dec 30, 2026.**
+**OHSU states 1:1 to 1:5 across 7 open nursing jobs in Oregon. Updated Dec 31, 2026.**
 
 > A ratio here is what the posting says for that unit on the day it was posted, not a promise and not the hospital's average. A posting that gives one for days and another for nights is listed with its first, so open it. In the interview, ask what the ratio was on the last three shifts.
 

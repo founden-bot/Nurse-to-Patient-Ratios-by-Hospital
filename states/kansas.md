@@ -5,7 +5,7 @@ description: "What 25 open nursing jobs in Kansas say about how many patients on
 
 # Nurse-to-Patient Ratios in Kansas
 
-**25 open nursing jobs in Kansas state a ratio, 2 of them posted by the hospital or its health system. Updated Dec 30, 2026.**
+**25 open nursing jobs in Kansas state a ratio, 2 of them posted by the hospital or its health system. Updated Dec 31, 2026.**
 
 > A ratio here is what the posting says for that unit on the day it was posted, not a promise and not the hospital's average. A posting that gives one for days and another for nights is listed with its first, so open it. In the interview, ask what the ratio was on the last three shifts.
 
@@ -14,9 +14,9 @@ description: "What 25 open nursing jobs in Kansas say about how many patients on
 | Unit | Stated most often | Nine in ten postings within | Postings |
 |---|---|---|---:|
 | Intensive care (ICU) | **1:2** | 1:1 to 1:2 | 6 |
-| Medical-surgical | **1:6** | 1:1 to 1:6 | 4 |
-| Emergency | **1:4** | 1:4 to 1:5 | 4 |
-| Labor and delivery, postpartum | **1:1** | 1:1 | 3 |
+| Medical-surgical | **1:6** | 1:1 to 1:7 | 4 |
+| Emergency | **1:4 to 1:5** | 1:4 to 1:5 | 3 |
+| Labor and delivery, postpartum | **1:1** | 1:1 to 1:3 | 5 |
 
 ## Posted by hospitals
 
@@ -31,20 +31,20 @@ Posted by staffing agencies, for a hospital their posting may not name.
 
 | Ratio | Job | Employer | Where | Posted on |
 |---|---|---|---|---|
+| **1:3 to 1:4** | [IMC/PCU/Stepdown - RN](https://nursingjobs.now/jobs/malone-healthcare/imc-pcu-stepdown-rn?utm_source=github&utm_medium=nurse-ratio-list) | Malone Healthcare | Atlanta, GA and 200 more | Dec 31 |
+| **1:6 to 1:7** | [Med Surg/Neuro - RN](https://nursingjobs.now/jobs/malone-healthcare/med-surg-neuro-rn?utm_source=github&utm_medium=nurse-ratio-list) | Malone Healthcare | Louisville, KY and 12 more | Dec 31 |
+| **1:1** | [Registered Nurse Labor and Delivery - Overland Park, KS](https://nursingjobs.now/jobs/ideal-hire/registered-nurse-labor-and-delivery-overland-park-ks?utm_source=github&utm_medium=nurse-ratio-list) | iDEAL Hire | Overland Park, KS | Dec 30 |
 | **1:2 to 1:3** | [Travel RN - Neonatal ICU - Garden City, KS](https://nursingjobs.now/jobs/american-traveler/travel-rn-neonatal-icu-garden-city-ks?utm_source=github&utm_medium=nurse-ratio-list) | American Traveler | Garden City, KS | Dec 29 |
 | **1:2** | [Travel Registered Nurse - Intensive Care Unit - Wichita, KS](https://nursingjobs.now/jobs/cross-country-healthcare/travel-registered-nurse-intensive-care-unit-wichita-ks?utm_source=github&utm_medium=nurse-ratio-list) | Cross Country Healthcare | Wichita, KS | Dec 29 |
 | **1:7** | [Nurse Administrator - RN](https://nursingjobs.now/jobs/malone-healthcare/nurse-administrator-rn?utm_source=github&utm_medium=nurse-ratio-list) | Malone Healthcare | Dallas, TX and 2 more | Dec 29 |
 | **1:1** | [Travel RN - Med/Surg - IV Therapy - Wichita, KS](https://nursingjobs.now/jobs/american-traveler/travel-rn-med-surg-iv-therapy-wichita-ks?utm_source=github&utm_medium=nurse-ratio-list) | American Traveler | Wichita, KS | Dec 28 |
+| **1:3** | [Mother Baby/Postpartum - RN](https://nursingjobs.now/jobs/malone-healthcare/mother-baby-postpartum-rn?utm_source=github&utm_medium=nurse-ratio-list) | Malone Healthcare | Arlington, TX and 28 more | Dec 28 |
 | **1:2 to 1:3** | [Travel Registered Nurse - Neonatal Intensive Care Unit - Garden City, KS](https://nursingjobs.now/jobs/cross-country-healthcare/travel-registered-nurse-neonatal-intensive-care-unit-garden-city-ks?utm_source=github&utm_medium=nurse-ratio-list) | Cross Country Healthcare | Garden City, KS | Dec 25 |
-| **1:4 to 1:5** | [Med Surg/Neuro - RN](https://nursingjobs.now/jobs/malone-healthcare/med-surg-neuro-rn?utm_source=github&utm_medium=nurse-ratio-list) | Malone Healthcare | Lakewood, CO and 11 more | Dec 25 |
-| **1:2** | [PICU - RN](https://nursingjobs.now/jobs/malone-healthcare/picu-rn?utm_source=github&utm_medium=nurse-ratio-list) | Malone Healthcare | Atlanta, GA and 22 more | Dec 25 |
 | **1:2** | [Travel RN - ICU - Dodge City, KS](https://nursingjobs.now/jobs/american-traveler/travel-rn-icu-dodge-city-ks?utm_source=github&utm_medium=nurse-ratio-list) | American Traveler | Dodge City, KS | Dec 24 |
-| **1:4** | [Travel RN - Emergency Dept - Overland Park, KS](https://nursingjobs.now/jobs/american-traveler/travel-rn-emergency-dept-overland-park-ks?utm_source=github&utm_medium=nurse-ratio-list) | American Traveler | Overland Park, KS | Dec 23 |
 | **1:1** | [Travel Registered Nurse - Pediatric Intensive Care Unit - Wichita, KS](https://nursingjobs.now/jobs/cross-country-healthcare/travel-registered-nurse-pediatric-intensive-care-unit-wichita-ks?utm_source=github&utm_medium=nurse-ratio-list) | Cross Country Healthcare | Wichita, KS | Dec 23 |
 | **1:2** | [Travel Registered Nurse - Intensive Care Unit - Dodge City, KS](https://nursingjobs.now/jobs/cross-country-healthcare/travel-registered-nurse-intensive-care-unit-dodge-city-ks?utm_source=github&utm_medium=nurse-ratio-list) | Cross Country Healthcare | Dodge City, KS | Dec 20 |
 | **1:1** | [Travel RN - Labor & Delivery - Overland Park, KS](https://nursingjobs.now/jobs/american-traveler/travel-rn-labor-delivery-overland-park-ks?utm_source=github&utm_medium=nurse-ratio-list) | American Traveler | Overland Park, KS | Dec 18 |
 | **1:6** | [Nephrology - RN](https://nursingjobs.now/jobs/malone-healthcare/nephrology-rn?utm_source=github&utm_medium=nurse-ratio-list) | Malone Healthcare | Topeka, KS and 3 more | Dec 18 |
-| **1:3 to 1:5** | [Pediatric - RN](https://nursingjobs.now/jobs/malone-healthcare/pediatric-rn?utm_source=github&utm_medium=nurse-ratio-list) | Malone Healthcare | Hastings, NE and 24 more | Dec 18 |
 | **1:4** | [Travel RN - Telemetry - Overland Park, KS](https://nursingjobs.now/jobs/american-traveler/travel-rn-telemetry-overland-park-ks?utm_source=github&utm_medium=nurse-ratio-list) | American Traveler | Overland Park, KS | Dec 17 |
 | **1:6** | [Travel Registered Nurse - Medical Surgical Rehabilitation Floor - Overland Park, KS](https://nursingjobs.now/jobs/cross-country-healthcare/travel-registered-nurse-medical-surgical-rehabilitation-floor-overland-park-ks?utm_source=github&utm_medium=nurse-ratio-list) | Cross Country Healthcare | Overland Park, KS | Dec 17 |
 | **1:1** | [Travel RN - ICU - Overland Park, KS](https://nursingjobs.now/jobs/american-traveler/travel-rn-icu-overland-park-ks?utm_source=github&utm_medium=nurse-ratio-list) | American Traveler | Overland Park, KS | Dec 16 |

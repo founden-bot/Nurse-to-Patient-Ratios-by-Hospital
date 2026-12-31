@@ -1,11 +1,11 @@
 ---
 title: "Nurse-to-Patient Ratios in West Virginia"
-description: "What 52 open nursing jobs in West Virginia say about how many patients one nurse gets, by unit and by hospital. Updated every day."
+description: "What 47 open nursing jobs in West Virginia say about how many patients one nurse gets, by unit and by hospital. Updated every day."
 ---
 
 # Nurse-to-Patient Ratios in West Virginia
 
-**52 open nursing jobs in West Virginia state a ratio, 0 of them posted by the hospital or its health system. Updated Dec 30, 2026.**
+**47 open nursing jobs in West Virginia state a ratio, 0 of them posted by the hospital or its health system. Updated Dec 31, 2026.**
 
 > A ratio here is what the posting says for that unit on the day it was posted, not a promise and not the hospital's average. A posting that gives one for days and another for nights is listed with its first, so open it. In the interview, ask what the ratio was on the last three shifts.
 
@@ -15,9 +15,9 @@ description: "What 52 open nursing jobs in West Virginia say about how many pati
 |---|---|---|---:|
 | Intensive care (ICU) | **1:1 to 1:2** | 1:1 to 1:2 | 6 |
 | Step-down and progressive care | **1:5** | 1:3 to 1:6 | 10 |
-| Telemetry | **1:5** | 1:3 to 1:7 | 12 |
-| Medical-surgical | **1:5 to 1:6** | 1:4 to 1:7 | 21 |
-| Emergency | **1:3 to 1:4** | 1:3 to 1:4 | 3 |
+| Telemetry | **1:5** | 1:3 to 1:6 | 9 |
+| Medical-surgical | **1:5 to 1:6** | 1:3 to 1:7 | 19 |
+| Emergency | **1:4** | 1:3 to 1:4 | 3 |
 
 ## Travel and contract assignments
 
@@ -25,21 +25,19 @@ Posted by staffing agencies, for a hospital their posting may not name.
 
 | Ratio | Job | Employer | Where | Posted on |
 |---|---|---|---|---|
-| **1:7** | [Med Surg/Tele - RN](https://nursingjobs.now/jobs/malone-healthcare/med-surg-tele-rn?utm_source=github&utm_medium=nurse-ratio-list) | Malone Healthcare | Chesapeake, VA and 107 more | Dec 29 |
-| **1:4** | [RN, Float Pool](https://nursingjobs.now/jobs/pulse-healthcare-services/rn-float-pool?utm_source=github&utm_medium=nurse-ratio-list) | Pulse Healthcare Services | Los Angeles, CA and 31 more | Dec 29 |
+| **1:3 to 1:4** | [IMC/PCU/Stepdown - RN](https://nursingjobs.now/jobs/malone-healthcare/imc-pcu-stepdown-rn?utm_source=github&utm_medium=nurse-ratio-list) | Malone Healthcare | Atlanta, GA and 200 more | Dec 31 |
+| **1:6 to 1:7** | [Med Surg/Neuro - RN](https://nursingjobs.now/jobs/malone-healthcare/med-surg-neuro-rn?utm_source=github&utm_medium=nurse-ratio-list) | Malone Healthcare | Louisville, KY and 12 more | Dec 31 |
+| **1:4** | [Travel RN - Emergency Dept - Point Pleasant, WV](https://nursingjobs.now/jobs/american-traveler/travel-rn-emergency-dept-point-pleasant-wv?utm_source=github&utm_medium=nurse-ratio-list) | American Traveler | Point Pleasant, WV | Dec 30 |
 | **1:5 to 1:6** | [Travel RN MedSurg — Parkersburg, WV — $2249 Est. Wkly - Parkersburg, WV](https://nursingjobs.now/jobs/armstaffing/travel-rn-medsurg-parkersburg-wv-2249-est-wkly-parkersburg-wv?utm_source=github&utm_medium=nurse-ratio-list) | ARMStaffing | Parkersburg, WV | Dec 27 |
 | **1:6 to 1:7** | [Travel RN MedSurg — Wheeling, WV — $2249 Est. Wkly - Wheeling, WV](https://nursingjobs.now/jobs/armstaffing/travel-rn-medsurg-wheeling-wv-2249-est-wkly-wheeling-wv?utm_source=github&utm_medium=nurse-ratio-list) | ARMStaffing | Wheeling, WV | Dec 27 |
 | **1:6** | [Travel RN PCU — Morgantown, WV — $2393 Est. Wkly - Morgantown, WV](https://nursingjobs.now/jobs/armstaffing/travel-rn-pcu-morgantown-wv-2393-est-wkly-morgantown-wv?utm_source=github&utm_medium=nurse-ratio-list) | ARMStaffing | Morgantown, WV | Dec 27 |
 | **1:5** | [Travel RN TELE — Parkersburg, WV — $2195 Est. Wkly - Parkersburg, WV](https://nursingjobs.now/jobs/armstaffing/travel-rn-tele-parkersburg-wv-2195-est-wkly-parkersburg-wv?utm_source=github&utm_medium=nurse-ratio-list) | ARMStaffing | Parkersburg, WV | Dec 27 |
-| **1:3 to 1:4** | [Travel RN - Emergency Dept - Ranson, WV](https://nursingjobs.now/jobs/american-traveler/travel-rn-emergency-dept-ranson-wv?utm_source=github&utm_medium=nurse-ratio-list) | American Traveler | Ranson, WV | Dec 26 |
 | **1:8** | [Travel RN - Psychiatric - Clarksburg, WV](https://nursingjobs.now/jobs/american-traveler/travel-rn-psychiatric-clarksburg-wv?utm_source=github&utm_medium=nurse-ratio-list) | American Traveler | Clarksburg, WV | Dec 26 |
 | **1:5** | [Travel RN MedSurg — Keyser, WV — $2141 Est. Wkly - Keyser, WV](https://nursingjobs.now/jobs/armstaffing/travel-rn-medsurg-keyser-wv-2141-est-wkly-keyser-wv?utm_source=github&utm_medium=nurse-ratio-list) | ARMStaffing | Keyser, WV | Dec 26 |
 | **1:3 to 1:4** | [Travel Registered Nurse - Emergency Room - Ranson, WV](https://nursingjobs.now/jobs/cross-country-healthcare/travel-registered-nurse-emergency-room-ranson-wv?utm_source=github&utm_medium=nurse-ratio-list) | Cross Country Healthcare | Ranson, WV | Dec 26 |
 | **1:5** | [Travel RN - Med/Surg - Keyser, WV](https://nursingjobs.now/jobs/american-traveler/travel-rn-med-surg-keyser-wv?utm_source=github&utm_medium=nurse-ratio-list) | American Traveler | Keyser, WV | Dec 25 |
 | **1:5 to 1:6** | [Travel RN MedSurg — Bridgeport, WV — $2141 Est. Wkly - Bridgeport, WV](https://nursingjobs.now/jobs/armstaffing/travel-rn-medsurg-bridgeport-wv-2141-est-wkly-bridgeport-wv?utm_source=github&utm_medium=nurse-ratio-list) | ARMStaffing | Bridgeport, WV | Dec 25 |
 | **1:5** | [Travel Registered Nurse - Medical Surgical Floor - Keyser, WV](https://nursingjobs.now/jobs/cross-country-healthcare/travel-registered-nurse-medical-surgical-floor-keyser-wv?utm_source=github&utm_medium=nurse-ratio-list) | Cross Country Healthcare | Keyser, WV | Dec 25 |
-| **1:4 to 1:5** | [Med Surg/Neuro - RN](https://nursingjobs.now/jobs/malone-healthcare/med-surg-neuro-rn?utm_source=github&utm_medium=nurse-ratio-list) | Malone Healthcare | Lakewood, CO and 11 more | Dec 25 |
-| **1:2** | [PICU - RN](https://nursingjobs.now/jobs/malone-healthcare/picu-rn?utm_source=github&utm_medium=nurse-ratio-list) | Malone Healthcare | Atlanta, GA and 22 more | Dec 25 |
 | **1:5 to 1:6** | [Travel RN - Med/Surg - Oncology - Bridgeport, WV](https://nursingjobs.now/jobs/american-traveler/travel-rn-med-surg-oncology-bridgeport-wv?utm_source=github&utm_medium=nurse-ratio-list) | American Traveler | Bridgeport, WV | Dec 24 |
 | **1:5** | [Travel RN - Med/Surg Tele - Bridgeport, WV](https://nursingjobs.now/jobs/american-traveler/travel-rn-med-surg-tele-bridgeport-wv?utm_source=github&utm_medium=nurse-ratio-list) | American Traveler | Bridgeport, WV | Dec 24 |
 | **1:5 to 1:6** | [Travel Registered Nurse - Medical Surgical Oncology Floor - Bridgeport, WV](https://nursingjobs.now/jobs/cross-country-healthcare/travel-registered-nurse-medical-surgical-oncology-floor-bridgeport-wv?utm_source=github&utm_medium=nurse-ratio-list) | Cross Country Healthcare | Bridgeport, WV | Dec 24 |
@@ -63,8 +61,6 @@ Posted by staffing agencies, for a hospital their posting may not name.
 | **1:2** | [Travel Registered Nurse - Intensive Care Unit - Parkesburg, WV](https://nursingjobs.now/jobs/cross-country-healthcare/travel-registered-nurse-intensive-care-unit-parkesburg-wv?utm_source=github&utm_medium=nurse-ratio-list) | Cross Country Healthcare | Parkesburg, WV | Dec 16 |
 | **1:1** | [Travel Registered Nurse - Labor And Delivery Department - Buckhannon, WV](https://nursingjobs.now/jobs/cross-country-healthcare/travel-registered-nurse-labor-and-delivery-department-buckhannon-wv?utm_source=github&utm_medium=nurse-ratio-list) | Cross Country Healthcare | Buckhannon, WV | Dec 16 |
 | **1:4 to 1:6** | [Travel RN - Med/Surg - Morgantown, WV](https://nursingjobs.now/jobs/american-traveler/travel-rn-med-surg-morgantown-wv?utm_source=github&utm_medium=nurse-ratio-list) | American Traveler | Morgantown, WV | Dec 15 |
-| **1:5** | [Travel RN - Med/Surg Tele - Charleston, WV](https://nursingjobs.now/jobs/american-traveler/travel-rn-med-surg-tele-charleston-wv?utm_source=github&utm_medium=nurse-ratio-list) | American Traveler | Charleston, WV | Dec 15 |
-| **1:3** | [Travel RN - PACU - Morgantown, WV](https://nursingjobs.now/jobs/american-traveler/travel-rn-pacu-morgantown-wv?utm_source=github&utm_medium=nurse-ratio-list) | American Traveler | Morgantown, WV | Dec 13 |
 | **1:1 to 1:2** | [Travel RN - Pediatric ICU - Morgantown, WV](https://nursingjobs.now/jobs/american-traveler/travel-rn-pediatric-icu-morgantown-wv?utm_source=github&utm_medium=nurse-ratio-list) | American Traveler | Morgantown, WV | Dec 12 |
 | **1:1 to 1:2** | [Travel Registered Nurse - Pediatric Intensive Care Unit - Morgantown, WV](https://nursingjobs.now/jobs/cross-country-healthcare/travel-registered-nurse-pediatric-intensive-care-unit-morgantown-wv?utm_source=github&utm_medium=nurse-ratio-list) | Cross Country Healthcare | Morgantown, WV | Dec 12 |
 | **1:4 to 1:6** | [Travel RN - Cardiac Telemetry - Wheeling, WV](https://nursingjobs.now/jobs/american-traveler/travel-rn-cardiac-telemetry-wheeling-wv?utm_source=github&utm_medium=nurse-ratio-list) | American Traveler | Wheeling, WV | Dec 11 |
@@ -75,7 +71,6 @@ Posted by staffing agencies, for a hospital their posting may not name.
 | **1:6** | [Travel Registered Nurse - Step Down Unit - Wheeling, WV](https://nursingjobs.now/jobs/cross-country-healthcare/travel-registered-nurse-step-down-unit-wheeling-wv?utm_source=github&utm_medium=nurse-ratio-list) | Cross Country Healthcare | Wheeling, WV | Dec 11 |
 | **1:5** | [Travel RN - Cardiac Telemetry - Parkersburg, WV](https://nursingjobs.now/jobs/american-traveler/travel-rn-cardiac-telemetry-parkersburg-wv?utm_source=github&utm_medium=nurse-ratio-list) | American Traveler | Parkersburg, WV | Dec 10 |
 | **1:2** | [Travel RN - Cardiovascular ICU - Morgantown, WV](https://nursingjobs.now/jobs/american-traveler/travel-rn-cardiovascular-icu-morgantown-wv?utm_source=github&utm_medium=nurse-ratio-list) | American Traveler | Morgantown, WV | Dec 10 |
-| **1:5** | [Travel RN - Telemetry - Stepdown - Martinsburg, WV](https://nursingjobs.now/jobs/american-traveler/travel-rn-telemetry-stepdown-martinsburg-wv?utm_source=github&utm_medium=nurse-ratio-list) | American Traveler | Martinsburg, WV | Dec 10 |
 | **1:1** | [Travel RN - Interventional Radiology/IR - Charleston, WV](https://nursingjobs.now/jobs/american-traveler/travel-rn-interventional-radiology-ir-charleston-wv?utm_source=github&utm_medium=nurse-ratio-list) | American Traveler | Charleston, WV | Dec 1 |
 
 [All states](../README.md#by-state)

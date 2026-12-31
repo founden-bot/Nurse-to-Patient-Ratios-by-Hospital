@@ -1,11 +1,11 @@
 ---
 title: "Nurse-to-Patient Ratios in Florida"
-description: "What 86 open nursing jobs in Florida say about how many patients one nurse gets, by unit and by hospital. Updated every day."
+description: "What 88 open nursing jobs in Florida say about how many patients one nurse gets, by unit and by hospital. Updated every day."
 ---
 
 # Nurse-to-Patient Ratios in Florida
 
-**86 open nursing jobs in Florida state a ratio, 2 of them posted by the hospital or its health system. Updated Dec 30, 2026.**
+**88 open nursing jobs in Florida state a ratio, 2 of them posted by the hospital or its health system. Updated Dec 31, 2026.**
 
 > A ratio here is what the posting says for that unit on the day it was posted, not a promise and not the hospital's average. A posting that gives one for days and another for nights is listed with its first, so open it. In the interview, ask what the ratio was on the last three shifts.
 
@@ -13,10 +13,10 @@ description: "What 86 open nursing jobs in Florida say about how many patients o
 
 | Unit | Stated most often | Nine in ten postings within | Postings |
 |---|---|---|---:|
-| Intensive care (ICU) | **1:2** | 1:1 to 1:3 | 20 |
-| Step-down and progressive care | **1:6** | 1:3 to 1:6 | 14 |
-| Telemetry | **1:6** | 1:4 to 1:7 | 32 |
-| Medical-surgical | **1:6** | 1:4 to 1:7 | 13 |
+| Intensive care (ICU) | **1:2** | 1:1 to 1:3 | 18 |
+| Step-down and progressive care | **1:4 to 1:5** | 1:3 to 1:6 | 16 |
+| Telemetry | **1:6** | 1:4 to 1:7 | 34 |
+| Medical-surgical | **1:6** | 1:4 to 1:7 | 12 |
 | Emergency | **1:4** | 1:4 to 1:5 | 6 |
 | Operating room and perioperative | **1:1** | 1:1 | 5 |
 | Cardiac | **1:1** | 1:1 to 1:6 | 7 |
@@ -34,9 +34,13 @@ Posted by staffing agencies, for a hospital their posting may not name.
 
 | Ratio | Job | Employer | Where | Posted on |
 |---|---|---|---|---|
+| **1:3 to 1:4** | [IMC/PCU/Stepdown - RN](https://nursingjobs.now/jobs/malone-healthcare/imc-pcu-stepdown-rn?utm_source=github&utm_medium=nurse-ratio-list) | Malone Healthcare | Atlanta, GA and 200 more | Dec 31 |
+| **1:5** | [Travel RN - Telemetry - Progressive Care Unit - Melbourne, FL](https://nursingjobs.now/jobs/american-traveler/travel-rn-telemetry-progressive-care-unit-melbourne-fl?utm_source=github&utm_medium=nurse-ratio-list) | American Traveler | Melbourne, FL | Dec 30 |
+| **1:6** | [Travel RN - Telemetry - Tallahassee, FL](https://nursingjobs.now/jobs/american-traveler/travel-rn-telemetry-tallahassee-fl?utm_source=github&utm_medium=nurse-ratio-list) | American Traveler | Tallahassee, FL | Dec 30 |
+| **1:6** | [Registered Nurse Telemetry - Panama City, FL](https://nursingjobs.now/jobs/ideal-hire/registered-nurse-telemetry-panama-city-fl?utm_source=github&utm_medium=nurse-ratio-list) | iDEAL Hire | Panama City, FL | Dec 30 |
+| **1:6** | [RN, Rehab](https://nursingjobs.now/jobs/pulse-healthcare-services/rn-rehab?utm_source=github&utm_medium=nurse-ratio-list) | Pulse Healthcare Services | Arlington, TX and 17 more | Dec 30 |
 | **1:1** | [Travel RN - Operating Room - Cardiovascular OR/CVOR - Fort Walton Beach, FL](https://nursingjobs.now/jobs/american-traveler/travel-rn-operating-room-cardiovascular-or-cvor-fort-walton-beach-fl?utm_source=github&utm_medium=nurse-ratio-list) | American Traveler | Fort Walton Beach, FL | Dec 29 |
 | **1:2** | [Travel RN CVICU — Inverness, FL — $1812 Est. Wkly - Inverness, FL](https://nursingjobs.now/jobs/armstaffing/travel-rn-cvicu-inverness-fl-1812-est-wkly-inverness-fl?utm_source=github&utm_medium=nurse-ratio-list) | ARMStaffing | Inverness, FL | Dec 29 |
-| **1:6 to 1:7** | [RN, Rehab](https://nursingjobs.now/jobs/pulse-healthcare-services/rn-rehab?utm_source=github&utm_medium=nurse-ratio-list) | Pulse Healthcare Services | Chesterfield, MO and 16 more | Dec 29 |
 | **1:2** | [Travel RN - Cardiovascular ICU - Inverness, FL](https://nursingjobs.now/jobs/american-traveler/travel-rn-cardiovascular-icu-inverness-fl?utm_source=github&utm_medium=nurse-ratio-list) | American Traveler | Inverness, FL | Dec 28 |
 | **1:2** | [Travel RN - ICU - Inverness, FL](https://nursingjobs.now/jobs/american-traveler/travel-rn-icu-inverness-fl?utm_source=github&utm_medium=nurse-ratio-list) | American Traveler | Inverness, FL | Dec 28 |
 | **1:6 to 1:7** | [Travel RN - Med/Surg - St. Augustine, FL](https://nursingjobs.now/jobs/american-traveler/travel-rn-med-surg-st-augustine-fl?utm_source=github&utm_medium=nurse-ratio-list) | American Traveler | St. Augustine, FL | Dec 28 |
@@ -45,14 +49,12 @@ Posted by staffing agencies, for a hospital their posting may not name.
 | **1:6** | [Travel Registered Nurse - Progressive Care Unit - Cape Coral, FL](https://nursingjobs.now/jobs/cross-country-healthcare/travel-registered-nurse-progressive-care-unit-cape-coral-fl?utm_source=github&utm_medium=nurse-ratio-list) | Cross Country Healthcare | Cape Coral, FL | Dec 28 |
 | **1:5** | [Travel Registered Nurse - Progressive Care Unit - Fort Myers, FL](https://nursingjobs.now/jobs/cross-country-healthcare/travel-registered-nurse-progressive-care-unit-fort-myers-fl?utm_source=github&utm_medium=nurse-ratio-list) | Cross Country Healthcare | Fort Myers, FL | Dec 28 |
 | **1:4** | [Travel RN ER — Tallahassee, FL — $1946 Est. Wkly - Tallahassee, FL](https://nursingjobs.now/jobs/armstaffing/travel-rn-er-tallahassee-fl-1946-est-wkly-tallahassee-fl?utm_source=github&utm_medium=nurse-ratio-list) | ARMStaffing | Tallahassee, FL | Dec 27 |
-| **1:4 to 1:5** | [Travel RN TELE — Bradenton, FL — $1814 Est. Wkly - Bradenton, FL](https://nursingjobs.now/jobs/armstaffing/travel-rn-tele-bradenton-fl-1814-est-wkly-bradenton-fl?utm_source=github&utm_medium=nurse-ratio-list) | ARMStaffing | Bradenton, FL | Dec 27 |
 | **1:1 to 1:3** | [Travel RN - Pediatric ICU - Tallahassee, FL](https://nursingjobs.now/jobs/american-traveler/travel-rn-pediatric-icu-tallahassee-fl?utm_source=github&utm_medium=nurse-ratio-list) | American Traveler | Tallahassee, FL | Dec 26 |
 | **1:4 to 1:5** | [Travel RN - Telemetry - Progressive Care Unit - Cocoa Beach, FL](https://nursingjobs.now/jobs/american-traveler/travel-rn-telemetry-progressive-care-unit-cocoa-beach-fl?utm_source=github&utm_medium=nurse-ratio-list) | American Traveler | Cocoa Beach, FL | Dec 25 |
-| **1:5** | [Travel RN - Telemetry - Progressive Care Unit - Melbourne, FL](https://nursingjobs.now/jobs/american-traveler/travel-rn-telemetry-progressive-care-unit-melbourne-fl?utm_source=github&utm_medium=nurse-ratio-list) | American Traveler | Melbourne, FL | Dec 25 |
 | **1:6** | [Travel RN PCU — Saint Petersburg, FL — $1696 Est. Wkly - Saint Petersburg, FL](https://nursingjobs.now/jobs/armstaffing/travel-rn-pcu-saint-petersburg-fl-1696-est-wkly-saint-petersburg-fl?utm_source=github&utm_medium=nurse-ratio-list) | ARMStaffing | St. Petersburg, FL | Dec 25 |
+| **1:6 to 1:7** | [Rehab - RN](https://nursingjobs.now/jobs/malone-healthcare/rehab-rn?utm_source=github&utm_medium=nurse-ratio-list) | Malone Healthcare | Lancaster, PA and 43 more | Dec 25 |
 | **1:6** | [Travel RN - Telemetry - Progressive Care Unit - St. Petersburg, FL](https://nursingjobs.now/jobs/american-traveler/travel-rn-telemetry-progressive-care-unit-st-petersburg-fl?utm_source=github&utm_medium=nurse-ratio-list) | American Traveler | St. Petersburg, FL | Dec 24 |
 | **1:6** | [Travel RN - Telemetry - St. Petersburg, FL](https://nursingjobs.now/jobs/american-traveler/travel-rn-telemetry-st-petersburg-fl?utm_source=github&utm_medium=nurse-ratio-list) | American Traveler | St. Petersburg, FL | Dec 24 |
-| **1:6** | [Med Surg/Ortho - RN](https://nursingjobs.now/jobs/malone-healthcare/med-surg-ortho-rn?utm_source=github&utm_medium=nurse-ratio-list) | Malone Healthcare | Greensboro, NC and 11 more | Dec 24 |
 | **1:1** | [Travel RN - Operating Room - Bradenton, FL](https://nursingjobs.now/jobs/american-traveler/travel-rn-operating-room-bradenton-fl?utm_source=github&utm_medium=nurse-ratio-list) | American Traveler | Bradenton, FL | Dec 23 |
 | **1:2** | [Travel RN CVICU — Bradenton, FL — $1944 Est. Wkly - Bradenton, FL](https://nursingjobs.now/jobs/armstaffing/travel-rn-cvicu-bradenton-fl-1944-est-wkly-bradenton-fl?utm_source=github&utm_medium=nurse-ratio-list) | ARMStaffing | Bradenton, FL | Dec 23 |
 | **1:5 to 1:6** | [Travel RN TELE — Panama City, FL — $1818 Est. Wkly - Panama City, FL](https://nursingjobs.now/jobs/armstaffing/travel-rn-tele-panama-city-fl-1818-est-wkly-panama-city-fl?utm_source=github&utm_medium=nurse-ratio-list) | ARMStaffing | Panama City, FL | Dec 23 |
@@ -82,11 +84,11 @@ Posted by staffing agencies, for a hospital their posting may not name.
 | **1:1** | [Travel RN CVICU — Gainesville, FL — $2079 Est. Wkly - Gainesville, FL](https://nursingjobs.now/jobs/armstaffing/travel-rn-cvicu-gainesville-fl-2079-est-wkly-gainesville-fl?utm_source=github&utm_medium=nurse-ratio-list) | ARMStaffing | Gainesville, FL | Dec 20 |
 | **1:1** | [Travel RN CVOR — Fort Walton Beach, FL — $1894 Est. Wkly - Fort Walton Beach, FL](https://nursingjobs.now/jobs/armstaffing/travel-rn-cvor-fort-walton-beach-fl-1894-est-wkly-fort-walton-beach-fl?utm_source=github&utm_medium=nurse-ratio-list) | ARMStaffing | Fort Walton Beach, FL | Dec 20 |
 | **1:6** | [Travel RN Dialysis — Gainesville, FL — $1686 Est. Wkly - Gainesville, FL](https://nursingjobs.now/jobs/armstaffing/travel-rn-dialysis-gainesville-fl-1686-est-wkly-gainesville-fl?utm_source=github&utm_medium=nurse-ratio-list) | ARMStaffing | Gainesville, FL | Dec 20 |
+| **1:4** | [Travel RN ER — Tallahassee, FL — $1819 Est. Wkly - Tallahassee, FL](https://nursingjobs.now/jobs/armstaffing/travel-rn-er-tallahassee-fl-1819-est-wkly-tallahassee-fl?utm_source=github&utm_medium=nurse-ratio-list) | ARMStaffing | Tallahassee, FL | Dec 20 |
 | **1:1 to 1:3** | [Travel RN ICU — Gainesville, FL — $1684 Est. Wkly - Gainesville, FL](https://nursingjobs.now/jobs/armstaffing/travel-rn-icu-gainesville-fl-1684-est-wkly-gainesville-fl?utm_source=github&utm_medium=nurse-ratio-list) | ARMStaffing | Gainesville, FL | Dec 20 |
 | **1:6** | [Travel RN MedSurg/Tele — Titusville, FL — $1540 Est. Wkly - Titusville, FL](https://nursingjobs.now/jobs/armstaffing/travel-rn-medsurg-tele-titusville-fl-1540-est-wkly-titusville-fl?utm_source=github&utm_medium=nurse-ratio-list) | ARMStaffing | Titusville, FL | Dec 20 |
 | **1:5 to 1:6** | [Travel RN TELE — Gainesville, FL — $1694 Est. Wkly - Gainesville, FL](https://nursingjobs.now/jobs/armstaffing/travel-rn-tele-gainesville-fl-1694-est-wkly-gainesville-fl?utm_source=github&utm_medium=nurse-ratio-list) | ARMStaffing | Gainesville, FL | Dec 20 |
 | **1:4 to 1:6** | [Travel RN - Telemetry - Coral Springs, FL](https://nursingjobs.now/jobs/american-traveler/travel-rn-telemetry-coral-springs-fl?utm_source=github&utm_medium=nurse-ratio-list) | American Traveler | Coral Springs, FL | Dec 19 |
-| **1:1 to 1:2** | [CVICU - RN](https://nursingjobs.now/jobs/malone-healthcare/cvicu-rn?utm_source=github&utm_medium=nurse-ratio-list) | Malone Healthcare | Prescott, AZ and 43 more | Dec 19 |
 | **1:6** | [Travel RN - Telemetry - Clewiston, FL](https://nursingjobs.now/jobs/american-traveler/travel-rn-telemetry-clewiston-fl?utm_source=github&utm_medium=nurse-ratio-list) | American Traveler | Clewiston, FL | Dec 18 |
 | **1:6 to 1:7** | [Travel Registered Nurse - Medical Surgical Floor - Saint Augustine, FL](https://nursingjobs.now/jobs/cross-country-healthcare/travel-registered-nurse-medical-surgical-floor-saint-augustine-fl?utm_source=github&utm_medium=nurse-ratio-list) | Cross Country Healthcare | St. Augustine, FL | Dec 18 |
 | **1:2** | [Travel RN - ICU - Brandon, FL](https://nursingjobs.now/jobs/american-traveler/travel-rn-icu-brandon-fl?utm_source=github&utm_medium=nurse-ratio-list) | American Traveler | Brandon, FL | Dec 17 |
@@ -109,9 +111,9 @@ Posted by staffing agencies, for a hospital their posting may not name.
 | **1:2** | [Travel RN - Cardiovascular ICU - Bradenton, FL](https://nursingjobs.now/jobs/american-traveler/travel-rn-cardiovascular-icu-bradenton-fl?utm_source=github&utm_medium=nurse-ratio-list) | American Traveler | Bradenton, FL | Dec 3 |
 | **1:5 to 1:6** | [Travel RN - Telemetry - Panama City, FL](https://nursingjobs.now/jobs/american-traveler/travel-rn-telemetry-panama-city-fl?utm_source=github&utm_medium=nurse-ratio-list) | American Traveler | Panama City, FL | Dec 3 |
 | **1:4** | [Travel RN - Telemetry - Progressive Care Unit - Bradenton, FL](https://nursingjobs.now/jobs/american-traveler/travel-rn-telemetry-progressive-care-unit-bradenton-fl?utm_source=github&utm_medium=nurse-ratio-list) | American Traveler | Bradenton, FL | Dec 3 |
+| **1:4 to 1:5** | [Travel RN - Telemetry - Progressive Care Unit - Panama City, FL](https://nursingjobs.now/jobs/american-traveler/travel-rn-telemetry-progressive-care-unit-panama-city-fl?utm_source=github&utm_medium=nurse-ratio-list) | American Traveler | Panama City, FL | Dec 3 |
 | **1:2 to 1:3** | [Travel Registered Nurse - Intensive Care Unit Cardiovascular - Bradenton, FL](https://nursingjobs.now/jobs/cross-country-healthcare/travel-registered-nurse-intensive-care-unit-cardiovascular-bradenton-fl?utm_source=github&utm_medium=nurse-ratio-list) | Cross Country Healthcare | Bradenton, FL | Dec 3 |
 | **1:2** | [Travel Registered Nurse - Intensive Care Unit - Hudson, FL](https://nursingjobs.now/jobs/cross-country-healthcare/travel-registered-nurse-intensive-care-unit-hudson-fl?utm_source=github&utm_medium=nurse-ratio-list) | Cross Country Healthcare | Hudson, FL | Dec 3 |
-| **1:2** | [Travel RN - Cardiovascular ICU - Kissimmee, FL](https://nursingjobs.now/jobs/american-traveler/travel-rn-cardiovascular-icu-kissimmee-fl?utm_source=github&utm_medium=nurse-ratio-list) | American Traveler | Kissimmee, FL | Dec 2 |
 | **1:6** | [Travel RN - Telemetry - Englewood, FL](https://nursingjobs.now/jobs/american-traveler/travel-rn-telemetry-englewood-fl?utm_source=github&utm_medium=nurse-ratio-list) | American Traveler | Englewood, FL | Dec 2 |
 | **1:4 to 1:5** | [Travel RN - Telemetry - Progressive Care Unit - Brooksville, FL](https://nursingjobs.now/jobs/american-traveler/travel-rn-telemetry-progressive-care-unit-brooksville-fl?utm_source=github&utm_medium=nurse-ratio-list) | American Traveler | Brooksville, FL | Dec 2 |
 | **1:6** | [Travel RN - Telemetry - Progressive Care Unit - Sarasota, FL](https://nursingjobs.now/jobs/american-traveler/travel-rn-telemetry-progressive-care-unit-sarasota-fl?utm_source=github&utm_medium=nurse-ratio-list) | American Traveler | Sarasota, FL | Dec 2 |

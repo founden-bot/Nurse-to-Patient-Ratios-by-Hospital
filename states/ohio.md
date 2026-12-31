@@ -1,11 +1,11 @@
 ---
 title: "Nurse-to-Patient Ratios in Ohio"
-description: "What 62 open nursing jobs in Ohio say about how many patients one nurse gets, by unit and by hospital. Updated every day."
+description: "What 58 open nursing jobs in Ohio say about how many patients one nurse gets, by unit and by hospital. Updated every day."
 ---
 
 # Nurse-to-Patient Ratios in Ohio
 
-**62 open nursing jobs in Ohio state a ratio, 19 of them posted by the hospital or its health system. Updated Dec 30, 2026.**
+**58 open nursing jobs in Ohio state a ratio, 19 of them posted by the hospital or its health system. Updated Dec 31, 2026.**
 
 > A ratio here is what the posting says for that unit on the day it was posted, not a promise and not the hospital's average. A posting that gives one for days and another for nights is listed with its first, so open it. In the interview, ask what the ratio was on the last three shifts.
 
@@ -13,14 +13,13 @@ description: "What 62 open nursing jobs in Ohio say about how many patients one 
 
 | Unit | Stated most often | Nine in ten postings within | Postings |
 |---|---|---|---:|
-| Intensive care (ICU) | **1:2** | 1:1 to 1:3 | 10 |
-| Step-down and progressive care | **1:3 to 1:4** | 1:3 to 1:6 | 15 |
-| Telemetry | **1:3** | 1:3 to 1:7 | 11 |
-| Medical-surgical | **1:4** | 1:4 to 1:7 | 16 |
-| Emergency | **1:4** | 1:3 to 1:4 | 4 |
-| Pediatrics | **1:1 to 1:2** | 1:1 to 1:5 | 4 |
+| Intensive care (ICU) | **1:1 to 1:2** | 1:1 to 1:3 | 8 |
+| Step-down and progressive care | **1:3 to 1:4** | 1:3 to 1:6 | 16 |
+| Telemetry | **1:4** | 1:3 to 1:6 | 8 |
+| Medical-surgical | **1:4** | 1:4 to 1:6 | 14 |
+| Emergency | **1:3** | 1:3 to 1:4 | 4 |
 | Cardiac | **1:3 to 1:4** | 1:3 to 1:6 | 3 |
-| Oncology | **1:3 to 1:4** | 1:3 to 1:5 | 5 |
+| Oncology | **1:3 to 1:4** | 1:3 to 1:5 | 7 |
 
 ## Posted by hospitals
 
@@ -52,33 +51,31 @@ Posted by staffing agencies, for a hospital their posting may not name.
 
 | Ratio | Job | Employer | Where | Posted on |
 |---|---|---|---|---|
+| **1:4** | [Travel RN PCU — Columbus, OH — $2490 Est. Wkly - Columbus, OH](https://nursingjobs.now/jobs/armstaffing/travel-rn-pcu-columbus-oh-2490-est-wkly-columbus-oh?utm_source=github&utm_medium=nurse-ratio-list) | ARMStaffing | Columbus, OH | Dec 31 |
+| **1:3** | [Travel RN - Emergency Dept - Toledo, OH](https://nursingjobs.now/jobs/american-traveler/travel-rn-emergency-dept-toledo-oh?utm_source=github&utm_medium=nurse-ratio-list) | American Traveler | Toledo, OH | Dec 30 |
+| **1:3** | [Travel RN - Mother Baby - Ante Partum - Columbus, OH](https://nursingjobs.now/jobs/american-traveler/travel-rn-mother-baby-ante-partum-columbus-oh?utm_source=github&utm_medium=nurse-ratio-list) | American Traveler | Columbus, OH | Dec 30 |
+| **1:4** | [Registered Nurse IMC/PCU/Stepdown - Columbus, OH](https://nursingjobs.now/jobs/ideal-hire/registered-nurse-imc-pcu-stepdown-columbus-oh?utm_source=github&utm_medium=nurse-ratio-list) | iDEAL Hire | Columbus, OH | Dec 30 |
 | **1:2** | [RN, Endoscopy](https://nursingjobs.now/jobs/pulse-healthcare-services/rn-endoscopy?utm_source=github&utm_medium=nurse-ratio-list) | Pulse Healthcare Services | Seattle, WA and 7 more | Dec 30 |
+| **1:1 to 1:2** | [RN, ICU](https://nursingjobs.now/jobs/pulse-healthcare-services/rn-icu?utm_source=github&utm_medium=nurse-ratio-list) | Pulse Healthcare Services | Salem, OR and 105 more | Dec 30 |
+| **1:4** | [RN, Oncology](https://nursingjobs.now/jobs/pulse-healthcare-services/rn-oncology?utm_source=github&utm_medium=nurse-ratio-list) | Pulse Healthcare Services | Portland, OR and 23 more | Dec 30 |
+| **1:3 to 1:4** | [RN, Stepdown](https://nursingjobs.now/jobs/pulse-healthcare-services/rn-stepdown?utm_source=github&utm_medium=nurse-ratio-list) | Pulse Healthcare Services | St. Louis, MO and 37 more | Dec 30 |
 | **1:6** | [Travel RN - Med/Surg - Cambridge, OH](https://nursingjobs.now/jobs/american-traveler/travel-rn-med-surg-cambridge-oh?utm_source=github&utm_medium=nurse-ratio-list) | American Traveler | Cambridge, OH | Dec 29 |
 | **1:1 to 1:2** | [Travel RN - Pediatric ICU - Cincinnati, OH](https://nursingjobs.now/jobs/american-traveler/travel-rn-pediatric-icu-cincinnati-oh?utm_source=github&utm_medium=nurse-ratio-list) | American Traveler | Cincinnati, OH | Dec 29 |
-| **1:3** | [Travel RN - Telemetry - Progressive Care Unit - Columbus, OH](https://nursingjobs.now/jobs/american-traveler/travel-rn-telemetry-progressive-care-unit-columbus-oh?utm_source=github&utm_medium=nurse-ratio-list) | American Traveler | Columbus, OH | Dec 29 |
-| **1:7** | [Med Surg/Tele - RN](https://nursingjobs.now/jobs/malone-healthcare/med-surg-tele-rn?utm_source=github&utm_medium=nurse-ratio-list) | Malone Healthcare | Chesapeake, VA and 107 more | Dec 29 |
-| **1:4** | [RN, Float Pool](https://nursingjobs.now/jobs/pulse-healthcare-services/rn-float-pool?utm_source=github&utm_medium=nurse-ratio-list) | Pulse Healthcare Services | Los Angeles, CA and 31 more | Dec 29 |
 | **1:1 to 1:2** | [RN, PICU](https://nursingjobs.now/jobs/pulse-healthcare-services/rn-picu?utm_source=github&utm_medium=nurse-ratio-list) | Pulse Healthcare Services | Cincinnati, OH and 10 more | Dec 29 |
-| **1:4** | [RN, Stepdown](https://nursingjobs.now/jobs/pulse-healthcare-services/rn-stepdown?utm_source=github&utm_medium=nurse-ratio-list) | Pulse Healthcare Services | Council Bluffs, IA and 36 more | Dec 29 |
 | **1:4** | [Travel RN - Med/Surg Tele - Columbus, OH](https://nursingjobs.now/jobs/american-traveler/travel-rn-med-surg-tele-columbus-oh?utm_source=github&utm_medium=nurse-ratio-list) | American Traveler | Columbus, OH | Dec 28 |
 | **1:2** | [Travel RN - Medical ICU - Columbus, OH](https://nursingjobs.now/jobs/american-traveler/travel-rn-medical-icu-columbus-oh?utm_source=github&utm_medium=nurse-ratio-list) | American Traveler | Columbus, OH | Dec 28 |
 | **1:5** | [Travel RN - Telemetry - Stepdown - Dayton, OH](https://nursingjobs.now/jobs/american-traveler/travel-rn-telemetry-stepdown-dayton-oh?utm_source=github&utm_medium=nurse-ratio-list) | American Traveler | Dayton, OH | Dec 25 |
-| **1:2** | [PICU - RN](https://nursingjobs.now/jobs/malone-healthcare/picu-rn?utm_source=github&utm_medium=nurse-ratio-list) | Malone Healthcare | Atlanta, GA and 22 more | Dec 25 |
+| **1:3 to 1:4** | [RN Oncology - Cleveland, OH](https://nursingjobs.now/jobs/ghr-healthcare-llc/rn-oncology-cleveland-oh?utm_source=github&utm_medium=nurse-ratio-list) | GHR Healthcare | Cleveland, OH | Dec 25 |
 | **1:1 to 1:2** | [Travel RN PICU — Cincinnati, OH — $2720 Est. Wkly - Cincinnati, OH](https://nursingjobs.now/jobs/armstaffing/travel-rn-picu-cincinnati-oh-2720-est-wkly-cincinnati-oh?utm_source=github&utm_medium=nurse-ratio-list) | ARMStaffing | Cincinnati, OH | Dec 24 |
-| **1:2** | [NICU - RN](https://nursingjobs.now/jobs/malone-healthcare/nicu-rn?utm_source=github&utm_medium=nurse-ratio-list) | Malone Healthcare | East Stroudsburg, PA and 52 more | Dec 24 |
 | **1:4** | [Travel RN - Emergency Dept - Dayton, OH](https://nursingjobs.now/jobs/american-traveler/travel-rn-emergency-dept-dayton-oh?utm_source=github&utm_medium=nurse-ratio-list) | American Traveler | Dayton, OH | Dec 23 |
 | **1:4** | [Travel RN - Emergency Dept - Englewood, OH](https://nursingjobs.now/jobs/american-traveler/travel-rn-emergency-dept-englewood-oh?utm_source=github&utm_medium=nurse-ratio-list) | American Traveler | Englewood, OH | Dec 23 |
 | **1:3** | [Travel RN - ICU - Middletown, OH](https://nursingjobs.now/jobs/american-traveler/travel-rn-icu-middletown-oh?utm_source=github&utm_medium=nurse-ratio-list) | American Traveler | Middletown, OH | Dec 23 |
 | **1:2 to 1:3** | [Travel RN - Medical ICU - Dayton, OH](https://nursingjobs.now/jobs/american-traveler/travel-rn-medical-icu-dayton-oh?utm_source=github&utm_medium=nurse-ratio-list) | American Traveler | Dayton, OH | Dec 23 |
 | **1:4 to 1:6** | [Travel Registered Nurse - Medical Surgical Floor - Cincinnati, OH](https://nursingjobs.now/jobs/cross-country-healthcare/travel-registered-nurse-medical-surgical-floor-cincinnati-oh?utm_source=github&utm_medium=nurse-ratio-list) | Cross Country Healthcare | Cincinnati, OH | Dec 23 |
-| **1:2** | [RN, CVICU](https://nursingjobs.now/jobs/pulse-healthcare-services/rn-cvicu?utm_source=github&utm_medium=nurse-ratio-list) | Pulse Healthcare Services | Cape Girardeau, MO and 16 more | Dec 23 |
-| **1:2** | [Neuro ICU - RN](https://nursingjobs.now/jobs/malone-healthcare/neuro-icu-rn?utm_source=github&utm_medium=nurse-ratio-list) | Malone Healthcare | Phoenix, AZ and 17 more | Dec 22 |
 | **1:3** | [Travel RN - Telemetry - ER - Hold - Columbus, OH](https://nursingjobs.now/jobs/american-traveler/travel-rn-telemetry-er-hold-columbus-oh?utm_source=github&utm_medium=nurse-ratio-list) | American Traveler | Columbus, OH | Dec 21 |
 | **1:4** | [Travel RN MedSurg — Columbus, OH — $2706 Est. Wkly - Columbus, OH](https://nursingjobs.now/jobs/armstaffing/travel-rn-medsurg-columbus-oh-2706-est-wkly-columbus-oh?utm_source=github&utm_medium=nurse-ratio-list) | ARMStaffing | Columbus, OH | Dec 21 |
-| **1:1 to 1:2** | [CVICU - RN](https://nursingjobs.now/jobs/malone-healthcare/cvicu-rn?utm_source=github&utm_medium=nurse-ratio-list) | Malone Healthcare | Prescott, AZ and 43 more | Dec 19 |
 | **1:4** | [Travel RN - Med/Surg - Oncology - Chemo Certified - Columbus, OH](https://nursingjobs.now/jobs/american-traveler/travel-rn-med-surg-oncology-chemo-certified-columbus-oh?utm_source=github&utm_medium=nurse-ratio-list) | American Traveler | Columbus, OH | Dec 18 |
 | **1:4** | [Travel RN - Med/Surg - Oncology - Columbus, OH](https://nursingjobs.now/jobs/american-traveler/travel-rn-med-surg-oncology-columbus-oh?utm_source=github&utm_medium=nurse-ratio-list) | American Traveler | Columbus, OH | Dec 18 |
-| **1:3 to 1:5** | [Pediatric - RN](https://nursingjobs.now/jobs/malone-healthcare/pediatric-rn?utm_source=github&utm_medium=nurse-ratio-list) | Malone Healthcare | Hastings, NE and 24 more | Dec 18 |
 | **1:3 to 1:4** | [Travel Registered Nurse - Bone Marrow Transplant Unit - Cleveland, OH](https://nursingjobs.now/jobs/cross-country-healthcare/travel-registered-nurse-bone-marrow-transplant-unit-cleveland-oh?utm_source=github&utm_medium=nurse-ratio-list) | Cross Country Healthcare | Cleveland, OH | Dec 17 |
 | **1:4** | [Travel Registered Nurse - Psychiatric Unit - Beachwood, OH](https://nursingjobs.now/jobs/cross-country-healthcare/travel-registered-nurse-psychiatric-unit-beachwood-oh?utm_source=github&utm_medium=nurse-ratio-list) | Cross Country Healthcare | Beachwood, OH | Dec 17 |
 | **1:4 to 1:5** | [Travel RN ER- Sylvania, Ohio - Sylvania, OH](https://nursingjobs.now/jobs/ghr-healthcare/travel-rn-er-sylvania-ohio-sylvania-oh?utm_source=github&utm_medium=nurse-ratio-list) | GHR Healthcare | Sylvania, OH | Dec 17 |
@@ -90,8 +87,6 @@ Posted by staffing agencies, for a hospital their posting may not name.
 | **1:5 to 1:6** | [Travel RN PCU- Lorain, Ohio - Lorain, OH](https://nursingjobs.now/jobs/ghr-healthcare/travel-rn-pcu-lorain-ohio-lorain-oh?utm_source=github&utm_medium=nurse-ratio-list) | GHR Healthcare | Lorain, OH | Dec 17 |
 | **1:5 to 1:6** | [Travel RN - Cardiac Telemetry - Dayton, OH](https://nursingjobs.now/jobs/american-traveler/travel-rn-cardiac-telemetry-dayton-oh?utm_source=github&utm_medium=nurse-ratio-list) | American Traveler | Dayton, OH | Dec 15 |
 | **1:5** | [Travel RN - Med/Surg - Oncology - Dayton, OH](https://nursingjobs.now/jobs/american-traveler/travel-rn-med-surg-oncology-dayton-oh?utm_source=github&utm_medium=nurse-ratio-list) | American Traveler | Dayton, OH | Dec 15 |
-| **1:4** | [Travel RN - Emergency Dept - Van Wert, OH](https://nursingjobs.now/jobs/american-traveler/travel-rn-emergency-dept-van-wert-oh?utm_source=github&utm_medium=nurse-ratio-list) | American Traveler | Van Wert, OH | Dec 14 |
-| **1:6** | [Travel RN - Med/Surg Tele - Cambridge, OH](https://nursingjobs.now/jobs/american-traveler/travel-rn-med-surg-tele-cambridge-oh?utm_source=github&utm_medium=nurse-ratio-list) | American Traveler | Cambridge, OH | Dec 14 |
 | **1:2** | [Travel RN - PACU - Dublin, OH](https://nursingjobs.now/jobs/american-traveler/travel-rn-pacu-dublin-oh?utm_source=github&utm_medium=nurse-ratio-list) | American Traveler | Dublin, OH | Dec 11 |
 | **1:3 to 1:6** | [Travel RN - Telemetry - Stepdown - Columbus, OH](https://nursingjobs.now/jobs/american-traveler/travel-rn-telemetry-stepdown-columbus-oh?utm_source=github&utm_medium=nurse-ratio-list) | American Traveler | Columbus, OH | Dec 8 |
 | **1:2** | [Travel RN - Cardiovascular ICU - Dayton, OH](https://nursingjobs.now/jobs/american-traveler/travel-rn-cardiovascular-icu-dayton-oh?utm_source=github&utm_medium=nurse-ratio-list) | American Traveler | Dayton, OH | Dec 3 |

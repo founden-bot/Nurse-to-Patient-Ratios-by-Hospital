@@ -5,7 +5,7 @@ description: "What 200 open nursing jobs in Texas say about how many patients on
 
 # Nurse-to-Patient Ratios in Texas
 
-**200 open nursing jobs in Texas state a ratio, 54 of them posted by the hospital or its health system. Updated Dec 30, 2026.**
+**200 open nursing jobs in Texas state a ratio, 56 of them posted by the hospital or its health system. Updated Dec 31, 2026.**
 
 > A ratio here is what the posting says for that unit on the day it was posted, not a promise and not the hospital's average. A posting that gives one for days and another for nights is listed with its first, so open it. In the interview, ask what the ratio was on the last three shifts.
 
@@ -13,23 +13,31 @@ description: "What 200 open nursing jobs in Texas say about how many patients on
 
 | Unit | Stated most often | Nine in ten postings within | Postings |
 |---|---|---|---:|
-| Intensive care (ICU) | **1:2** | 1:1 to 1:3 | 52 |
-| Step-down and progressive care | **1:4** | 1:3 to 1:5 | 29 |
-| Telemetry | **1:5** | 1:4 to 1:6 | 29 |
-| Medical-surgical | **1:5** | 1:4 to 1:6 | 49 |
-| Emergency | **1:4** | 1:3 to 1:5 | 23 |
-| Labor and delivery, postpartum | **1:1 to 1:2** | 1:1 to 1:3 | 11 |
-| Newborn intensive care (NICU) | **1:1 to 1:3** | 1:1 to 1:3 | 3 |
-| Pediatrics | **1:1 to 1:2** | 1:1 to 1:5 | 4 |
-| Operating room and perioperative | **1:2** | 1:1 to 1:3 | 3 |
-| Cardiac | **1:3 to 1:4** | 1:3 to 1:4 | 7 |
-| Oncology | **1:4** | 1:4 to 1:8 | 4 |
-| Rehabilitation | **1:7** | 1:6 to 1:7 | 4 |
+| Intensive care (ICU) | **1:2** | 1:1 to 1:3 | 50 |
+| Step-down and progressive care | **1:4** | 1:3 to 1:5 | 35 |
+| Telemetry | **1:5** | 1:4 to 1:6 | 27 |
+| Medical-surgical | **1:5** | 1:4 to 1:6 | 45 |
+| Emergency | **1:4** | 1:3 to 1:5 | 22 |
+| Labor and delivery, postpartum | **1:1 to 1:2** | 1:1 to 1:3 | 12 |
+| Operating room and perioperative | **1:2** | 1:1 to 1:3 | 4 |
+| Cardiac | **1:3 to 1:4** | 1:3 to 1:4 | 8 |
+| Neurology | **1:3 to 1:5** | 1:3 to 1:5 | 3 |
+| Oncology | **1:8** | 1:4 to 1:8 | 5 |
+| Rehabilitation | **1:6** | 1:6 to 1:7 | 5 |
 
 ## Posted by hospitals
 
 | Ratio | Job | Employer | Where | Posted on |
 |---|---|---|---|---|
+| **1:3 to 1:4** | [RN Cardiac PCU Days](https://nursingjobs.now/jobs/baylor-scott-and-white-health/rn-cardiac-pcu-days?utm_source=github&utm_medium=nurse-ratio-list) | Baylor Scott & White Health | Grapevine, TX | Dec 30 |
+| **1:3 to 1:4** | [RN Cardiac PCU Nights](https://nursingjobs.now/jobs/baylor-scott-and-white-health/rn-cardiac-pcu-nights?utm_source=github&utm_medium=nurse-ratio-list) | Baylor Scott & White Health | Grapevine, TX | Dec 30 |
+| **1:2** | [RN ICU FT Nights](https://nursingjobs.now/jobs/baylor-scott-and-white-health/rn-icu-ft-nights?utm_source=github&utm_medium=nurse-ratio-list) | Baylor Scott & White Health | Irving, TX and 1 more | Dec 30 |
+| **1:3 to 1:5** | [RN Neuro PCU Seasonal Days](https://nursingjobs.now/jobs/baylor-scott-and-white-health/rn-neuro-pcu-seasonal-days?utm_source=github&utm_medium=nurse-ratio-list) | Baylor Scott & White Health | Grapevine, TX | Dec 30 |
+| **1:3 to 1:5** | [RN Neuro PCU Seasonal Nights](https://nursingjobs.now/jobs/baylor-scott-and-white-health/rn-neuro-pcu-seasonal-nights?utm_source=github&utm_medium=nurse-ratio-list) | Baylor Scott & White Health | Grapevine, TX | Dec 30 |
+| **1:3** | [RN New Family Unit](https://nursingjobs.now/jobs/baylor-scott-and-white-health/rn-new-family-unit?utm_source=github&utm_medium=nurse-ratio-list) | Baylor Scott & White Health | McKinney, TX | Dec 30 |
+| **1:4** | [RN Oncology](https://nursingjobs.now/jobs/baylor-scott-and-white-health/rn-oncology?utm_source=github&utm_medium=nurse-ratio-list) | Baylor Scott & White Health | McKinney, TX and 1 more | Dec 30 |
+| **1:5** | [RN - Medical ACE, Nights (Southwest)](https://nursingjobs.now/jobs/memorial-hermann/rn-medical-ace-nights-southwest?utm_source=github&utm_medium=nurse-ratio-list) | Memorial Hermann Health System | Houston, TX | Dec 30 |
+| **1:4** | [Registered Nurse (RN) Emergency-Full Time Rotating Shift](https://nursingjobs.now/jobs/texas-health-resources/registered-nurse-rn-emergency-full-time-rotating-shift?utm_source=github&utm_medium=nurse-ratio-list) | Texas Health Resources | Stephenville, TX | Dec 30 |
 | **1:2** | [RN Neuro ICU FT Day](https://nursingjobs.now/jobs/baylor-scott-and-white-health/rn-neuro-icu-ft-day?utm_source=github&utm_medium=nurse-ratio-list) | Baylor Scott & White Health | Dallas, TX | Dec 29 |
 | **1:1 to 1:3** | [RN PACU PT](https://nursingjobs.now/jobs/baylor-scott-and-white-health/rn-pacu-pt?utm_source=github&utm_medium=nurse-ratio-list) | Baylor Scott & White Health | Grapevine, TX | Dec 29 |
 | **1:2** | [RN Trauma ICU](https://nursingjobs.now/jobs/baylor-scott-and-white-health/rn-trauma-icu?utm_source=github&utm_medium=nurse-ratio-list) | Baylor Scott & White Health | Dallas, TX | Dec 29 |
@@ -41,13 +49,11 @@ description: "What 200 open nursing jobs in Texas say about how many patients on
 | **1:4** | [RN Med Surg Nights C3](https://nursingjobs.now/jobs/baylor-scott-and-white-health/rn-med-surg-nights-c3?utm_source=github&utm_medium=nurse-ratio-list) | Baylor Scott & White Health | Fort Worth, TX | Dec 24 |
 | **1:1** | [RN ICU](https://nursingjobs.now/jobs/baylor-scott-and-white-health/rn-icu?utm_source=github&utm_medium=nurse-ratio-list) | Baylor Scott & White Health | McKinney, TX and 1 more | Dec 23 |
 | **1:4 to 1:5** | [RN Med Surg 10k Sign On Bonus](https://nursingjobs.now/jobs/baylor-scott-and-white-health/rn-med-surg-10k-sign-on-bonus?utm_source=github&utm_medium=nurse-ratio-list) | Baylor Scott & White Health | Dallas, TX | Dec 23 |
-| **1:4** | [RN Oncology](https://nursingjobs.now/jobs/baylor-scott-and-white-health/rn-oncology?utm_source=github&utm_medium=nurse-ratio-list) | Baylor Scott & White Health | McKinney, TX and 1 more | Dec 23 |
 | **1:4** | [RN PCU](https://nursingjobs.now/jobs/baylor-scott-and-white-health/rn-pcu?utm_source=github&utm_medium=nurse-ratio-list) | Baylor Scott & White Health | McKinney, TX and 2 more | Dec 23 |
 | **1:2** | [Registered Nurse - Surgical Trauma/Burn ICU - PRN II, Nights](https://nursingjobs.now/jobs/texas-health-resources/registered-nurse-surgical-trauma-burn-icu-prn-ii-nights?utm_source=github&utm_medium=nurse-ratio-list) | Texas Health Resources | Fort Worth, TX | Dec 23 |
 | **1:4 to 1:5** | [RN Charge Med Surg B2](https://nursingjobs.now/jobs/baylor-scott-and-white-health/rn-charge-med-surg-b2?utm_source=github&utm_medium=nurse-ratio-list) | Baylor Scott & White Health | Fort Worth, TX | Dec 22 |
 | **1:1** | [RN ECMO ICU](https://nursingjobs.now/jobs/baylor-scott-and-white-health/rn-ecmo-icu?utm_source=github&utm_medium=nurse-ratio-list) | Baylor Scott & White Health | Dallas, TX | Dec 22 |
 | **1:3 to 1:4** | [RN IMC FT Nights](https://nursingjobs.now/jobs/baylor-scott-and-white-health/rn-imc-ft-nights?utm_source=github&utm_medium=nurse-ratio-list) | Baylor Scott & White Health | Fort Worth, TX | Dec 22 |
-| **1:3 to 1:4** | [RN Cardiac PCU Nights](https://nursingjobs.now/jobs/baylor-scott-and-white-health/rn-cardiac-pcu-nights?utm_source=github&utm_medium=nurse-ratio-list) | Baylor Scott & White Health | Grapevine, TX | Dec 21 |
 | **1:4** | [RN ED Days](https://nursingjobs.now/jobs/baylor-scott-and-white-health/rn-ed-days?utm_source=github&utm_medium=nurse-ratio-list) | Baylor Scott & White Health | Grapevine, TX and 1 more | Dec 21 |
 | **1:4 to 1:5** | [RN Med Surg Tele](https://nursingjobs.now/jobs/baylor-scott-and-white-health/rn-med-surg-tele?utm_source=github&utm_medium=nurse-ratio-list) | Baylor Scott & White Health | Rowlett, TX | Dec 21 |
 | **1:4 to 1:5** | [RN Med Surg Tele Nights](https://nursingjobs.now/jobs/baylor-scott-and-white-health/rn-med-surg-tele-nights?utm_source=github&utm_medium=nurse-ratio-list) | Baylor Scott & White Health | Rowlett, TX and 1 more | Dec 21 |
@@ -66,20 +72,15 @@ description: "What 200 open nursing jobs in Texas say about how many patients on
 | **1:2** | [Registered Nurse - Surgical Trauma/Burn ICU - Full-time, Nights](https://nursingjobs.now/jobs/texas-health-resources/registered-nurse-surgical-trauma-burn-icu-full-time-nights?utm_source=github&utm_medium=nurse-ratio-list) | Texas Health Resources | Fort Worth, TX | Dec 18 |
 | **1:4 to 1:5** | [Medical Surgical RN Days](https://nursingjobs.now/jobs/baylor-scott-and-white-health/medical-surgical-rn-days?utm_source=github&utm_medium=nurse-ratio-list) | Baylor Scott & White Health | Pflugerville, TX | Dec 17 |
 | **1:4 to 1:5** | [Medical Surgical RN Nights](https://nursingjobs.now/jobs/baylor-scott-and-white-health/medical-surgical-rn-nights?utm_source=github&utm_medium=nurse-ratio-list) | Baylor Scott & White Health | Pflugerville, TX and 1 more | Dec 17 |
-| **1:3 to 1:4** | [RN ER Emergency Room Evenings Eve Full Time](https://nursingjobs.now/jobs/baylor-scott-and-white-health/rn-er-emergency-room-evenings-eve-full-time?utm_source=github&utm_medium=nurse-ratio-list) | Baylor Scott & White Health | Marble Falls, TX | Dec 17 |
 | **1:1 to 1:2** | [RN ICU Seasonal](https://nursingjobs.now/jobs/baylor-scott-and-white-health/rn-icu-seasonal?utm_source=github&utm_medium=nurse-ratio-list) | Baylor Scott & White Health | Rowlett, TX | Dec 17 |
 | **1:1** | [RN L&D Labor Delivery PRN Days](https://nursingjobs.now/jobs/baylor-scott-and-white-health/rn-l-d-labor-delivery-prn-days?utm_source=github&utm_medium=nurse-ratio-list) | Baylor Scott & White Health | Marble Falls, TX | Dec 17 |
 | **1:5** | [RN Med Surg Nights](https://nursingjobs.now/jobs/baylor-scott-and-white-health/rn-med-surg-nights?utm_source=github&utm_medium=nurse-ratio-list) | Baylor Scott & White Health | Marble Falls, TX and 3 more | Dec 17 |
 | **1:5** | [RN MedSurg Medical Surgical Nights FT](https://nursingjobs.now/jobs/baylor-scott-and-white-health/rn-medsurg-medical-surgical-nights-ft?utm_source=github&utm_medium=nurse-ratio-list) | Baylor Scott & White Health | Marble Falls, TX | Dec 17 |
 | **1:5** | [RN Supervisor Med Surg Ortho](https://nursingjobs.now/jobs/baylor-scott-and-white-health/rn-supervisor-med-surg-ortho?utm_source=github&utm_medium=nurse-ratio-list) | Baylor Scott & White Health | Grapevine, TX | Dec 17 |
 | **1:4** | [RN Tele Nights 5k Sign on Bonus](https://nursingjobs.now/jobs/baylor-scott-and-white-health/rn-tele-nights-5k-sign-on-bonus?utm_source=github&utm_medium=nurse-ratio-list) | Baylor Scott & White Health | Dallas, TX | Dec 17 |
-| **1:1** | [CVICU RN Nights](https://nursingjobs.now/jobs/baylor-scott-and-white-health/cvicu-rn-nights?utm_source=github&utm_medium=nurse-ratio-list) | Baylor Scott & White Health | Round Rock, TX | Dec 16 |
 | **1:3 to 1:4** | [RN Cardiovascular PCU Nights FT](https://nursingjobs.now/jobs/baylor-scott-and-white-health/rn-cardiovascular-pcu-nights-ft?utm_source=github&utm_medium=nurse-ratio-list) | Baylor Scott & White Health | Grapevine, TX | Dec 16 |
 | **1:2** | [RN ICU Nights](https://nursingjobs.now/jobs/baylor-scott-and-white-health/rn-icu-nights?utm_source=github&utm_medium=nurse-ratio-list) | Baylor Scott & White Health | Grapevine, TX and 3 more | Dec 16 |
-| **1:5** | [RN Med Surg Ortho Days](https://nursingjobs.now/jobs/baylor-scott-and-white-health/rn-med-surg-ortho-days?utm_source=github&utm_medium=nurse-ratio-list) | Baylor Scott & White Health | Grapevine, TX | Dec 16 |
-| **1:5** | [RN Med Surg Ortho Nights](https://nursingjobs.now/jobs/baylor-scott-and-white-health/rn-med-surg-ortho-nights?utm_source=github&utm_medium=nurse-ratio-list) | Baylor Scott & White Health | Grapevine, TX | Dec 16 |
 | **1:2** | [RN Neuro ICU](https://nursingjobs.now/jobs/baylor-scott-and-white-health/rn-neuro-icu?utm_source=github&utm_medium=nurse-ratio-list) | Baylor Scott & White Health | Dallas, TX and 1 more | Dec 16 |
-| **1:3** | [RN PRN NICU](https://nursingjobs.now/jobs/baylor-scott-and-white-health/rn-prn-nicu?utm_source=github&utm_medium=nurse-ratio-list) | Baylor Scott & White Health | Round Rock, TX | Dec 16 |
 | **1:3 to 1:4** | [RN Seasonal Cardiac PCU Days](https://nursingjobs.now/jobs/baylor-scott-and-white-health/rn-seasonal-cardiac-pcu-days?utm_source=github&utm_medium=nurse-ratio-list) | Baylor Scott & White Health | Grapevine, TX | Dec 16 |
 | **1:3 to 1:4** | [RN Seasonal Cardiovascular PCU Days](https://nursingjobs.now/jobs/baylor-scott-and-white-health/rn-seasonal-cardiovascular-pcu-days?utm_source=github&utm_medium=nurse-ratio-list) | Baylor Scott & White Health | Grapevine, TX | Dec 16 |
 | **1:3 to 1:4** | [RN Seasonal Cardiovascular PCU Nights](https://nursingjobs.now/jobs/baylor-scott-and-white-health/rn-seasonal-cardiovascular-pcu-nights?utm_source=github&utm_medium=nurse-ratio-list) | Baylor Scott & White Health | Grapevine, TX | Dec 16 |
@@ -91,11 +92,21 @@ Posted by staffing agencies, for a hospital their posting may not name.
 
 | Ratio | Job | Employer | Where | Posted on |
 |---|---|---|---|---|
-| **1:1 to 1:2** | [Travel RN ICU — Longview, TX — $2159 Est. Wkly - Longview, TX](https://nursingjobs.now/jobs/armstaffing/travel-rn-icu-longview-tx-2159-est-wkly-longview-tx?utm_source=github&utm_medium=nurse-ratio-list) | ARMStaffing | Longview, TX | Dec 30 |
-| **1:2 to 1:4** | [Travel RN ICU — Lufkin, TX — $2159 Est. Wkly - Lufkin, TX](https://nursingjobs.now/jobs/armstaffing/travel-rn-icu-lufkin-tx-2159-est-wkly-lufkin-tx?utm_source=github&utm_medium=nurse-ratio-list) | ARMStaffing | Lufkin, TX | Dec 30 |
+| **1:4** | [Travel RN - Emergency Dept - Dallas, TX](https://nursingjobs.now/jobs/american-traveler/travel-rn-emergency-dept-dallas-tx?utm_source=github&utm_medium=nurse-ratio-list) | American Traveler | Dallas, TX | Dec 31 |
+| **1:3 to 1:4** | [IMC/PCU/Stepdown - RN](https://nursingjobs.now/jobs/malone-healthcare/imc-pcu-stepdown-rn?utm_source=github&utm_medium=nurse-ratio-list) | Malone Healthcare | Atlanta, GA and 200 more | Dec 31 |
+| **1:2 to 1:4** | [Travel RN - Cardiovascular ICU - Dallas, TX](https://nursingjobs.now/jobs/american-traveler/travel-rn-cardiovascular-icu-dallas-tx?utm_source=github&utm_medium=nurse-ratio-list) | American Traveler | Dallas, TX | Dec 30 |
+| **1:4** | [Travel RN - Emergency Dept - Richardson, TX](https://nursingjobs.now/jobs/american-traveler/travel-rn-emergency-dept-richardson-tx?utm_source=github&utm_medium=nurse-ratio-list) | American Traveler | Richardson, TX | Dec 30 |
+| **1:4** | [Travel RN - Emergency Dept - Wichita Falls, TX](https://nursingjobs.now/jobs/american-traveler/travel-rn-emergency-dept-wichita-falls-tx?utm_source=github&utm_medium=nurse-ratio-list) | American Traveler | Wichita Falls, TX | Dec 30 |
+| **1:1 to 1:2** | [Travel RN - ICU - Bryan, TX](https://nursingjobs.now/jobs/american-traveler/travel-rn-icu-bryan-tx?utm_source=github&utm_medium=nurse-ratio-list) | American Traveler | Bryan, TX | Dec 30 |
+| **1:6** | [Travel RN - Rehab - In Patient - Arlington, TX](https://nursingjobs.now/jobs/american-traveler/travel-rn-rehab-in-patient-arlington-tx?utm_source=github&utm_medium=nurse-ratio-list) | American Traveler | Arlington, TX | Dec 30 |
 | **1:5** | [Travel RN MedSurg — Lubbock, TX — $1861 Est. Wkly - Lubbock, TX](https://nursingjobs.now/jobs/armstaffing/travel-rn-medsurg-lubbock-tx-1861-est-wkly-lubbock-tx?utm_source=github&utm_medium=nurse-ratio-list) | ARMStaffing | Lubbock, TX | Dec 30 |
 | **1:6** | [Travel RN TELE — Tyler, TX — $1961 Est. Wkly - Tyler, TX](https://nursingjobs.now/jobs/armstaffing/travel-rn-tele-tyler-tx-1961-est-wkly-tyler-tx?utm_source=github&utm_medium=nurse-ratio-list) | ARMStaffing | Tyler, TX | Dec 30 |
+| **1:4** | [Registered Nurse IMC/PCU/Stepdown - McKinney, TX](https://nursingjobs.now/jobs/ideal-hire/registered-nurse-imc-pcu-stepdown-mckinney-tx?utm_source=github&utm_medium=nurse-ratio-list) | iDEAL Hire | McKinney, TX | Dec 30 |
 | **1:2** | [RN, Endoscopy](https://nursingjobs.now/jobs/pulse-healthcare-services/rn-endoscopy?utm_source=github&utm_medium=nurse-ratio-list) | Pulse Healthcare Services | Seattle, WA and 7 more | Dec 30 |
+| **1:1 to 1:2** | [RN, ICU](https://nursingjobs.now/jobs/pulse-healthcare-services/rn-icu?utm_source=github&utm_medium=nurse-ratio-list) | Pulse Healthcare Services | Salem, OR and 105 more | Dec 30 |
+| **1:2** | [RN, PACU](https://nursingjobs.now/jobs/pulse-healthcare-services/rn-pacu?utm_source=github&utm_medium=nurse-ratio-list) | Pulse Healthcare Services | Springfield, MO and 25 more | Dec 30 |
+| **1:6** | [RN, Rehab](https://nursingjobs.now/jobs/pulse-healthcare-services/rn-rehab?utm_source=github&utm_medium=nurse-ratio-list) | Pulse Healthcare Services | Arlington, TX and 17 more | Dec 30 |
+| **1:3 to 1:4** | [RN, Stepdown](https://nursingjobs.now/jobs/pulse-healthcare-services/rn-stepdown?utm_source=github&utm_medium=nurse-ratio-list) | Pulse Healthcare Services | St. Louis, MO and 37 more | Dec 30 |
 | **1:1 to 1:2** | [Travel RN - ICU - Longview, TX](https://nursingjobs.now/jobs/american-traveler/travel-rn-icu-longview-tx?utm_source=github&utm_medium=nurse-ratio-list) | American Traveler | Longview, TX | Dec 29 |
 | **1:1 to 1:2** | [Travel RN - Labor & Delivery - Houston, TX](https://nursingjobs.now/jobs/american-traveler/travel-rn-labor-delivery-houston-tx?utm_source=github&utm_medium=nurse-ratio-list) | American Traveler | Houston, TX | Dec 29 |
 | **1:6** | [Travel RN - Med/Surg - Amarillo, TX](https://nursingjobs.now/jobs/american-traveler/travel-rn-med-surg-amarillo-tx?utm_source=github&utm_medium=nurse-ratio-list) | American Traveler | Amarillo, TX | Dec 29 |
@@ -108,11 +119,8 @@ Posted by staffing agencies, for a hospital their posting may not name.
 | **1:5** | [Travel RN MedSurg — Georgetown, TX — $1560 Est. Wkly - Georgetown, TX](https://nursingjobs.now/jobs/armstaffing/travel-rn-medsurg-georgetown-tx-1560-est-wkly-georgetown-tx?utm_source=github&utm_medium=nurse-ratio-list) | ARMStaffing | Georgetown, TX | Dec 29 |
 | **1:1 to 1:2** | [Travel Registered Nurse - Intensive Care Unit - Longview, TX](https://nursingjobs.now/jobs/cross-country-healthcare/travel-registered-nurse-intensive-care-unit-longview-tx?utm_source=github&utm_medium=nurse-ratio-list) | Cross Country Healthcare | Longview, TX | Dec 29 |
 | **1:5** | [Travel Registered Nurse - Medical Surgical Floor - Kerrville, TX](https://nursingjobs.now/jobs/cross-country-healthcare/travel-registered-nurse-medical-surgical-floor-kerrville-tx?utm_source=github&utm_medium=nurse-ratio-list) | Cross Country Healthcare | Kerrville, TX | Dec 29 |
-| **1:7** | [Med Surg/Tele - RN](https://nursingjobs.now/jobs/malone-healthcare/med-surg-tele-rn?utm_source=github&utm_medium=nurse-ratio-list) | Malone Healthcare | Chesapeake, VA and 107 more | Dec 29 |
 | **1:7** | [Nurse Administrator - RN](https://nursingjobs.now/jobs/malone-healthcare/nurse-administrator-rn?utm_source=github&utm_medium=nurse-ratio-list) | Malone Healthcare | Dallas, TX and 2 more | Dec 29 |
 | **1:1 to 1:2** | [RN, PICU](https://nursingjobs.now/jobs/pulse-healthcare-services/rn-picu?utm_source=github&utm_medium=nurse-ratio-list) | Pulse Healthcare Services | Cincinnati, OH and 10 more | Dec 29 |
-| **1:6 to 1:7** | [RN, Rehab](https://nursingjobs.now/jobs/pulse-healthcare-services/rn-rehab?utm_source=github&utm_medium=nurse-ratio-list) | Pulse Healthcare Services | Chesterfield, MO and 16 more | Dec 29 |
-| **1:4** | [RN, Stepdown](https://nursingjobs.now/jobs/pulse-healthcare-services/rn-stepdown?utm_source=github&utm_medium=nurse-ratio-list) | Pulse Healthcare Services | Council Bluffs, IA and 36 more | Dec 29 |
 | **1:4** | [Travel RN - Emergency Dept - Corpus Christi, TX](https://nursingjobs.now/jobs/american-traveler/travel-rn-emergency-dept-corpus-christi-tx?utm_source=github&utm_medium=nurse-ratio-list) | American Traveler | Corpus Christi, TX | Dec 28 |
 | **1:4** | [Travel RN - Emergency Dept - Southlake, TX](https://nursingjobs.now/jobs/american-traveler/travel-rn-emergency-dept-southlake-tx?utm_source=github&utm_medium=nurse-ratio-list) | American Traveler | Southlake, TX | Dec 28 |
 | **1:6** | [Travel RN - Med/Surg - El Paso, TX](https://nursingjobs.now/jobs/american-traveler/travel-rn-med-surg-el-paso-tx?utm_source=github&utm_medium=nurse-ratio-list) | American Traveler | El Paso, TX | Dec 28 |
@@ -120,6 +128,7 @@ Posted by staffing agencies, for a hospital their posting may not name.
 | **1:5** | [Travel RN - Telemetry - Progressive Care Unit - El Paso, TX](https://nursingjobs.now/jobs/american-traveler/travel-rn-telemetry-progressive-care-unit-el-paso-tx?utm_source=github&utm_medium=nurse-ratio-list) | American Traveler | El Paso, TX | Dec 28 |
 | **1:4** | [Travel Registered Nurse - Emergency Room - Corpus Christi, TX](https://nursingjobs.now/jobs/cross-country-healthcare/travel-registered-nurse-emergency-room-corpus-christi-tx?utm_source=github&utm_medium=nurse-ratio-list) | Cross Country Healthcare | Corpus Christi, TX | Dec 28 |
 | **1:4** | [Travel Registered Nurse - Progressive Care Unit - Lubbock, TX](https://nursingjobs.now/jobs/cross-country-healthcare/travel-registered-nurse-progressive-care-unit-lubbock-tx?utm_source=github&utm_medium=nurse-ratio-list) | Cross Country Healthcare | Lubbock, TX | Dec 28 |
+| **1:3** | [Mother Baby/Postpartum - RN](https://nursingjobs.now/jobs/malone-healthcare/mother-baby-postpartum-rn?utm_source=github&utm_medium=nurse-ratio-list) | Malone Healthcare | Arlington, TX and 28 more | Dec 28 |
 | **1:1 to 1:2** | [Travel RN - Labor & Delivery - LDRP - Round Rock, TX](https://nursingjobs.now/jobs/american-traveler/travel-rn-labor-delivery-ldrp-round-rock-tx?utm_source=github&utm_medium=nurse-ratio-list) | American Traveler | Round Rock, TX | Dec 27 |
 | **1:1 to 1:2** | [Travel RN - Pediatric ICU - Pediatric Cardiovascular ICU - Austin, TX](https://nursingjobs.now/jobs/american-traveler/travel-rn-pediatric-icu-pediatric-cardiovascular-icu-austin-tx?utm_source=github&utm_medium=nurse-ratio-list) | American Traveler | Austin, TX | Dec 27 |
 | **1:1 to 1:2** | [Travel RN ICU — Corpus Christi, TX — $1686 Est. Wkly - Corpus Christi, TX](https://nursingjobs.now/jobs/armstaffing/travel-rn-icu-corpus-christi-tx-1686-est-wkly-corpus-christi-tx?utm_source=github&utm_medium=nurse-ratio-list) | ARMStaffing | Corpus Christi, TX | Dec 27 |
@@ -129,30 +138,26 @@ Posted by staffing agencies, for a hospital their posting may not name.
 | **1:2 to 1:3** | [Travel RN - ICU - Tyler, TX](https://nursingjobs.now/jobs/american-traveler/travel-rn-icu-tyler-tx?utm_source=github&utm_medium=nurse-ratio-list) | American Traveler | Tyler, TX | Dec 25 |
 | **1:7** | [Travel RN - Rehab - In Patient - Tyler, TX](https://nursingjobs.now/jobs/american-traveler/travel-rn-rehab-in-patient-tyler-tx?utm_source=github&utm_medium=nurse-ratio-list) | American Traveler | Tyler, TX | Dec 25 |
 | **1:2 to 1:3** | [Travel RN ICU — Granbury, TX — $2159 Est. Wkly - Granbury, TX](https://nursingjobs.now/jobs/armstaffing/travel-rn-icu-granbury-tx-2159-est-wkly-granbury-tx?utm_source=github&utm_medium=nurse-ratio-list) | ARMStaffing | Granbury, TX | Dec 25 |
-| **1:2** | [PICU - RN](https://nursingjobs.now/jobs/malone-healthcare/picu-rn?utm_source=github&utm_medium=nurse-ratio-list) | Malone Healthcare | Atlanta, GA and 22 more | Dec 25 |
+| **1:6 to 1:7** | [Rehab - RN](https://nursingjobs.now/jobs/malone-healthcare/rehab-rn?utm_source=github&utm_medium=nurse-ratio-list) | Malone Healthcare | Lancaster, PA and 43 more | Dec 25 |
 | **1:4** | [Travel RN - Emergency Dept - Tomball, TX](https://nursingjobs.now/jobs/american-traveler/travel-rn-emergency-dept-tomball-tx?utm_source=github&utm_medium=nurse-ratio-list) | American Traveler | Tomball, TX | Dec 24 |
 | **1:1** | [Travel RN - ICU - Conroe, TX](https://nursingjobs.now/jobs/american-traveler/travel-rn-icu-conroe-tx?utm_source=github&utm_medium=nurse-ratio-list) | American Traveler | Conroe, TX | Dec 24 |
 | **1:1 to 1:2** | [Travel RN - Labor & Delivery - Conroe, TX](https://nursingjobs.now/jobs/american-traveler/travel-rn-labor-delivery-conroe-tx?utm_source=github&utm_medium=nurse-ratio-list) | American Traveler | Conroe, TX | Dec 24 |
 | **1:2** | [Travel RN - Operating Room - Houston, TX](https://nursingjobs.now/jobs/american-traveler/travel-rn-operating-room-houston-tx?utm_source=github&utm_medium=nurse-ratio-list) | American Traveler | Houston, TX | Dec 24 |
 | **1:4** | [Travel RN - Telemetry - Corpus Christi, TX](https://nursingjobs.now/jobs/american-traveler/travel-rn-telemetry-corpus-christi-tx?utm_source=github&utm_medium=nurse-ratio-list) | American Traveler | Corpus Christi, TX | Dec 24 |
 | **1:4** | [Travel RN - Telemetry - Intermediate Care - Webster, TX](https://nursingjobs.now/jobs/american-traveler/travel-rn-telemetry-intermediate-care-webster-tx?utm_source=github&utm_medium=nurse-ratio-list) | American Traveler | Webster, TX | Dec 24 |
-| **1:2** | [Travel RN ICU — Tyler, TX — $1889 Est. Wkly - Tyler, TX](https://nursingjobs.now/jobs/armstaffing/travel-rn-icu-tyler-tx-1889-est-wkly-tyler-tx?utm_source=github&utm_medium=nurse-ratio-list) | ARMStaffing | Tyler, TX | Dec 24 |
+| **1:2 to 1:4** | [Travel RN ICU — Lufkin, TX — $2159 Est. Wkly - Lufkin, TX](https://nursingjobs.now/jobs/armstaffing/travel-rn-icu-lufkin-tx-2159-est-wkly-lufkin-tx?utm_source=github&utm_medium=nurse-ratio-list) | ARMStaffing | Lufkin, TX | Dec 24 |
 | **1:5** | [Travel Registered Nurse - Emergency Room - Corsicana, TX](https://nursingjobs.now/jobs/cross-country-healthcare/travel-registered-nurse-emergency-room-corsicana-tx?utm_source=github&utm_medium=nurse-ratio-list) | Cross Country Healthcare | Corsicana, TX | Dec 24 |
 | **1:5** | [Travel Registered Nurse - Emergency Room - Cypress, TX](https://nursingjobs.now/jobs/cross-country-healthcare/travel-registered-nurse-emergency-room-cypress-tx?utm_source=github&utm_medium=nurse-ratio-list) | Cross Country Healthcare | Cypress, TX | Dec 24 |
 | **1:4** | [Travel Registered Nurse - Emergency Room - Tomball, TX](https://nursingjobs.now/jobs/cross-country-healthcare/travel-registered-nurse-emergency-room-tomball-tx?utm_source=github&utm_medium=nurse-ratio-list) | Cross Country Healthcare | Tomball, TX | Dec 24 |
 | **1:4** | [Travel Registered Nurse - Step Down Unit - Lubbock, TX](https://nursingjobs.now/jobs/cross-country-healthcare/travel-registered-nurse-step-down-unit-lubbock-tx?utm_source=github&utm_medium=nurse-ratio-list) | Cross Country Healthcare | Lubbock, TX | Dec 24 |
-| **1:6** | [Med Surg/Ortho - RN](https://nursingjobs.now/jobs/malone-healthcare/med-surg-ortho-rn?utm_source=github&utm_medium=nurse-ratio-list) | Malone Healthcare | Greensboro, NC and 11 more | Dec 24 |
-| **1:2** | [NICU - RN](https://nursingjobs.now/jobs/malone-healthcare/nicu-rn?utm_source=github&utm_medium=nurse-ratio-list) | Malone Healthcare | East Stroudsburg, PA and 52 more | Dec 24 |
 | **1:3 to 1:4** | [Travel RN - Emergency Dept - College Station, TX](https://nursingjobs.now/jobs/american-traveler/travel-rn-emergency-dept-college-station-tx?utm_source=github&utm_medium=nurse-ratio-list) | American Traveler | College Station, TX | Dec 23 |
 | **1:2 to 1:3** | [Travel RN - ICU - Lufkin, TX](https://nursingjobs.now/jobs/american-traveler/travel-rn-icu-lufkin-tx?utm_source=github&utm_medium=nurse-ratio-list) | American Traveler | Lufkin, TX | Dec 23 |
-| **1:6** | [Travel RN - Rehab - In Patient - Arlington, TX](https://nursingjobs.now/jobs/american-traveler/travel-rn-rehab-in-patient-arlington-tx?utm_source=github&utm_medium=nurse-ratio-list) | American Traveler | Arlington, TX | Dec 23 |
+| **1:2** | [Travel RN ICU — Tyler, TX — $1889 Est. Wkly - Tyler, TX](https://nursingjobs.now/jobs/armstaffing/travel-rn-icu-tyler-tx-1889-est-wkly-tyler-tx?utm_source=github&utm_medium=nurse-ratio-list) | ARMStaffing | Tyler, TX | Dec 23 |
+| **1:4 to 1:6** | [Travel RN PCU — Amarillo, TX — $2177 Est. Wkly - Amarillo, TX](https://nursingjobs.now/jobs/armstaffing/travel-rn-pcu-amarillo-tx-2177-est-wkly-amarillo-tx?utm_source=github&utm_medium=nurse-ratio-list) | ARMStaffing | Amarillo, TX | Dec 23 |
 | **1:2 to 1:3** | [Travel Registered Nurse - Intensive Care Unit - Lufkin, TX](https://nursingjobs.now/jobs/cross-country-healthcare/travel-registered-nurse-intensive-care-unit-lufkin-tx?utm_source=github&utm_medium=nurse-ratio-list) | Cross Country Healthcare | Lufkin, TX | Dec 23 |
 | **1:6** | [Travel Registered Nurse - Long Term Acute Care - Arlington, TX](https://nursingjobs.now/jobs/cross-country-healthcare/travel-registered-nurse-long-term-acute-care-arlington-tx?utm_source=github&utm_medium=nurse-ratio-list) | Cross Country Healthcare | Arlington, TX | Dec 23 |
-| **1:2** | [RN, CVICU](https://nursingjobs.now/jobs/pulse-healthcare-services/rn-cvicu?utm_source=github&utm_medium=nurse-ratio-list) | Pulse Healthcare Services | Cape Girardeau, MO and 16 more | Dec 23 |
 | **1:5** | [Travel RN - Emergency Dept - McAllen, TX](https://nursingjobs.now/jobs/american-traveler/travel-rn-emergency-dept-mcallen-tx?utm_source=github&utm_medium=nurse-ratio-list) | American Traveler | McAllen, TX | Dec 22 |
 | **1:4** | [Travel RN - Emergency Dept - McKinney, TX](https://nursingjobs.now/jobs/american-traveler/travel-rn-emergency-dept-mckinney-tx?utm_source=github&utm_medium=nurse-ratio-list) | American Traveler | McKinney, TX | Dec 22 |
-| **1:4** | [Travel RN - Emergency Dept - Wichita Falls, TX](https://nursingjobs.now/jobs/american-traveler/travel-rn-emergency-dept-wichita-falls-tx?utm_source=github&utm_medium=nurse-ratio-list) | American Traveler | Wichita Falls, TX | Dec 22 |
-| **1:2** | [Travel RN - ICU - San Angelo, TX](https://nursingjobs.now/jobs/american-traveler/travel-rn-icu-san-angelo-tx?utm_source=github&utm_medium=nurse-ratio-list) | American Traveler | San Angelo, TX | Dec 22 |
 | **1:2** | [Travel RN - Labor & Delivery - McAllen, TX](https://nursingjobs.now/jobs/american-traveler/travel-rn-labor-delivery-mcallen-tx?utm_source=github&utm_medium=nurse-ratio-list) | American Traveler | McAllen, TX | Dec 22 |
 | **1:1 to 1:3** | [Travel RN - Neonatal ICU - Brownsville, TX](https://nursingjobs.now/jobs/american-traveler/travel-rn-neonatal-icu-brownsville-tx?utm_source=github&utm_medium=nurse-ratio-list) | American Traveler | Brownsville, TX | Dec 22 |
 | **1:6** | [Travel RN - Telemetry - Tyler, TX](https://nursingjobs.now/jobs/american-traveler/travel-rn-telemetry-tyler-tx?utm_source=github&utm_medium=nurse-ratio-list) | American Traveler | Tyler, TX | Dec 22 |
@@ -163,17 +168,14 @@ Posted by staffing agencies, for a hospital their posting may not name.
 | **1:6** | [Travel RN MedSurg — Athens, TX — $1686 Est. Wkly - Athens, TX](https://nursingjobs.now/jobs/armstaffing/travel-rn-medsurg-athens-tx-1686-est-wkly-athens-tx?utm_source=github&utm_medium=nurse-ratio-list) | ARMStaffing | Athens, TX | Dec 22 |
 | **1:4** | [Travel RN PCU — Tyler, TX — $1889 Est. Wkly - Tyler, TX](https://nursingjobs.now/jobs/armstaffing/travel-rn-pcu-tyler-tx-1889-est-wkly-tyler-tx?utm_source=github&utm_medium=nurse-ratio-list) | ARMStaffing | Tyler, TX | Dec 22 |
 | **1:4** | [Travel RN ER- Jourdanton, Texas - Jourdanton, TX](https://nursingjobs.now/jobs/ghr-healthcare/travel-rn-er-jourdanton-texas-jourdanton-tx?utm_source=github&utm_medium=nurse-ratio-list) | GHR Healthcare | Jourdanton, TX | Dec 22 |
-| **1:2** | [Neuro ICU - RN](https://nursingjobs.now/jobs/malone-healthcare/neuro-icu-rn?utm_source=github&utm_medium=nurse-ratio-list) | Malone Healthcare | Phoenix, AZ and 17 more | Dec 22 |
 | **1:4** | [Travel RN - Emergency Dept - North Richland Hills, TX](https://nursingjobs.now/jobs/american-traveler/travel-rn-emergency-dept-north-richland-hills-tx?utm_source=github&utm_medium=nurse-ratio-list) | American Traveler | North Richland Hills, TX | Dec 21 |
 | **1:3** | [Travel RN - ICU - El Paso, TX](https://nursingjobs.now/jobs/american-traveler/travel-rn-icu-el-paso-tx?utm_source=github&utm_medium=nurse-ratio-list) | American Traveler | El Paso, TX | Dec 21 |
 | **1:5** | [Travel RN MedSurg — Georgetown, TX — $1749 Est. Wkly - Georgetown, TX](https://nursingjobs.now/jobs/armstaffing/travel-rn-medsurg-georgetown-tx-1749-est-wkly-georgetown-tx?utm_source=github&utm_medium=nurse-ratio-list) | ARMStaffing | Georgetown, TX | Dec 21 |
 | **1:5** | [Travel RN TELE — San Antonio, TX — $1693 Est. Wkly - San Antonio, TX](https://nursingjobs.now/jobs/armstaffing/travel-rn-tele-san-antonio-tx-1693-est-wkly-san-antonio-tx?utm_source=github&utm_medium=nurse-ratio-list) | ARMStaffing | San Antonio, TX | Dec 21 |
-| **1:4** | [Travel Registered Nurse - Emergency Room - El Paso, TX](https://nursingjobs.now/jobs/cross-country-healthcare/travel-registered-nurse-emergency-room-el-paso-tx?utm_source=github&utm_medium=nurse-ratio-list) | Cross Country Healthcare | El Paso, TX | Dec 21 |
 | **1:4** | [Travel Registered Nurse - Emergency Room - Houston, TX](https://nursingjobs.now/jobs/cross-country-healthcare/travel-registered-nurse-emergency-room-houston-tx?utm_source=github&utm_medium=nurse-ratio-list) | Cross Country Healthcare | Houston, TX | Dec 21 |
 | **1:4** | [Travel Registered Nurse - Emergency Room - Irving, TX](https://nursingjobs.now/jobs/cross-country-healthcare/travel-registered-nurse-emergency-room-irving-tx?utm_source=github&utm_medium=nurse-ratio-list) | Cross Country Healthcare | Irving, TX | Dec 21 |
 | **1:5** | [Travel Registered Nurse - Emergency Room - Mcallen, TX](https://nursingjobs.now/jobs/cross-country-healthcare/travel-registered-nurse-emergency-room-mcallen-tx?utm_source=github&utm_medium=nurse-ratio-list) | Cross Country Healthcare | McAllen, TX | Dec 21 |
 | **1:5** | [Travel Registered Nurse - Emergency Room - Pasadena, TX](https://nursingjobs.now/jobs/cross-country-healthcare/travel-registered-nurse-emergency-room-pasadena-tx?utm_source=github&utm_medium=nurse-ratio-list) | Cross Country Healthcare | Pasadena, TX | Dec 21 |
-| **1:4** | [Travel Registered Nurse - Emergency Room - Round Rock, TX](https://nursingjobs.now/jobs/cross-country-healthcare/travel-registered-nurse-emergency-room-round-rock-tx?utm_source=github&utm_medium=nurse-ratio-list) | Cross Country Healthcare | Round Rock, TX | Dec 21 |
 | **1:2** | [Travel Registered Nurse - Intensive Care Unit - Athens, TX](https://nursingjobs.now/jobs/cross-country-healthcare/travel-registered-nurse-intensive-care-unit-athens-tx?utm_source=github&utm_medium=nurse-ratio-list) | Cross Country Healthcare | Athens, TX | Dec 21 |
 | **1:2 to 1:3** | [Travel Registered Nurse - Intensive Care Unit - Austin, TX](https://nursingjobs.now/jobs/cross-country-healthcare/travel-registered-nurse-intensive-care-unit-austin-tx?utm_source=github&utm_medium=nurse-ratio-list) | Cross Country Healthcare | Austin, TX | Dec 21 |
 | **1:1 to 1:2** | [Travel Registered Nurse - Intensive Care Unit Cardiovascular - Austin, TX](https://nursingjobs.now/jobs/cross-country-healthcare/travel-registered-nurse-intensive-care-unit-cardiovascular-austin-tx?utm_source=github&utm_medium=nurse-ratio-list) | Cross Country Healthcare | Austin, TX | Dec 21 |
@@ -214,16 +216,14 @@ Posted by staffing agencies, for a hospital their posting may not name.
 | **1:5** | [Travel RN PCU — Georgetown, TX — $1686 Est. Wkly - Georgetown, TX](https://nursingjobs.now/jobs/armstaffing/travel-rn-pcu-georgetown-tx-1686-est-wkly-georgetown-tx?utm_source=github&utm_medium=nurse-ratio-list) | ARMStaffing | Georgetown, TX | Dec 20 |
 | **1:1 to 1:2** | [Travel RN PICU — Dallas, TX — $2096 Est. Wkly - Dallas, TX](https://nursingjobs.now/jobs/armstaffing/travel-rn-picu-dallas-tx-2096-est-wkly-dallas-tx?utm_source=github&utm_medium=nurse-ratio-list) | ARMStaffing | Dallas, TX | Dec 20 |
 | **1:2** | [Travel Registered Nurse - Intensive Care Unit - Tyler, TX](https://nursingjobs.now/jobs/cross-country-healthcare/travel-registered-nurse-intensive-care-unit-tyler-tx?utm_source=github&utm_medium=nurse-ratio-list) | Cross Country Healthcare | Tyler, TX | Dec 19 |
-| **1:1 to 1:2** | [CVICU - RN](https://nursingjobs.now/jobs/malone-healthcare/cvicu-rn?utm_source=github&utm_medium=nurse-ratio-list) | Malone Healthcare | Prescott, AZ and 43 more | Dec 19 |
 | **1:1** | [Travel RN - Pediatric ICU - San Antonio, TX](https://nursingjobs.now/jobs/american-traveler/travel-rn-pediatric-icu-san-antonio-tx?utm_source=github&utm_medium=nurse-ratio-list) | American Traveler | San Antonio, TX | Dec 18 |
 | **1:3** | [Travel Registered Nurse - Labor And Delivery Department - Austin, TX](https://nursingjobs.now/jobs/cross-country-healthcare/travel-registered-nurse-labor-and-delivery-department-austin-tx?utm_source=github&utm_medium=nurse-ratio-list) | Cross Country Healthcare | Austin, TX | Dec 18 |
+| **1:8** | [RN Oncology - Tyler, TX](https://nursingjobs.now/jobs/ghr-healthcare-llc/rn-oncology-tyler-tx?utm_source=github&utm_medium=nurse-ratio-list) | GHR Healthcare | Tyler, TX | Dec 18 |
 | **1:8** | [Travel RN Oncology- Tyler, Texas - Tyler, TX](https://nursingjobs.now/jobs/ghr-healthcare/travel-rn-oncology-tyler-texas-tyler-tx?utm_source=github&utm_medium=nurse-ratio-list) | GHR Healthcare | Tyler, TX | Dec 18 |
-| **1:3 to 1:5** | [Pediatric - RN](https://nursingjobs.now/jobs/malone-healthcare/pediatric-rn?utm_source=github&utm_medium=nurse-ratio-list) | Malone Healthcare | Hastings, NE and 24 more | Dec 18 |
 | **1:3** | [Travel RN - Emergency Dept - Abilene, TX](https://nursingjobs.now/jobs/american-traveler/travel-rn-emergency-dept-abilene-tx?utm_source=github&utm_medium=nurse-ratio-list) | American Traveler | Abilene, TX | Dec 17 |
 | **1:1** | [Travel RN - Labor & Delivery - Lewisville, TX](https://nursingjobs.now/jobs/american-traveler/travel-rn-labor-delivery-lewisville-tx?utm_source=github&utm_medium=nurse-ratio-list) | American Traveler | Lewisville, TX | Dec 17 |
 | **1:5 to 1:6** | [Travel RN - Med/Surg - Round Rock, TX](https://nursingjobs.now/jobs/american-traveler/travel-rn-med-surg-round-rock-tx?utm_source=github&utm_medium=nurse-ratio-list) | American Traveler | Round Rock, TX | Dec 17 |
 | **1:6** | [Travel RN MedSurg — Austin, TX — $1745 Est. Wkly - Austin, TX](https://nursingjobs.now/jobs/armstaffing/travel-rn-medsurg-austin-tx-1745-est-wkly-austin-tx?utm_source=github&utm_medium=nurse-ratio-list) | ARMStaffing | Austin, TX | Dec 17 |
-| **1:5 to 1:6** | [Travel RN TELE — Conroe, TX — $1693 Est. Wkly - Conroe, TX](https://nursingjobs.now/jobs/armstaffing/travel-rn-tele-conroe-tx-1693-est-wkly-conroe-tx?utm_source=github&utm_medium=nurse-ratio-list) | ARMStaffing | Conroe, TX | Dec 17 |
 | **1:2** | [Travel Registered Nurse - Intensive Care Unit Cardiovascular - Lubbock, TX](https://nursingjobs.now/jobs/cross-country-healthcare/travel-registered-nurse-intensive-care-unit-cardiovascular-lubbock-tx?utm_source=github&utm_medium=nurse-ratio-list) | Cross Country Healthcare | Lubbock, TX | Dec 17 |
 | **1:2 to 1:3** | [Travel Registered Nurse - Intensive Care Unit Float - Lufkin, TX](https://nursingjobs.now/jobs/cross-country-healthcare/travel-registered-nurse-intensive-care-unit-float-lufkin-tx?utm_source=github&utm_medium=nurse-ratio-list) | Cross Country Healthcare | Lufkin, TX | Dec 17 |
 | **1:6** | [Travel LPN Med/Surg- El Paso, Texas - El Paso, TX](https://nursingjobs.now/jobs/ghr-healthcare/travel-lpn-med-surg-el-paso-texas-el-paso-tx?utm_source=github&utm_medium=nurse-ratio-list) | GHR Healthcare | El Paso, TX | Dec 17 |
@@ -232,7 +232,6 @@ Posted by staffing agencies, for a hospital their posting may not name.
 | **1:2** | [Travel RN ICU- Texas City, Texas - Texas City, TX](https://nursingjobs.now/jobs/ghr-healthcare/travel-rn-icu-texas-city-texas-texas-city-tx?utm_source=github&utm_medium=nurse-ratio-list) | GHR Healthcare | Texas City, TX | Dec 17 |
 | **1:5 to 1:6** | [Travel RN Med/Surg Tele- Tyler, Texas - Tyler, TX](https://nursingjobs.now/jobs/ghr-healthcare/travel-rn-med-surg-tele-tyler-texas-tyler-tx?utm_source=github&utm_medium=nurse-ratio-list) | GHR Healthcare | Tyler, TX | Dec 17 |
 | **1:2** | [Travel RN PACU- Fort Worth, Texas - Fort Worth, TX](https://nursingjobs.now/jobs/ghr-healthcare/travel-rn-pacu-fort-worth-texas-fort-worth-tx?utm_source=github&utm_medium=nurse-ratio-list) | GHR Healthcare | Fort Worth, TX | Dec 17 |
-| **1:4** | [Travel RN - Emergency Dept - Round Rock, TX](https://nursingjobs.now/jobs/american-traveler/travel-rn-emergency-dept-round-rock-tx?utm_source=github&utm_medium=nurse-ratio-list) | American Traveler | Round Rock, TX | Dec 16 |
 | **1:6** | [Travel RN - Med/Surg - Lewisville, TX](https://nursingjobs.now/jobs/american-traveler/travel-rn-med-surg-lewisville-tx?utm_source=github&utm_medium=nurse-ratio-list) | American Traveler | Lewisville, TX | Dec 16 |
 | **1:6** | [Travel RN - Med/Surg - Orthopedics - Tyler, TX](https://nursingjobs.now/jobs/american-traveler/travel-rn-med-surg-orthopedics-tyler-tx?utm_source=github&utm_medium=nurse-ratio-list) | American Traveler | Tyler, TX | Dec 16 |
 | **1:6** | [Travel RN - Med/Surg Tele - Tyler, TX](https://nursingjobs.now/jobs/american-traveler/travel-rn-med-surg-tele-tyler-tx?utm_source=github&utm_medium=nurse-ratio-list) | American Traveler | Tyler, TX | Dec 16 |

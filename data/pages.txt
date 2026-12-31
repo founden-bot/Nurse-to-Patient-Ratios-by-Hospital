@@ -31,6 +31,7 @@ https://founden-bot.github.io/Nurse-to-Patient-Ratios-by-Hospital/hospitals/uw-m
 https://founden-bot.github.io/Nurse-to-Patient-Ratios-by-Hospital/hospitals/vanderbilt-university-medical-center.html
 https://founden-bot.github.io/Nurse-to-Patient-Ratios-by-Hospital/hospitals/vcu-health.html
 https://founden-bot.github.io/Nurse-to-Patient-Ratios-by-Hospital/states/alabama.html
+https://founden-bot.github.io/Nurse-to-Patient-Ratios-by-Hospital/states/alaska.html
 https://founden-bot.github.io/Nurse-to-Patient-Ratios-by-Hospital/states/arizona.html
 https://founden-bot.github.io/Nurse-to-Patient-Ratios-by-Hospital/states/arkansas.html
 https://founden-bot.github.io/Nurse-to-Patient-Ratios-by-Hospital/states/california.html
@@ -52,11 +53,9 @@ https://founden-bot.github.io/Nurse-to-Patient-Ratios-by-Hospital/states/marylan
 https://founden-bot.github.io/Nurse-to-Patient-Ratios-by-Hospital/states/massachusetts.html
 https://founden-bot.github.io/Nurse-to-Patient-Ratios-by-Hospital/states/michigan.html
 https://founden-bot.github.io/Nurse-to-Patient-Ratios-by-Hospital/states/minnesota.html
-https://founden-bot.github.io/Nurse-to-Patient-Ratios-by-Hospital/states/mississippi.html
 https://founden-bot.github.io/Nurse-to-Patient-Ratios-by-Hospital/states/missouri.html
 https://founden-bot.github.io/Nurse-to-Patient-Ratios-by-Hospital/states/montana.html
 https://founden-bot.github.io/Nurse-to-Patient-Ratios-by-Hospital/states/nebraska.html
-https://founden-bot.github.io/Nurse-to-Patient-Ratios-by-Hospital/states/nevada.html
 https://founden-bot.github.io/Nurse-to-Patient-Ratios-by-Hospital/states/new-hampshire.html
 https://founden-bot.github.io/Nurse-to-Patient-Ratios-by-Hospital/states/new-jersey.html
 https://founden-bot.github.io/Nurse-to-Patient-Ratios-by-Hospital/states/new-mexico.html

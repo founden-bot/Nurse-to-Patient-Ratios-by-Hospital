@@ -1,11 +1,11 @@
 ---
 title: "Nurse-to-Patient Ratios in Washington"
-description: "What 89 open nursing jobs in Washington say about how many patients one nurse gets, by unit and by hospital. Updated every day."
+description: "What 90 open nursing jobs in Washington say about how many patients one nurse gets, by unit and by hospital. Updated every day."
 ---
 
 # Nurse-to-Patient Ratios in Washington
 
-**89 open nursing jobs in Washington state a ratio, 5 of them posted by the hospital or its health system. Updated Dec 30, 2026.**
+**90 open nursing jobs in Washington state a ratio, 5 of them posted by the hospital or its health system. Updated Dec 31, 2026.**
 
 > A ratio here is what the posting says for that unit on the day it was posted, not a promise and not the hospital's average. A posting that gives one for days and another for nights is listed with its first, so open it. In the interview, ask what the ratio was on the last three shifts.
 
@@ -13,14 +13,16 @@ description: "What 89 open nursing jobs in Washington say about how many patient
 
 | Unit | Stated most often | Nine in ten postings within | Postings |
 |---|---|---|---:|
-| Intensive care (ICU) | **1:2** | 1:1 to 1:5 | 21 |
+| Intensive care (ICU) | **1:2** | 1:1 to 1:5 | 19 |
 | Step-down and progressive care | **1:4** | 1:3 to 1:6 | 9 |
-| Telemetry | **1:4 to 1:5** | 1:3 to 1:7 | 16 |
-| Medical-surgical | **1:4 to 1:5** | 1:3 to 1:7 | 18 |
-| Emergency | **1:4** | 1:1 to 1:6 | 12 |
+| Telemetry | **1:4 to 1:5** | 1:3 to 1:6 | 15 |
+| Medical-surgical | **1:4 to 1:5** | 1:3 to 1:6 | 17 |
+| Emergency | **1:4** | 1:1 to 1:6 | 13 |
 | Labor and delivery, postpartum | **1:1 to 1:3** | 1:1 to 1:4 | 7 |
 | Newborn intensive care (NICU) | **1:1 to 1:3** | 1:1 to 1:3 | 4 |
-| Oncology | **1:4 to 1:5** | 1:4 to 1:5 | 5 |
+| Operating room and perioperative | **1:1** | 1:1 to 1:5 | 3 |
+| Oncology | **1:4 to 1:5** | 1:4 to 1:5 | 6 |
+| Rehabilitation | **1:6** | 1:6 to 1:7 | 3 |
 
 ## Posted by hospitals
 
@@ -38,21 +40,26 @@ Posted by staffing agencies, for a hospital their posting may not name.
 
 | Ratio | Job | Employer | Where | Posted on |
 |---|---|---|---|---|
+| **1:4** | [Travel RN ER — Spokane, WA — $2268 Est. Wkly - Spokane, WA](https://nursingjobs.now/jobs/armstaffing/travel-rn-er-spokane-wa-2268-est-wkly-spokane-wa?utm_source=github&utm_medium=nurse-ratio-list) | ARMStaffing | Spokane, WA | Dec 31 |
 | **1:2** | [Travel RN - GI/Endoscopy - Seattle, WA](https://nursingjobs.now/jobs/american-traveler/travel-rn-gi-endoscopy-seattle-wa?utm_source=github&utm_medium=nurse-ratio-list) | American Traveler | Seattle, WA | Dec 30 |
+| **1:4** | [Travel Registered Nurse - Emergency Room - Spokane Valley, WA](https://nursingjobs.now/jobs/cross-country-healthcare/travel-registered-nurse-emergency-room-spokane-valley-wa?utm_source=github&utm_medium=nurse-ratio-list) | Cross Country Healthcare | Spokane Valley, WA | Dec 30 |
+| **1:3 to 1:4** | [Travel Registered Nurse - Emergency Room - Spokane, WA](https://nursingjobs.now/jobs/cross-country-healthcare/travel-registered-nurse-emergency-room-spokane-wa?utm_source=github&utm_medium=nurse-ratio-list) | Cross Country Healthcare | Spokane, WA | Dec 30 |
 | **1:2** | [RN, Endoscopy](https://nursingjobs.now/jobs/pulse-healthcare-services/rn-endoscopy?utm_source=github&utm_medium=nurse-ratio-list) | Pulse Healthcare Services | Seattle, WA and 7 more | Dec 30 |
+| **1:4** | [RN, Oncology](https://nursingjobs.now/jobs/pulse-healthcare-services/rn-oncology?utm_source=github&utm_medium=nurse-ratio-list) | Pulse Healthcare Services | Portland, OR and 23 more | Dec 30 |
+| **1:2** | [RN, PACU](https://nursingjobs.now/jobs/pulse-healthcare-services/rn-pacu?utm_source=github&utm_medium=nurse-ratio-list) | Pulse Healthcare Services | Springfield, MO and 25 more | Dec 30 |
+| **1:6** | [RN, Rehab](https://nursingjobs.now/jobs/pulse-healthcare-services/rn-rehab?utm_source=github&utm_medium=nurse-ratio-list) | Pulse Healthcare Services | Arlington, TX and 17 more | Dec 30 |
+| **1:3 to 1:4** | [RN, Stepdown](https://nursingjobs.now/jobs/pulse-healthcare-services/rn-stepdown?utm_source=github&utm_medium=nurse-ratio-list) | Pulse Healthcare Services | St. Louis, MO and 37 more | Dec 30 |
 | **1:1 to 1:4** | [Travel RN - Emergency Dept - Spokane, WA](https://nursingjobs.now/jobs/american-traveler/travel-rn-emergency-dept-spokane-wa?utm_source=github&utm_medium=nurse-ratio-list) | American Traveler | Spokane, WA | Dec 29 |
 | **1:4** | [Travel RN - Med/Surg - Oncology - Spokane, WA](https://nursingjobs.now/jobs/american-traveler/travel-rn-med-surg-oncology-spokane-wa?utm_source=github&utm_medium=nurse-ratio-list) | American Traveler | Spokane, WA | Dec 29 |
 | **1:3 to 1:5** | [Travel Registered Nurse - Emergency Room - Yakima, WA](https://nursingjobs.now/jobs/cross-country-healthcare/travel-registered-nurse-emergency-room-yakima-wa?utm_source=github&utm_medium=nurse-ratio-list) | Cross Country Healthcare | Yakima, WA | Dec 29 |
-| **1:7** | [Med Surg/Tele - RN](https://nursingjobs.now/jobs/malone-healthcare/med-surg-tele-rn?utm_source=github&utm_medium=nurse-ratio-list) | Malone Healthcare | Chesapeake, VA and 107 more | Dec 29 |
-| **1:4** | [RN, Float Pool](https://nursingjobs.now/jobs/pulse-healthcare-services/rn-float-pool?utm_source=github&utm_medium=nurse-ratio-list) | Pulse Healthcare Services | Los Angeles, CA and 31 more | Dec 29 |
-| **1:6 to 1:7** | [RN, Rehab](https://nursingjobs.now/jobs/pulse-healthcare-services/rn-rehab?utm_source=github&utm_medium=nurse-ratio-list) | Pulse Healthcare Services | Chesterfield, MO and 16 more | Dec 29 |
-| **1:4** | [RN, Stepdown](https://nursingjobs.now/jobs/pulse-healthcare-services/rn-stepdown?utm_source=github&utm_medium=nurse-ratio-list) | Pulse Healthcare Services | Council Bluffs, IA and 36 more | Dec 29 |
 | **1:3 to 1:5** | [Travel RN - Emergency Dept - Yakima, WA](https://nursingjobs.now/jobs/american-traveler/travel-rn-emergency-dept-yakima-wa?utm_source=github&utm_medium=nurse-ratio-list) | American Traveler | Yakima, WA | Dec 28 |
 | **1:5** | [RN, House Supervisor](https://nursingjobs.now/jobs/pulse-healthcare-services/rn-house-supervisor?utm_source=github&utm_medium=nurse-ratio-list) | Pulse Healthcare Services | Missoula, MT and 4 more | Dec 28 |
+| **1:4** | [Travel RN: ER - Yakima, WA](https://nursingjobs.now/jobs/wellspring-one/travel-rn-er-yakima-wa?utm_source=github&utm_medium=nurse-ratio-list) | Wellspring One | Yakima, WA | Dec 28 |
 | **1:2** | [Travel Registered Nurse - Intensive Care Unit - Monroe, WA](https://nursingjobs.now/jobs/cross-country-healthcare/travel-registered-nurse-intensive-care-unit-monroe-wa?utm_source=github&utm_medium=nurse-ratio-list) | Cross Country Healthcare | Monroe, WA | Dec 26 |
 | **1:2** | [Travel RN - ICU - Monroe, WA](https://nursingjobs.now/jobs/american-traveler/travel-rn-icu-monroe-wa?utm_source=github&utm_medium=nurse-ratio-list) | American Traveler | Monroe, WA | Dec 25 |
 | **1:2** | [Travel RN - Mother Baby - Silverdale, WA](https://nursingjobs.now/jobs/american-traveler/travel-rn-mother-baby-silverdale-wa?utm_source=github&utm_medium=nurse-ratio-list) | American Traveler | Silverdale, WA | Dec 25 |
 | **1:1 to 1:3** | [Travel RN NICU — Spokane, WA — $2268 Est. Wkly - Spokane, WA](https://nursingjobs.now/jobs/armstaffing/travel-rn-nicu-spokane-wa-2268-est-wkly-spokane-wa?utm_source=github&utm_medium=nurse-ratio-list) | ARMStaffing | Spokane, WA | Dec 25 |
+| **1:6 to 1:7** | [Rehab - RN](https://nursingjobs.now/jobs/malone-healthcare/rehab-rn?utm_source=github&utm_medium=nurse-ratio-list) | Malone Healthcare | Lancaster, PA and 43 more | Dec 25 |
 | **1:6** | [Travel Registered Nurse - Medical Surgical Rehabilitation Floor - Tacoma, WA](https://nursingjobs.now/jobs/cross-country-healthcare/travel-registered-nurse-medical-surgical-rehabilitation-floor-tacoma-wa?utm_source=github&utm_medium=nurse-ratio-list) | Cross Country Healthcare | Tacoma, WA | Dec 24 |
 | **1:3** | [Travel RN - Emergency Dept - Pediatric ED - Tacoma, WA](https://nursingjobs.now/jobs/american-traveler/travel-rn-emergency-dept-pediatric-ed-tacoma-wa?utm_source=github&utm_medium=nurse-ratio-list) | American Traveler | Tacoma, WA | Dec 23 |
 | **1:4 to 1:5** | [Travel RN - Emergency Dept - Puyallup, WA](https://nursingjobs.now/jobs/american-traveler/travel-rn-emergency-dept-puyallup-wa?utm_source=github&utm_medium=nurse-ratio-list) | American Traveler | Puyallup, WA | Dec 23 |
@@ -65,12 +72,8 @@ Posted by staffing agencies, for a hospital their posting may not name.
 | **1:6** | [Travel Registered Nurse - Emergency Room - Chewelah, WA](https://nursingjobs.now/jobs/cross-country-healthcare/travel-registered-nurse-emergency-room-chewelah-wa?utm_source=github&utm_medium=nurse-ratio-list) | Cross Country Healthcare | Chewelah, WA | Dec 23 |
 | **1:2** | [Travel Registered Nurse - Intensive Care Unit - Olympia, WA](https://nursingjobs.now/jobs/cross-country-healthcare/travel-registered-nurse-intensive-care-unit-olympia-wa?utm_source=github&utm_medium=nurse-ratio-list) | Cross Country Healthcare | Olympia, WA | Dec 23 |
 | **1:4** | [Travel Registered Nurse - Progressive Care Unit - Auburn, WA](https://nursingjobs.now/jobs/cross-country-healthcare/travel-registered-nurse-progressive-care-unit-auburn-wa?utm_source=github&utm_medium=nurse-ratio-list) | Cross Country Healthcare | Auburn, WA | Dec 23 |
-| **1:2** | [RN, CVICU](https://nursingjobs.now/jobs/pulse-healthcare-services/rn-cvicu?utm_source=github&utm_medium=nurse-ratio-list) | Pulse Healthcare Services | Cape Girardeau, MO and 16 more | Dec 23 |
-| **1:3 to 1:4** | [RN, Orthopedics](https://nursingjobs.now/jobs/pulse-healthcare-services/rn-orthopedics?utm_source=github&utm_medium=nurse-ratio-list) | Pulse Healthcare Services | Seattle, WA and 7 more | Dec 23 |
 | **1:4** | [Travel RN - Emergency Dept - Tacoma, WA](https://nursingjobs.now/jobs/american-traveler/travel-rn-emergency-dept-tacoma-wa?utm_source=github&utm_medium=nurse-ratio-list) | American Traveler | Tacoma, WA | Dec 22 |
-| **1:1 to 1:2** | [Travel RN - ICU - Enumclaw, WA](https://nursingjobs.now/jobs/american-traveler/travel-rn-icu-enumclaw-wa?utm_source=github&utm_medium=nurse-ratio-list) | American Traveler | Enumclaw, WA | Dec 22 |
 | **1:4 to 1:5** | [Travel RN - Med/Surg - Oncology - Puyallup, WA](https://nursingjobs.now/jobs/american-traveler/travel-rn-med-surg-oncology-puyallup-wa?utm_source=github&utm_medium=nurse-ratio-list) | American Traveler | Puyallup, WA | Dec 22 |
-| **1:4** | [Travel Registered Nurse - Emergency Room - Spokane, WA](https://nursingjobs.now/jobs/cross-country-healthcare/travel-registered-nurse-emergency-room-spokane-wa?utm_source=github&utm_medium=nurse-ratio-list) | Cross Country Healthcare | Spokane, WA | Dec 22 |
 | **1:4** | [Travel Registered Nurse - Emergency Room - Tacoma, WA](https://nursingjobs.now/jobs/cross-country-healthcare/travel-registered-nurse-emergency-room-tacoma-wa?utm_source=github&utm_medium=nurse-ratio-list) | Cross Country Healthcare | Tacoma, WA | Dec 22 |
 | **1:4 to 1:5** | [Travel Registered Nurse - Medical Surgical Floor - Puyallup, WA](https://nursingjobs.now/jobs/cross-country-healthcare/travel-registered-nurse-medical-surgical-floor-puyallup-wa?utm_source=github&utm_medium=nurse-ratio-list) | Cross Country Healthcare | Puyallup, WA | Dec 22 |
 | **1:2** | [Travel RN - ICU - Kennewick, WA](https://nursingjobs.now/jobs/american-traveler/travel-rn-icu-kennewick-wa?utm_source=github&utm_medium=nurse-ratio-list) | American Traveler | Kennewick, WA | Dec 21 |
@@ -116,11 +119,11 @@ Posted by staffing agencies, for a hospital their posting may not name.
 | **1:4** | [Travel RN - Emergency Dept - Bellevue, WA](https://nursingjobs.now/jobs/american-traveler/travel-rn-emergency-dept-bellevue-wa?utm_source=github&utm_medium=nurse-ratio-list) | American Traveler | Bellevue, WA | Dec 8 |
 | **1:1 to 1:4** | [Travel RN - Labor & Delivery - Spokane, WA](https://nursingjobs.now/jobs/american-traveler/travel-rn-labor-delivery-spokane-wa?utm_source=github&utm_medium=nurse-ratio-list) | American Traveler | Spokane, WA | Dec 5 |
 | **1:1 to 1:5** | [Travel RN - ICU - Bellingham, WA](https://nursingjobs.now/jobs/american-traveler/travel-rn-icu-bellingham-wa?utm_source=github&utm_medium=nurse-ratio-list) | American Traveler | Bellingham, WA | Dec 4 |
-| **1:4** | [Travel RN - Telemetry - Progressive Care Unit - Tacoma, WA](https://nursingjobs.now/jobs/american-traveler/travel-rn-telemetry-progressive-care-unit-tacoma-wa?utm_source=github&utm_medium=nurse-ratio-list) | American Traveler | Tacoma, WA | Dec 3 |
 | **1:4** | [Travel Registered Nurse - Progressive Care Unit - Tacoma, WA](https://nursingjobs.now/jobs/cross-country-healthcare/travel-registered-nurse-progressive-care-unit-tacoma-wa?utm_source=github&utm_medium=nurse-ratio-list) | Cross Country Healthcare | Tacoma, WA | Dec 3 |
 | **1:4** | [Travel RN - Emergency Dept - Union Gap, WA](https://nursingjobs.now/jobs/american-traveler/travel-rn-emergency-dept-union-gap-wa?utm_source=github&utm_medium=nurse-ratio-list) | American Traveler | Union Gap, WA | Dec 2 |
 | **1:5** | [Travel RN - Med/Surg Tele - Olympia, WA](https://nursingjobs.now/jobs/american-traveler/travel-rn-med-surg-tele-olympia-wa?utm_source=github&utm_medium=nurse-ratio-list) | American Traveler | Olympia, WA | Nov 28 |
 | **1:2** | [Travel RN - ICU - Tacoma, WA](https://nursingjobs.now/jobs/american-traveler/travel-rn-icu-tacoma-wa?utm_source=github&utm_medium=nurse-ratio-list) | American Traveler | Tacoma, WA | Nov 25 |
 | **1:2** | [Travel Registered Nurse - Intensive Care Unit - Tacoma, WA](https://nursingjobs.now/jobs/cross-country-healthcare/travel-registered-nurse-intensive-care-unit-tacoma-wa?utm_source=github&utm_medium=nurse-ratio-list) | Cross Country Healthcare | Tacoma, WA | Nov 25 |
+| **1:4** | [Travel RN - Telemetry - Progressive Care Unit - Tacoma, WA](https://nursingjobs.now/jobs/american-traveler/travel-rn-telemetry-progressive-care-unit-tacoma-wa?utm_source=github&utm_medium=nurse-ratio-list) | American Traveler | Tacoma, WA | Nov 19 |
 
 [All states](../README.md#by-state)

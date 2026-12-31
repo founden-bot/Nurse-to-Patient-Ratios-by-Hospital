@@ -1,11 +1,11 @@
 ---
 title: "Nurse-to-Patient Ratios in District of Columbia"
-description: "What 11 open nursing jobs in District of Columbia say about how many patients one nurse gets, by unit and by hospital. Updated every day."
+description: "What 12 open nursing jobs in District of Columbia say about how many patients one nurse gets, by unit and by hospital. Updated every day."
 ---
 
 # Nurse-to-Patient Ratios in District of Columbia
 
-**11 open nursing jobs in District of Columbia state a ratio, 0 of them posted by the hospital or its health system. Updated Dec 30, 2026.**
+**12 open nursing jobs in District of Columbia state a ratio, 0 of them posted by the hospital or its health system. Updated Dec 31, 2026.**
 
 > A ratio here is what the posting says for that unit on the day it was posted, not a promise and not the hospital's average. A posting that gives one for days and another for nights is listed with its first, so open it. In the interview, ask what the ratio was on the last three shifts.
 
@@ -21,6 +21,7 @@ Posted by staffing agencies, for a hospital their posting may not name.
 
 | Ratio | Job | Employer | Where | Posted on |
 |---|---|---|---|---|
+| **1:3** | [Travel RN - Cath Lab - Electrophysiology (EP) - Washington, DC](https://nursingjobs.now/jobs/american-traveler/travel-rn-cath-lab-electrophysiology-ep-washington-dc?utm_source=github&utm_medium=nurse-ratio-list) | American Traveler | Washington, DC | Dec 30 |
 | **1:4 to 1:5** | [Travel RN - Telemetry - Intermediate Care - Washington, DC](https://nursingjobs.now/jobs/american-traveler/travel-rn-telemetry-intermediate-care-washington-dc?utm_source=github&utm_medium=nurse-ratio-list) | American Traveler | Washington, DC | Dec 28 |
 | **1:2** | [Travel RN - Surgical ICU - Washington, DC](https://nursingjobs.now/jobs/american-traveler/travel-rn-surgical-icu-washington-dc?utm_source=github&utm_medium=nurse-ratio-list) | American Traveler | Washington, DC | Dec 18 |
 | **1:5** | [Travel RN - Emergency Dept - Washington, DC](https://nursingjobs.now/jobs/american-traveler/travel-rn-emergency-dept-washington-dc?utm_source=github&utm_medium=nurse-ratio-list) | American Traveler | Washington, DC | Dec 10 |

@@ -5,7 +5,7 @@ description: "The nurse-to-patient ratios Novant Health states in 6 open nursing
 
 # Novant Health Nurse-to-Patient Ratios
 
-**Novant Health states 1:2 to 1:6 across 6 open nursing jobs in North Carolina. Updated Dec 30, 2026.**
+**Novant Health states 1:2 to 1:6 across 6 open nursing jobs in North Carolina. Updated Dec 31, 2026.**
 
 > A ratio here is what the posting says for that unit on the day it was posted, not a promise and not the hospital's average. A posting that gives one for days and another for nights is listed with its first, so open it. In the interview, ask what the ratio was on the last three shifts.
 

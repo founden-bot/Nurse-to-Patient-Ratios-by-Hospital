@@ -1,11 +1,11 @@
 ---
 title: "Nurse-to-Patient Ratios in Indiana"
-description: "What 56 open nursing jobs in Indiana say about how many patients one nurse gets, by unit and by hospital. Updated every day."
+description: "What 55 open nursing jobs in Indiana say about how many patients one nurse gets, by unit and by hospital. Updated every day."
 ---
 
 # Nurse-to-Patient Ratios in Indiana
 
-**56 open nursing jobs in Indiana state a ratio, 6 of them posted by the hospital or its health system. Updated Dec 30, 2026.**
+**55 open nursing jobs in Indiana state a ratio, 6 of them posted by the hospital or its health system. Updated Dec 31, 2026.**
 
 > A ratio here is what the posting says for that unit on the day it was posted, not a promise and not the hospital's average. A posting that gives one for days and another for nights is listed with its first, so open it. In the interview, ask what the ratio was on the last three shifts.
 
@@ -13,14 +13,14 @@ description: "What 56 open nursing jobs in Indiana say about how many patients o
 
 | Unit | Stated most often | Nine in ten postings within | Postings |
 |---|---|---|---:|
-| Intensive care (ICU) | **1:2** | 1:1 to 1:5 | 16 |
-| Step-down and progressive care | **1:3 to 1:4** | 1:3 to 1:6 | 9 |
+| Intensive care (ICU) | **1:1 to 1:3** | 1:1 to 1:5 | 14 |
+| Step-down and progressive care | **1:3 to 1:4** | 1:3 to 1:6 | 10 |
 | Telemetry | **1:5 to 1:6** | 1:3 to 1:7 | 9 |
-| Medical-surgical | **1:4 to 1:5** | 1:1 to 1:8 | 16 |
-| Emergency | **1:4** | 1:4 | 3 |
-| Operating room and perioperative | **1:1** | 1:1 to 1:2 | 3 |
-| Cardiac | **1:3 to 1:4** | 1:3 to 1:4 | 3 |
-| Rehabilitation | **1:6 to 1:8** | 1:6 to 1:8 | 3 |
+| Medical-surgical | **1:4 to 1:5** | 1:1 to 1:8 | 15 |
+| Operating room and perioperative | **1:1** | 1:1 to 1:2 | 4 |
+| Cardiac | **1:3 to 1:4** | 1:3 to 1:4 | 4 |
+| Oncology | **1:1 to 1:3** | 1:1 to 1:5 | 3 |
+| Rehabilitation | **1:6 to 1:8** | 1:6 to 1:8 | 4 |
 
 ## Posted by hospitals
 
@@ -29,7 +29,7 @@ description: "What 56 open nursing jobs in Indiana say about how many patients o
 | **1:3** | [Registered Nurse](https://nursingjobs.now/jobs/goshen-health/registered-nurse?utm_source=github&utm_medium=nurse-ratio-list) | Goshen Health | Goshen, IN | Dec 15 |
 | **1:3** | [Registered Nurse, PCU](https://nursingjobs.now/jobs/goshen-health/registered-nurse-pcu?utm_source=github&utm_medium=nurse-ratio-list) | Goshen Health | Goshen, IN | Dec 15 |
 | **1:3 to 1:4** | [Registered Nurse Cardiothoracic Stepdown](https://nursingjobs.now/jobs/ascension/registered-nurse-cardiothoracic-stepdown?utm_source=github&utm_medium=nurse-ratio-list) | Ascension | Indianapolis, IN | Dec 11 |
-| **1:3 to 1:4** | [Registered Nurse - Trauma Neuro Stepdown](https://nursingjobs.now/jobs/ascension/registered-nurse-trauma-neuro-stepdown?utm_source=github&utm_medium=nurse-ratio-list) | Ascension | Indianapolis, IN | Dec 11 |
+| **1:3 to 1:4** | [Registered Nurse Trauma Neuro Stepdown](https://nursingjobs.now/jobs/ascension/registered-nurse-trauma-neuro-stepdown?utm_source=github&utm_medium=nurse-ratio-list) | Ascension | Indianapolis, IN | Dec 11 |
 | **1:4** | [RN .6 Days W/O WLAF](https://nursingjobs.now/jobs/franciscan-health/rn-6-days-w-o-wlaf?utm_source=github&utm_medium=nurse-ratio-list) | Franciscan Health | Lafayette, IN | Dec 10 |
 | **1:5** | [RN .9 Nights Resource](https://nursingjobs.now/jobs/franciscan-health/rn-9-nights-resource?utm_source=github&utm_medium=nurse-ratio-list) | Franciscan Health | Lafayette, IN | Nov 20 |
 
@@ -39,35 +39,35 @@ Posted by staffing agencies, for a hospital their posting may not name.
 
 | Ratio | Job | Employer | Where | Posted on |
 |---|---|---|---|---|
-| **1:6 to 1:7** | [RN, Rehab](https://nursingjobs.now/jobs/pulse-healthcare-services/rn-rehab?utm_source=github&utm_medium=nurse-ratio-list) | Pulse Healthcare Services | Chesterfield, MO and 16 more | Dec 29 |
+| **1:6 to 1:7** | [Med Surg/Neuro - RN](https://nursingjobs.now/jobs/malone-healthcare/med-surg-neuro-rn?utm_source=github&utm_medium=nurse-ratio-list) | Malone Healthcare | Louisville, KY and 12 more | Dec 31 |
+| **1:1 to 1:3** | [Travel RN - Med/Surg - Bone Marrow Transplant/BMT - Indianapolis, IN](https://nursingjobs.now/jobs/american-traveler/travel-rn-med-surg-bone-marrow-transplant-bmt-indianapolis-in?utm_source=github&utm_medium=nurse-ratio-list) | American Traveler | Indianapolis, IN | Dec 30 |
+| **1:1 to 1:3** | [Travel RN - Neuro ICU - Evansville, IN](https://nursingjobs.now/jobs/american-traveler/travel-rn-neuro-icu-evansville-in?utm_source=github&utm_medium=nurse-ratio-list) | American Traveler | Evansville, IN | Dec 30 |
+| **1:4** | [RN, Oncology](https://nursingjobs.now/jobs/pulse-healthcare-services/rn-oncology?utm_source=github&utm_medium=nurse-ratio-list) | Pulse Healthcare Services | Portland, OR and 23 more | Dec 30 |
+| **1:2** | [RN, PACU](https://nursingjobs.now/jobs/pulse-healthcare-services/rn-pacu?utm_source=github&utm_medium=nurse-ratio-list) | Pulse Healthcare Services | Springfield, MO and 25 more | Dec 30 |
+| **1:6** | [RN, Rehab](https://nursingjobs.now/jobs/pulse-healthcare-services/rn-rehab?utm_source=github&utm_medium=nurse-ratio-list) | Pulse Healthcare Services | Arlington, TX and 17 more | Dec 30 |
 | **1:4** | [Travel Registered Nurse - Emergency Room - Franklin, IN](https://nursingjobs.now/jobs/cross-country-healthcare/travel-registered-nurse-emergency-room-franklin-in?utm_source=github&utm_medium=nurse-ratio-list) | Cross Country Healthcare | Franklin, IN | Dec 27 |
 | **1:5** | [Travel RN - Med/Surg Tele - Lebanon, IN](https://nursingjobs.now/jobs/american-traveler/travel-rn-med-surg-tele-lebanon-in?utm_source=github&utm_medium=nurse-ratio-list) | American Traveler | Lebanon, IN | Dec 26 |
-| **1:4 to 1:5** | [Med Surg/Neuro - RN](https://nursingjobs.now/jobs/malone-healthcare/med-surg-neuro-rn?utm_source=github&utm_medium=nurse-ratio-list) | Malone Healthcare | Lakewood, CO and 11 more | Dec 25 |
-| **1:2** | [PICU - RN](https://nursingjobs.now/jobs/malone-healthcare/picu-rn?utm_source=github&utm_medium=nurse-ratio-list) | Malone Healthcare | Atlanta, GA and 22 more | Dec 25 |
+| **1:6 to 1:7** | [Rehab - RN](https://nursingjobs.now/jobs/malone-healthcare/rehab-rn?utm_source=github&utm_medium=nurse-ratio-list) | Malone Healthcare | Lancaster, PA and 43 more | Dec 25 |
 | **1:4 to 1:5** | [Travel RN - Med/Surg - Evansville, IN](https://nursingjobs.now/jobs/american-traveler/travel-rn-med-surg-evansville-in?utm_source=github&utm_medium=nurse-ratio-list) | American Traveler | Evansville, IN | Dec 24 |
-| **1:6** | [Med Surg/Ortho - RN](https://nursingjobs.now/jobs/malone-healthcare/med-surg-ortho-rn?utm_source=github&utm_medium=nurse-ratio-list) | Malone Healthcare | Greensboro, NC and 11 more | Dec 24 |
 | **1:5** | [Travel Registered Nurse - Intensive Care Unit - Indianapolis, IN](https://nursingjobs.now/jobs/cross-country-healthcare/travel-registered-nurse-intensive-care-unit-indianapolis-in?utm_source=github&utm_medium=nurse-ratio-list) | Cross Country Healthcare | Indianapolis, IN | Dec 23 |
 | **1:1** | [Travel RN - ICU - Jeffersonville, IN](https://nursingjobs.now/jobs/american-traveler/travel-rn-icu-jeffersonville-in?utm_source=github&utm_medium=nurse-ratio-list) | American Traveler | Jeffersonville, IN | Dec 22 |
 | **1:1** | [Travel RN - Operating Room - Fort Wayne, IN](https://nursingjobs.now/jobs/american-traveler/travel-rn-operating-room-fort-wayne-in?utm_source=github&utm_medium=nurse-ratio-list) | American Traveler | Fort Wayne, IN | Dec 22 |
-| **1:2** | [Neuro ICU - RN](https://nursingjobs.now/jobs/malone-healthcare/neuro-icu-rn?utm_source=github&utm_medium=nurse-ratio-list) | Malone Healthcare | Phoenix, AZ and 17 more | Dec 22 |
 | **1:1** | [Travel Registered Nurse - Labor And Delivery Department - Fort Wayne, IN](https://nursingjobs.now/jobs/cross-country-healthcare/travel-registered-nurse-labor-and-delivery-department-fort-wayne-in?utm_source=github&utm_medium=nurse-ratio-list) | Cross Country Healthcare | Fort Wayne, IN | Dec 21 |
 | **1:1** | [Travel Registered Nurse - Labor And Delivery Department - Warsaw, IN](https://nursingjobs.now/jobs/cross-country-healthcare/travel-registered-nurse-labor-and-delivery-department-warsaw-in?utm_source=github&utm_medium=nurse-ratio-list) | Cross Country Healthcare | Warsaw, IN | Dec 21 |
 | **1:2** | [Travel Registered Nurse - Intensive Care Unit - Franklin, IN](https://nursingjobs.now/jobs/cross-country-healthcare/travel-registered-nurse-intensive-care-unit-franklin-in?utm_source=github&utm_medium=nurse-ratio-list) | Cross Country Healthcare | Franklin, IN | Dec 19 |
-| **1:1 to 1:2** | [CVICU - RN](https://nursingjobs.now/jobs/malone-healthcare/cvicu-rn?utm_source=github&utm_medium=nurse-ratio-list) | Malone Healthcare | Prescott, AZ and 43 more | Dec 19 |
 | **1:2** | [Travel RN - ICU - Kokomo, IN](https://nursingjobs.now/jobs/american-traveler/travel-rn-icu-kokomo-in?utm_source=github&utm_medium=nurse-ratio-list) | American Traveler | Kokomo, IN | Dec 18 |
 | **1:4 to 1:5** | [Travel RN - Med/Surg - Oncology - Muncie, IN](https://nursingjobs.now/jobs/american-traveler/travel-rn-med-surg-oncology-muncie-in?utm_source=github&utm_medium=nurse-ratio-list) | American Traveler | Muncie, IN | Dec 18 |
 | **1:5** | [Licensed Practical Nurse - Psychiatric](https://nursingjobs.now/jobs/amn-healthcare/licensed-practical-nurse-psychiatric?utm_source=github&utm_medium=nurse-ratio-list) | AMN Healthcare | Albion, IN | Dec 18 |
 | **1:2** | [Travel Registered Nurse - Intensive Care Unit - Kokomo, IN](https://nursingjobs.now/jobs/cross-country-healthcare/travel-registered-nurse-intensive-care-unit-kokomo-in?utm_source=github&utm_medium=nurse-ratio-list) | Cross Country Healthcare | Kokomo, IN | Dec 18 |
 | **1:6** | [Travel RN - Med/Surg - Carmel, IN](https://nursingjobs.now/jobs/american-traveler/travel-rn-med-surg-carmel-in?utm_source=github&utm_medium=nurse-ratio-list) | American Traveler | Carmel, IN | Dec 17 |
 | **1:1 to 1:4** | [Travel Registered Nurse - Intensive Care Unit - Lafayette, IN](https://nursingjobs.now/jobs/cross-country-healthcare/travel-registered-nurse-intensive-care-unit-lafayette-in?utm_source=github&utm_medium=nurse-ratio-list) | Cross Country Healthcare | Lafayette, IN | Dec 17 |
+| **1:3 to 1:4** | [RN Cardiac Stepdown - Newburgh, IN](https://nursingjobs.now/jobs/ghr-healthcare-llc/rn-cardiac-stepdown-newburgh-in?utm_source=github&utm_medium=nurse-ratio-list) | GHR Healthcare | Newburgh, IN | Dec 17 |
 | **1:4** | [Travel RN Cardiac Stepdown- Evansville, Indiana - Evansville, IN](https://nursingjobs.now/jobs/ghr-healthcare/travel-rn-cardiac-stepdown-evansville-indiana-evansville-in?utm_source=github&utm_medium=nurse-ratio-list) | GHR Healthcare | Evansville, IN | Dec 17 |
 | **1:3 to 1:4** | [Travel RN Cardiac Stepdown- Newburgh, Indiana - Newburgh, IN](https://nursingjobs.now/jobs/ghr-healthcare/travel-rn-cardiac-stepdown-newburgh-indiana-newburgh-in?utm_source=github&utm_medium=nurse-ratio-list) | GHR Healthcare | Newburgh, IN | Dec 17 |
 | **1:5 to 1:7** | [Travel RN Med/Surg Tele- Evansville, Indiana - Evansville, IN](https://nursingjobs.now/jobs/ghr-healthcare/travel-rn-med-surg-tele-evansville-indiana-evansville-in?utm_source=github&utm_medium=nurse-ratio-list) | GHR Healthcare | Evansville, IN | Dec 17 |
-| **1:2** | [Travel RN - ICU - Seymour, IN](https://nursingjobs.now/jobs/american-traveler/travel-rn-icu-seymour-in?utm_source=github&utm_medium=nurse-ratio-list) | American Traveler | Seymour, IN | Dec 16 |
 | **1:1 to 1:4** | [Travel RN - ICU - Lafayette, IN](https://nursingjobs.now/jobs/american-traveler/travel-rn-icu-lafayette-in?utm_source=github&utm_medium=nurse-ratio-list) | American Traveler | Lafayette, IN | Dec 15 |
 | **1:5 to 1:6** | [Travel RN - Telemetry - Progressive Care Unit - Lafayette, IN](https://nursingjobs.now/jobs/american-traveler/travel-rn-telemetry-progressive-care-unit-lafayette-in?utm_source=github&utm_medium=nurse-ratio-list) | American Traveler | Lafayette, IN | Dec 15 |
 | **1:4** | [Travel RN - Emergency Dept - Muncie, IN](https://nursingjobs.now/jobs/american-traveler/travel-rn-emergency-dept-muncie-in?utm_source=github&utm_medium=nurse-ratio-list) | American Traveler | Muncie, IN | Dec 14 |
-| **1:1 to 1:3** | [Travel RN - Med/Surg - Bone Marrow Transplant/BMT - Indianapolis, IN](https://nursingjobs.now/jobs/american-traveler/travel-rn-med-surg-bone-marrow-transplant-bmt-indianapolis-in?utm_source=github&utm_medium=nurse-ratio-list) | American Traveler | Indianapolis, IN | Dec 14 |
 | **1:4 to 1:6** | [Travel Registered Nurse - Medical Surgical Floor - Indianapolis, IN](https://nursingjobs.now/jobs/cross-country-healthcare/travel-registered-nurse-medical-surgical-floor-indianapolis-in?utm_source=github&utm_medium=nurse-ratio-list) | Cross Country Healthcare | Indianapolis, IN | Dec 14 |
 | **1:4 to 1:5** | [Travel Registered Nurse - Medical Surgical Floor - Newburgh, IN](https://nursingjobs.now/jobs/cross-country-healthcare/travel-registered-nurse-medical-surgical-floor-newburgh-in?utm_source=github&utm_medium=nurse-ratio-list) | Cross Country Healthcare | Newburgh, IN | Dec 14 |
 | **1:2** | [Travel RN - PACU - Indianapolis, IN](https://nursingjobs.now/jobs/american-traveler/travel-rn-pacu-indianapolis-in?utm_source=github&utm_medium=nurse-ratio-list) | American Traveler | Indianapolis, IN | Dec 13 |
@@ -78,7 +78,6 @@ Posted by staffing agencies, for a hospital their posting may not name.
 | **1:3** | [Travel Registered Nurse - Intensive Care Unit Neurological - Newburgh, IN](https://nursingjobs.now/jobs/cross-country-healthcare/travel-registered-nurse-intensive-care-unit-neurological-newburgh-in?utm_source=github&utm_medium=nurse-ratio-list) | Cross Country Healthcare | Newburgh, IN | Dec 11 |
 | **1:5 to 1:6** | [Travel RN - Med/Surg - Bedford, IN](https://nursingjobs.now/jobs/american-traveler/travel-rn-med-surg-bedford-in?utm_source=github&utm_medium=nurse-ratio-list) | American Traveler | Bedford, IN | Dec 8 |
 | **1:5 to 1:6** | [Travel RN - Med/Surg Tele - Bedford, IN](https://nursingjobs.now/jobs/american-traveler/travel-rn-med-surg-tele-bedford-in?utm_source=github&utm_medium=nurse-ratio-list) | American Traveler | Bedford, IN | Dec 8 |
-| **1:4** | [Travel RN - Emergency Dept - Fort Wayne, IN](https://nursingjobs.now/jobs/american-traveler/travel-rn-emergency-dept-fort-wayne-in?utm_source=github&utm_medium=nurse-ratio-list) | American Traveler | Fort Wayne, IN | Dec 7 |
 | **1:6** | [Travel RN - Med/Surg - Orthopedics - Newburgh, IN](https://nursingjobs.now/jobs/american-traveler/travel-rn-med-surg-orthopedics-newburgh-in?utm_source=github&utm_medium=nurse-ratio-list) | American Traveler | Newburgh, IN | Dec 7 |
 | **1:6 to 1:8** | [Travel RN - Rehab - In Patient - Evansville, IN](https://nursingjobs.now/jobs/american-traveler/travel-rn-rehab-in-patient-evansville-in?utm_source=github&utm_medium=nurse-ratio-list) | American Traveler | Evansville, IN | Dec 7 |
 | **1:6 to 1:8** | [Travel Registered Nurse - Medical Surgical Rehabilitation Floor - Evansville, IN](https://nursingjobs.now/jobs/cross-country-healthcare/travel-registered-nurse-medical-surgical-rehabilitation-floor-evansville-in?utm_source=github&utm_medium=nurse-ratio-list) | Cross Country Healthcare | Evansville, IN | Dec 7 |

@@ -5,7 +5,7 @@ description: "The nurse-to-patient ratios Cleveland Clinic states in 3 open nurs
 
 # Cleveland Clinic Nurse-to-Patient Ratios
 
-**Cleveland Clinic states 1:2 to 1:3 across 3 open nursing jobs in Ohio. Updated Dec 30, 2026.**
+**Cleveland Clinic states 1:2 to 1:3 across 3 open nursing jobs in Ohio. Updated Dec 31, 2026.**
 
 > A ratio here is what the posting says for that unit on the day it was posted, not a promise and not the hospital's average. A posting that gives one for days and another for nights is listed with its first, so open it. In the interview, ask what the ratio was on the last three shifts.
 

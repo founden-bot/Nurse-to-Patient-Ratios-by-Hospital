@@ -1,11 +1,11 @@
 ---
 title: "Denver Health Nurse-to-Patient Ratios"
-description: "The nurse-to-patient ratios Denver Health states in 12 open nursing jobs, by unit. Updated every day."
+description: "The nurse-to-patient ratios Denver Health states in 13 open nursing jobs, by unit. Updated every day."
 ---
 
 # Denver Health Nurse-to-Patient Ratios
 
-**Denver Health states 1:2 to 1:8 across 12 open nursing jobs in Colorado. Updated Dec 30, 2026.**
+**Denver Health states 1:2 to 1:8 across 13 open nursing jobs in Colorado. Updated Dec 31, 2026.**
 
 > A ratio here is what the posting says for that unit on the day it was posted, not a promise and not the hospital's average. A posting that gives one for days and another for nights is listed with its first, so open it. In the interview, ask what the ratio was on the last three shifts.
 
@@ -18,7 +18,8 @@ description: "The nurse-to-patient ratios Denver Health states in 12 open nursin
 
 ## The jobs, in the postings' own words
 
-- **1:6 to 1:8** [Registered Nurse (RN) Supervisor - Lactation](https://nursingjobs.now/jobs/denver-health/registered-nurse-rn-supervisor-lactation?utm_source=github&utm_medium=nurse-ratio-list), Denver, CO, posted Dec 28: "... 300 deliveries per month. The nurse-to-patient ratio is 1:6-8, and a CNA in the nursery. Mom/baby nurses also act as “admit” RNs for all ..."
+- **1:3** [Registered Nurse (RN) - Progressive Care Unit (PCU) - Rotating](https://nursingjobs.now/jobs/denver-health/registered-nurse-rn-progressive-care-unit-pcu-rotating?utm_source=github&utm_medium=nurse-ratio-list), Denver, CO, posted Dec 30: "On an average day, 26 beds are designated as PCU level with a 1:3 nurse to patient ratio and 4 beds are designated as ICU level, which is 1:2 or 1:1"
+- **1:6 to 1:8** [Registered Nurse (RN) Lactation Supervisor - Inpatient](https://nursingjobs.now/jobs/denver-health/registered-nurse-rn-lactation-supervisor-inpatient?utm_source=github&utm_medium=nurse-ratio-list), Denver, CO, posted Dec 28: "... 300 deliveries per month. The nurse-to-patient ratio is 1:6-8, and a CNA in the nursery. Mom/baby nurses also act as “admit” RNs for all ..."
 - **1:4 to 1:5** [Licensed Practical Nurse (LPN) - Oasis/Transitional Care Unit](https://nursingjobs.now/jobs/denver-health/licensed-practical-nurse-lpn-oasis-transitional-care-unit?utm_source=github&utm_medium=nurse-ratio-list), Denver, CO, posted Dec 23: "... RN/LPN/CNA partnership. The nurse-to-patient ratio (RN/LPN) are 1:4 – 1:5. CNA staffing ratios are 1:7. Job Summary Under close supervision of ..."
 - **1:2** [Registered Nurse - Peds/PICU - PRN](https://nursingjobs.now/jobs/denver-health/registered-nurse-peds-picu-prn?utm_source=github&utm_medium=nurse-ratio-list), Denver, CO, posted Dec 23: "including ventilated patients. The nurse-to-patient ratio is 1:2. Denver Health is designated as a Level II Pediatric Trauma Center by the American"
 - **1:2** [Registered Nurse (RN) Medical ICU (MICU) - Rotating](https://nursingjobs.now/jobs/denver-health/registered-nurse-rn-medical-icu-micu-rotating?utm_source=github&utm_medium=nurse-ratio-list), Denver, CO, posted Dec 14: "Life Support (ECLS). The standard nurse-to-patient ratio is 1:2 with the most critical patients being cared for on a 1:1 basis. We pride ourselves on"

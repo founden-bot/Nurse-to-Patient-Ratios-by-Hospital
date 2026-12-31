@@ -1,11 +1,11 @@
 ---
 title: "Nurse-to-Patient Ratios in Georgia"
-description: "What 71 open nursing jobs in Georgia say about how many patients one nurse gets, by unit and by hospital. Updated every day."
+description: "What 85 open nursing jobs in Georgia say about how many patients one nurse gets, by unit and by hospital. Updated every day."
 ---
 
 # Nurse-to-Patient Ratios in Georgia
 
-**71 open nursing jobs in Georgia state a ratio, 20 of them posted by the hospital or its health system. Updated Dec 30, 2026.**
+**85 open nursing jobs in Georgia state a ratio, 20 of them posted by the hospital or its health system. Updated Dec 31, 2026.**
 
 > A ratio here is what the posting says for that unit on the day it was posted, not a promise and not the hospital's average. A posting that gives one for days and another for nights is listed with its first, so open it. In the interview, ask what the ratio was on the last three shifts.
 
@@ -13,11 +13,12 @@ description: "What 71 open nursing jobs in Georgia say about how many patients o
 
 | Unit | Stated most often | Nine in ten postings within | Postings |
 |---|---|---|---:|
-| Intensive care (ICU) | **1:2** | 1:1 to 1:6 | 6 |
-| Step-down and progressive care | **1:3** | 1:3 to 1:6 | 14 |
-| Telemetry | **1:4** | 1:4 to 1:7 | 9 |
+| Intensive care (ICU) | **1:2 to 1:3** | 1:1 to 1:6 | 10 |
+| Step-down and progressive care | **1:4** | 1:3 to 1:6 | 19 |
+| Telemetry | **1:4** | 1:4 to 1:7 | 10 |
 | Medical-surgical | **1:6** | 1:4 to 1:7 | 25 |
-| Emergency | **1:4** | 1:4 to 1:5 | 10 |
+| Emergency | **1:4** | 1:4 to 1:5 | 11 |
+| Labor and delivery, postpartum | **1:1** | 1:1 to 1:3 | 3 |
 | Cardiac | **1:3** | 1:1 to 1:6 | 9 |
 
 ## Posted by hospitals
@@ -51,25 +52,39 @@ Posted by staffing agencies, for a hospital their posting may not name.
 
 | Ratio | Job | Employer | Where | Posted on |
 |---|---|---|---|---|
+| **1:6 to 1:7** | [Travel RN MedSurg/Tele — Statesboro, GA — $1819 Est. Wkly - Statesboro, GA](https://nursingjobs.now/jobs/armstaffing/travel-rn-medsurg-tele-statesboro-ga-1819-est-wkly-statesboro-ga?utm_source=github&utm_medium=nurse-ratio-list) | ARMStaffing | Statesboro, GA | Dec 31 |
+| **1:3 to 1:4** | [IMC/PCU/Stepdown - RN](https://nursingjobs.now/jobs/malone-healthcare/imc-pcu-stepdown-rn?utm_source=github&utm_medium=nurse-ratio-list) | Malone Healthcare | Atlanta, GA and 200 more | Dec 31 |
+| **1:3 to 1:4** | [RN ER](https://nursingjobs.now/jobs/alliance-services-inc/rn-er?utm_source=github&utm_medium=nurse-ratio-list) | Alliance Services Inc (ASI) | Grafton, WI and 11 more | Dec 30 |
+| **1:1 to 1:4** | [Travel RN - ICU - Fayetteville, GA](https://nursingjobs.now/jobs/american-traveler/travel-rn-icu-fayetteville-ga?utm_source=github&utm_medium=nurse-ratio-list) | American Traveler | Fayetteville, GA | Dec 30 |
+| **1:6** | [Travel RN - ICU Float - Cartersville, GA](https://nursingjobs.now/jobs/american-traveler/travel-rn-icu-float-cartersville-ga?utm_source=github&utm_medium=nurse-ratio-list) | American Traveler | Cartersville, GA | Dec 30 |
+| **1:4** | [Travel RN - Telemetry - Progressive Care Unit - Vidalia, GA](https://nursingjobs.now/jobs/american-traveler/travel-rn-telemetry-progressive-care-unit-vidalia-ga?utm_source=github&utm_medium=nurse-ratio-list) | American Traveler | Vidalia, GA | Dec 30 |
+| **1:3** | [Registered Nurse – Infusion - Intravenous Therapy N](https://nursingjobs.now/jobs/amn-healthcare/registered-nurse-infusion-intravenous-therapy-n?utm_source=github&utm_medium=nurse-ratio-list) | AMN Healthcare | Atlanta, GA and 4 more | Dec 30 |
+| **1:5** | [Travel Registered Nurse - Emergency Room - Augusta, GA](https://nursingjobs.now/jobs/cross-country-healthcare/travel-registered-nurse-emergency-room-augusta-ga?utm_source=github&utm_medium=nurse-ratio-list) | Cross Country Healthcare | Augusta, GA | Dec 30 |
+| **1:5** | [Registered Nurse Emergency Room - Augusta, GA](https://nursingjobs.now/jobs/ideal-hire/registered-nurse-emergency-room-augusta-ga?utm_source=github&utm_medium=nurse-ratio-list) | iDEAL Hire | Augusta, GA | Dec 30 |
+| **1:4** | [Travel Progressive Care Unit RN - Vidalia, GA](https://nursingjobs.now/jobs/procare-usa/travel-progressive-care-unit-rn-vidalia-ga?utm_source=github&utm_medium=nurse-ratio-list) | ProCare USA | Vidalia, GA | Dec 30 |
+| **1:1 to 1:2** | [RN, ICU](https://nursingjobs.now/jobs/pulse-healthcare-services/rn-icu?utm_source=github&utm_medium=nurse-ratio-list) | Pulse Healthcare Services | Salem, OR and 105 more | Dec 30 |
+| **1:4** | [RN, Oncology](https://nursingjobs.now/jobs/pulse-healthcare-services/rn-oncology?utm_source=github&utm_medium=nurse-ratio-list) | Pulse Healthcare Services | Portland, OR and 23 more | Dec 30 |
+| **1:1** | [Travel RN: ICU - Fayetteville, GA](https://nursingjobs.now/jobs/wellspring-one/travel-rn-icu-fayetteville-ga?utm_source=github&utm_medium=nurse-ratio-list) | Wellspring One | Fayetteville, GA | Dec 30 |
+| **1:2 to 1:3** | [Travel RN: ICU - Stockbridge, GA](https://nursingjobs.now/jobs/wellspring-one/travel-rn-icu-stockbridge-ga?utm_source=github&utm_medium=nurse-ratio-list) | Wellspring One | Stockbridge, GA | Dec 30 |
+| **1:4 to 1:6** | [RN Stepdown](https://nursingjobs.now/jobs/alliance-services-inc/rn-stepdown?utm_source=github&utm_medium=nurse-ratio-list) | Alliance Services Inc (ASI) | Macon, GA and 7 more | Dec 29 |
 | **1:4** | [Travel RN - Emergency Dept - Augusta, GA](https://nursingjobs.now/jobs/american-traveler/travel-rn-emergency-dept-augusta-ga?utm_source=github&utm_medium=nurse-ratio-list) | American Traveler | Augusta, GA | Dec 29 |
 | **1:2 to 1:3** | [Travel RN - ICU - Augusta, GA](https://nursingjobs.now/jobs/american-traveler/travel-rn-icu-augusta-ga?utm_source=github&utm_medium=nurse-ratio-list) | American Traveler | Augusta, GA | Dec 29 |
-| **1:1 to 1:3** | [Travel RN - ICU - Fayetteville, GA](https://nursingjobs.now/jobs/american-traveler/travel-rn-icu-fayetteville-ga?utm_source=github&utm_medium=nurse-ratio-list) | American Traveler | Fayetteville, GA | Dec 29 |
 | **1:5 to 1:6** | [Travel RN - Med/Surg - Augusta, GA](https://nursingjobs.now/jobs/american-traveler/travel-rn-med-surg-augusta-ga?utm_source=github&utm_medium=nurse-ratio-list) | American Traveler | Augusta, GA | Dec 29 |
 | **1:6 to 1:7** | [Travel RN - Med/Surg Tele - Statesboro, GA](https://nursingjobs.now/jobs/american-traveler/travel-rn-med-surg-tele-statesboro-ga?utm_source=github&utm_medium=nurse-ratio-list) | American Traveler | Statesboro, GA | Dec 29 |
 | **1:4** | [Travel RN - Telemetry - Progressive Care Unit - Augusta, GA](https://nursingjobs.now/jobs/american-traveler/travel-rn-telemetry-progressive-care-unit-augusta-ga?utm_source=github&utm_medium=nurse-ratio-list) | American Traveler | Augusta, GA | Dec 29 |
 | **1:4 to 1:6** | [Travel RN - Telemetry - Progressive Care Unit - Macon, GA](https://nursingjobs.now/jobs/american-traveler/travel-rn-telemetry-progressive-care-unit-macon-ga?utm_source=github&utm_medium=nurse-ratio-list) | American Traveler | Macon, GA | Dec 29 |
 | **1:4 to 1:6** | [Travel Registered Nurse - Progressive Care Unit - Macon, GA](https://nursingjobs.now/jobs/cross-country-healthcare/travel-registered-nurse-progressive-care-unit-macon-ga?utm_source=github&utm_medium=nurse-ratio-list) | Cross Country Healthcare | Macon, GA | Dec 29 |
-| **1:7** | [Med Surg/Tele - RN](https://nursingjobs.now/jobs/malone-healthcare/med-surg-tele-rn?utm_source=github&utm_medium=nurse-ratio-list) | Malone Healthcare | Chesapeake, VA and 107 more | Dec 29 |
-| **1:4** | [RN, Float Pool](https://nursingjobs.now/jobs/pulse-healthcare-services/rn-float-pool?utm_source=github&utm_medium=nurse-ratio-list) | Pulse Healthcare Services | Los Angeles, CA and 31 more | Dec 29 |
 | **1:1 to 1:2** | [RN, PICU](https://nursingjobs.now/jobs/pulse-healthcare-services/rn-picu?utm_source=github&utm_medium=nurse-ratio-list) | Pulse Healthcare Services | Cincinnati, OH and 10 more | Dec 29 |
+| **1:4** | [Travel RN: ER - Snellville, GA](https://nursingjobs.now/jobs/wellspring-one/travel-rn-er-snellville-ga?utm_source=github&utm_medium=nurse-ratio-list) | Wellspring One | Snellville, GA | Dec 29 |
+| **1:2 to 1:3** | [Travel RN: Float - Augusta, GA](https://nursingjobs.now/jobs/wellspring-one/travel-rn-float-augusta-ga?utm_source=github&utm_medium=nurse-ratio-list) | Wellspring One | Augusta, GA | Dec 29 |
+| **1:6** | [Travel RN: MS - Augusta, GA](https://nursingjobs.now/jobs/wellspring-one/travel-rn-ms-augusta-ga?utm_source=github&utm_medium=nurse-ratio-list) | Wellspring One | Augusta, GA | Dec 29 |
+| **1:4** | [Travel RN: PCU/Stepdown - Augusta, GA](https://nursingjobs.now/jobs/wellspring-one/travel-rn-pcu-stepdown-augusta-ga?utm_source=github&utm_medium=nurse-ratio-list) | Wellspring One | Augusta, GA | Dec 29 |
 | **1:6** | [Travel RN - Med/Surg - Albany, GA](https://nursingjobs.now/jobs/american-traveler/travel-rn-med-surg-albany-ga?utm_source=github&utm_medium=nurse-ratio-list) | American Traveler | Albany, GA | Dec 28 |
 | **1:6** | [Travel Registered Nurse - Medical Surgical Floor - Albany, GA](https://nursingjobs.now/jobs/cross-country-healthcare/travel-registered-nurse-medical-surgical-floor-albany-ga?utm_source=github&utm_medium=nurse-ratio-list) | Cross Country Healthcare | Albany, GA | Dec 28 |
+| **1:3** | [Mother Baby/Postpartum - RN](https://nursingjobs.now/jobs/malone-healthcare/mother-baby-postpartum-rn?utm_source=github&utm_medium=nurse-ratio-list) | Malone Healthcare | Arlington, TX and 28 more | Dec 28 |
 | **1:4** | [Travel RN PCU — Augusta, GA — $1637 Est. Wkly - Augusta, GA](https://nursingjobs.now/jobs/armstaffing/travel-rn-pcu-augusta-ga-1637-est-wkly-augusta-ga?utm_source=github&utm_medium=nurse-ratio-list) | ARMStaffing | Augusta, GA | Dec 27 |
-| **1:2** | [PICU - RN](https://nursingjobs.now/jobs/malone-healthcare/picu-rn?utm_source=github&utm_medium=nurse-ratio-list) | Malone Healthcare | Atlanta, GA and 22 more | Dec 25 |
 | **1:2 to 1:3** | [Travel RN - ICU - Stockbridge, GA](https://nursingjobs.now/jobs/american-traveler/travel-rn-icu-stockbridge-ga?utm_source=github&utm_medium=nurse-ratio-list) | American Traveler | Stockbridge, GA | Dec 24 |
 | **1:2** | [Travel RN - Pediatric ICU - Atlanta, GA](https://nursingjobs.now/jobs/american-traveler/travel-rn-pediatric-icu-atlanta-ga?utm_source=github&utm_medium=nurse-ratio-list) | American Traveler | Atlanta, GA | Dec 24 |
-| **1:2** | [NICU - RN](https://nursingjobs.now/jobs/malone-healthcare/nicu-rn?utm_source=github&utm_medium=nurse-ratio-list) | Malone Healthcare | East Stroudsburg, PA and 52 more | Dec 24 |
-| **1:5** | [Travel Registered Nurse - Emergency Room - Augusta, GA](https://nursingjobs.now/jobs/cross-country-healthcare/travel-registered-nurse-emergency-room-augusta-ga?utm_source=github&utm_medium=nurse-ratio-list) | Cross Country Healthcare | Augusta, GA | Dec 21 |
 | **1:4** | [Travel Registered Nurse - Emergency Room - Savannah, GA](https://nursingjobs.now/jobs/cross-country-healthcare/travel-registered-nurse-emergency-room-savannah-ga?utm_source=github&utm_medium=nurse-ratio-list) | Cross Country Healthcare | Savannah, GA | Dec 21 |
 | **1:4 to 1:6** | [Travel Registered Nurse - Medical Surgical With Telemetry - Macon, GA](https://nursingjobs.now/jobs/cross-country-healthcare/travel-registered-nurse-medical-surgical-with-telemetry-macon-ga?utm_source=github&utm_medium=nurse-ratio-list) | Cross Country Healthcare | Macon, GA | Dec 21 |
 | **1:6** | [Travel Med-Surg Registered Nurse (RN) - Albany, GA](https://nursingjobs.now/jobs/soliant-health/travel-med-surg-registered-nurse-rn-albany-ga?utm_source=github&utm_medium=nurse-ratio-list) | Soliant Health | Albany, GA | Dec 20 |
