@@ -2,7 +2,7 @@
 
 How many patients one nurse gets, by hospital and by unit, as US hospitals and staffing agencies state it in their own open job postings.
 
-**318 open jobs at 62 hospitals and health systems, and 1,838 travel and contract assignments, state a ratio. Updated Dec 31, 2026.**
+**307 open jobs at 63 hospitals and health systems, and 2,129 travel and contract assignments, state a ratio. Updated Jan 1, 2027.**
 
 [NursingJobs.Now](https://nursingjobs.now/nurse-to-patient-ratios?utm_source=github&utm_medium=nurse-ratio-list) reads the postings every night, and this list follows. Every ratio opens the posting it comes from.
 
@@ -14,18 +14,17 @@ The fewest and the most patients per nurse the employer's open postings state. A
 
 | Hospital or health system | ICU | Step-down | Telemetry | Med-surg | ER | Other or several units | Jobs |
 |---|---|---|---|---|---|---|---:|
-| [Baylor Scott & White Health](hospitals/baylor-scott-and-white-health.md) | 1:1 to 1:3 | 1:3 to 1:5 | 1:3 to 1:5 | 1:4 to 1:5 | 1:3 to 1:5 | 1:1 to 1:5 | 45 |
-| [Spartanburg Regional Healthcare System](hospitals/spartanburg-regional-healthcare-system.md) | 1:2 to 1:3 | 1:3 to 1:5 | 1:3 to 1:5 | 1:4 to 1:6 | 1:4 | 1:4 to 1:5 | 35 |
-| [Sentara Health](hospitals/sentara-health.md) | 1:1 to 1:3 | 1:4 to 1:5 | 1:6 | 1:4 to 1:6 |  | 1:1 to 1:6 | 16 |
+| [Spartanburg Regional Healthcare System](hospitals/spartanburg-regional-healthcare-system.md) | 1:1 to 1:3 | 1:3 to 1:5 | 1:3 to 1:5 | 1:4 to 1:6 | 1:4 | 1:4 to 1:5 | 36 |
+| [Baylor Scott & White Health](hospitals/baylor-scott-and-white-health.md) | 1:1 to 1:3 | 1:3 to 1:5 | 1:3 to 1:5 | 1:4 to 1:5 | 1:3 to 1:5 | 1:1 to 1:5 | 29 |
+| [Sentara Health](hospitals/sentara-health.md) | 1:1 to 1:3 | 1:4 to 1:5 | 1:6 | 1:4 to 1:6 |  | 1:1 to 1:6 | 18 |
 | [Vanderbilt University Medical Center](hospitals/vanderbilt-university-medical-center.md) | 1:2 | 1:2 to 1:5 |  | 1:5 to 1:6 |  | 1:2 to 1:6 | 16 |
+| [LifePoint Health](hospitals/lifepoint-health.md) | 1:2 to 1:3 | 1:3 to 1:5 | 1:5 to 1:6 | 1:5 to 1:6 | 1:4 | 1:1 to 1:6 | 15 |
 | [Denver Health](hospitals/denver-health.md) | 1:2 | 1:3 |  | 1:4 to 1:6 |  | 1:2 to 1:8 | 13 |
 | [Emory Healthcare](hospitals/emory-healthcare.md) |  | 1:3 |  | 1:4 |  | 1:2 to 1:4 | 12 |
-| [LifePoint Health](hospitals/lifepoint-health.md) | 1:2 | 1:3 to 1:5 | 1:5 to 1:6 | 1:5 to 1:6 |  | 1:1 to 1:6 | 12 |
 | [Cape Fear Valley Health](hospitals/cape-fear-valley-health.md) |  | 1:4 | 1:5 | 1:4 to 1:6 |  | 1:5 | 9 |
 | [Adena Health System](hospitals/adena-health-system.md) | 1:1 to 1:2 | 1:3 to 1:4 |  | 1:5 to 1:6 |  |  | 8 |
 | [Banner Health](hospitals/banner-health.md) | 1:1 to 1:2 | 1:3 to 1:6 |  |  |  |  | 8 |
 | [SolutionHealth](hospitals/solutionhealth.md) |  | 1:3 to 1:4 |  |  |  | 1:4 | 8 |
-| [Texas Health Resources](hospitals/texas-health-resources.md) | 1:2 | 1:3 to 1:4 | 1:4 to 1:5 | 1:4 to 1:5 | 1:4 |  | 8 |
 | [Advocate Health](hospitals/advocate-health.md) |  | 1:2 to 1:4 | 1:4 to 1:5 | 1:5 |  | 1:4 | 7 |
 | [OHSU](hospitals/ohsu.md) | 1:1 to 1:2 |  |  |  | 1:1 to 1:5 | 1:3 | 7 |
 | [Novant Health](hospitals/novant-health.md) | 1:2 |  | 1:5 |  |  | 1:4 to 1:6 | 6 |
@@ -33,18 +32,18 @@ The fewest and the most patients per nurse the employer's open postings state. A
 | [Duke Health](hospitals/duke-health.md) |  | 1:3 to 1:5 |  | 1:3 to 1:5 |  | 1:1 to 1:3 | 5 |
 | [Fairview Health Services](hospitals/fairview-health-services.md) | 1:1 to 1:2 | 1:2 to 1:3 |  |  | 1:4 to 1:5 | 1:2 to 1:4 | 5 |
 | [MUSC Health](hospitals/musc-health.md) | 1:1 to 1:4 |  |  |  |  | 1:4 to 1:5 | 5 |
-| [Trinity Health](hospitals/trinity-health.md) | 1:1 to 1:3 |  |  |  | 1:4 | 1:1 to 1:2 | 5 |
+| [Texas Health Resources](hospitals/texas-health-resources.md) | 1:2 | 1:3 to 1:4 | 1:4 to 1:5 | 1:4 to 1:5 | 1:4 |  | 5 |
+| [Trinity Health](hospitals/trinity-health.md) | 1:1 to 1:3 |  |  |  |  | 1:1 to 1:2 | 5 |
 | [Beth Israel Lahey Health](hospitals/beth-israel-lahey-health.md) | 1:1 to 1:2 | 1:3 |  |  |  | 1:4 | 4 |
 | [CommonSpirit Health](hospitals/commonspirit-health.md) | 1:1 to 1:2 |  | 1:5 | 1:5 to 1:6 |  | 1:1 to 1:3 | 4 |
+| [Corewell Health](hospitals/corewell-health.md) | 1:2 |  |  |  |  | 1:7 | 4 |
 | [Mercy](hospitals/mercy.md) |  |  | 1:4 | 1:5 to 1:6 |  | 1:6 | 4 |
 | [Piedmont Healthcare](hospitals/piedmont-healthcare.md) | 1:2 |  |  | 1:5 to 1:6 |  | 1:1 | 4 |
+| [TriHealth](hospitals/trihealth.md) |  |  |  | 1:4 to 1:5 |  |  | 4 |
 | [UW Medicine](hospitals/uw-medicine.md) |  |  | 1:4 to 1:5 |  |  | 1:2 to 1:5 | 4 |
-| [VCU Health](hospitals/vcu-health.md) | 1:2 |  |  |  |  | 1:1 to 1:4 | 4 |
 | [Cleveland Clinic](hospitals/cleveland-clinic.md) |  | 1:3 |  |  |  | 1:2 | 3 |
-| [Corewell Health](hospitals/corewell-health.md) | 1:2 |  |  |  |  | 1:7 | 3 |
-| [Sanford Health](hospitals/sanford-health.md) |  |  |  | 1:4 to 1:5 |  | 1:4 | 3 |
-| [TriHealth](hospitals/trihealth.md) |  |  |  | 1:4 to 1:5 |  |  | 3 |
 | [Tucson Medical Center](hospitals/tucson-medical-center.md) |  |  |  | 1:5 | 1:4 | 1:5 | 3 |
+| [VCU Health](hospitals/vcu-health.md) | 1:2 |  |  |  |  | 1:1 to 1:2 | 3 |
 | [Ascension](https://nursingjobs.now/jobs/ascension/registered-nurse-cardiothoracic-stepdown?utm_source=github&utm_medium=nurse-ratio-list) |  | 1:3 to 1:4 |  |  |  |  | 2 |
 | [CoxHealth](https://nursingjobs.now/jobs/coxhealth/registered-nurse-step-down-unit-branson-full-time-night-shift?utm_source=github&utm_medium=nurse-ratio-list) |  | 1:4 to 1:5 |  |  |  |  | 2 |
 | [ECU Health](https://nursingjobs.now/jobs/ecu-health/registered-nurse-rn-teal-a-and-b?utm_source=github&utm_medium=nurse-ratio-list) | 1:1 to 1:2 |  |  |  |  | 1:5 | 2 |
@@ -54,8 +53,10 @@ The fewest and the most patients per nurse the employer's open postings state. A
 | [Inova](https://nursingjobs.now/jobs/inova/registered-nurse-rn-nicu?utm_source=github&utm_medium=nurse-ratio-list) |  |  |  |  |  | 1:3 | 2 |
 | [McPherson Hospital](https://nursingjobs.now/jobs/mcpherson-hospital/registered-nurse-rn-labor-and-delivery-days?utm_source=github&utm_medium=nurse-ratio-list) |  |  |  |  |  | 1:1 | 2 |
 | [Memorial Hermann Health System](https://nursingjobs.now/jobs/memorial-hermann/rn-medical-ace-nights-southwest?utm_source=github&utm_medium=nurse-ratio-list) | 1:2 |  |  | 1:4 to 1:6 | 1:5 | 1:3 to 1:6 | 2 |
+| [Northwestern Medicine](https://nursingjobs.now/jobs/northwestern-medicine/registered-nurse-surgical-intermediate-full-time-days?utm_source=github&utm_medium=nurse-ratio-list) |  |  |  |  |  | 1:3 to 1:4 | 2 |
 | [Presbyterian Healthcare Services](https://nursingjobs.now/jobs/presbyterian-healthcare-services/rn-prn-med-surg-icu?utm_source=github&utm_medium=nurse-ratio-list) |  |  |  |  |  | 1:6 | 2 |
 | [SSM Health](https://nursingjobs.now/jobs/ssm-health/registered-nurse-stepdown-critical-care?utm_source=github&utm_medium=nurse-ratio-list) |  | 1:3 to 1:4 |  |  |  | 1:1 to 1:3 | 2 |
+| [Sanford Health](https://nursingjobs.now/jobs/sanford-health/lpn-hospice-ft?utm_source=github&utm_medium=nurse-ratio-list) |  |  |  | 1:4 to 1:5 |  | 1:4 | 2 |
 | [UPMC](https://nursingjobs.now/jobs/upmc/sr-professional-staff-nurse-bsn-night-program-critical-care-critical-care-step-down?utm_source=github&utm_medium=nurse-ratio-list) |  |  |  |  |  | 1:2 | 2 |
 | [Willis-Knighton Health System](https://nursingjobs.now/jobs/willis-knighton-health-system/rn-staff?utm_source=github&utm_medium=nurse-ratio-list) |  |  |  |  |  | 1:1 to 1:5 | 2 |
 | [Boston Children's Hospital](https://nursingjobs.now/jobs/boston-childrens-hospital/registered-nurse-inpatient-orthopedic-general-surgery-rotating?utm_source=github&utm_medium=nurse-ratio-list) |  |  |  |  |  | 1:3 to 1:4 | 1 |
@@ -83,24 +84,24 @@ Every posting that names the unit in its title, hospitals and agencies together.
 
 | Unit | Stated most often | Nine in ten postings within | Postings |
 |---|---|---|---:|
-| Intensive care (ICU) | **1:2** | 1:1 to 1:3 | 462 |
-| Step-down and progressive care | **1:4** | 1:3 to 1:6 | 311 |
-| Telemetry | **1:4** | 1:3 to 1:7 | 473 |
-| Medical-surgical | **1:6** | 1:4 to 1:7 | 576 |
-| Emergency | **1:4** | 1:3 to 1:6 | 280 |
-| Labor and delivery, postpartum | **1:1** | 1:1 to 1:4 | 116 |
-| Newborn intensive care (NICU) | **1:1 to 1:3** | 1:1 to 1:4 | 40 |
-| Pediatrics | **1:4** | 1:1 to 1:6 | 55 |
-| Operating room and perioperative | **1:1** | 1:1 to 1:4 | 52 |
-| Cardiac | **1:3 to 1:4** | 1:1 to 1:6 | 76 |
-| Neurology | **1:4 to 1:5** | 1:3 to 1:7 | 35 |
-| Oncology | **1:4** | 1:3 to 1:6 | 73 |
-| Behavioral health | **1:5** | 1:3 to 1:8 | 25 |
-| Rehabilitation | **1:6** | 1:4 to 1:8 | 30 |
+| Intensive care (ICU) | **1:2** | 1:1 to 1:3 | 511 |
+| Step-down and progressive care | **1:4** | 1:3 to 1:6 | 341 |
+| Telemetry | **1:5** | 1:3 to 1:7 | 534 |
+| Medical-surgical | **1:6** | 1:4 to 1:7 | 639 |
+| Emergency | **1:4** | 1:3 to 1:6 | 311 |
+| Labor and delivery, postpartum | **1:1** | 1:1 to 1:4 | 124 |
+| Newborn intensive care (NICU) | **1:1 to 1:3** | 1:1 to 1:4 | 51 |
+| Pediatrics | **1:4** | 1:1 to 1:5 | 69 |
+| Operating room and perioperative | **1:1** | 1:1 to 1:4 | 55 |
+| Cardiac | **1:3 to 1:4** | 1:1 to 1:6 | 86 |
+| Neurology | **1:6** | 1:3 to 1:7 | 38 |
+| Oncology | **1:4** | 1:3 to 1:6 | 80 |
+| Behavioral health | **1:8** | 1:3 to 1:8 | 27 |
+| Rehabilitation | **1:5** | 1:4 to 1:8 | 38 |
 
 ## By state
 
-[Texas](states/texas.md) (200), [California](states/california.md) (181), [North Carolina](states/north-carolina.md) (175), [Virginia](states/virginia.md) (115), [Washington](states/washington.md) (90), [Florida](states/florida.md) (88), [Georgia](states/georgia.md) (85), [Missouri](states/missouri.md) (85), [Tennessee](states/tennessee.md) (85), [South Carolina](states/south-carolina.md) (82), [Illinois](states/illinois.md) (81), [Arizona](states/arizona.md) (69), [Colorado](states/colorado.md) (61), [Wisconsin](states/wisconsin.md) (59), [Ohio](states/ohio.md) (58), [Indiana](states/indiana.md) (55), [Pennsylvania](states/pennsylvania.md) (51), [Maryland](states/maryland.md) (48), [West Virginia](states/west-virginia.md) (47), [New Mexico](states/new-mexico.md) (41), [Massachusetts](states/massachusetts.md) (40), [Oregon](states/oregon.md) (40), [New York](states/new-york.md) (36), [Nebraska](states/nebraska.md) (33), [Kentucky](states/kentucky.md) (32), [Alabama](states/alabama.md) (29), [Maine](states/maine.md) (28), [New Hampshire](states/new-hampshire.md) (28), [Iowa](states/iowa.md) (27), [New Jersey](states/new-jersey.md) (27), [Kansas](states/kansas.md) (25), [Oklahoma](states/oklahoma.md) (24), [Connecticut](states/connecticut.md) (23), [Michigan](states/michigan.md) (21), [Minnesota](states/minnesota.md) (21), [Idaho](states/idaho.md) (20), [North Dakota](states/north-dakota.md) (19), [Utah](states/utah.md) (18), [South Dakota](states/south-dakota.md) (16), [Louisiana](states/louisiana.md) (15), [District of Columbia](states/district-of-columbia.md) (12), [Montana](states/montana.md) (11), [Vermont](states/vermont.md) (10), [Hawaii](states/hawaii.md) (7), [Alaska](states/alaska.md) (6), [Arkansas](states/arkansas.md) (5), Mississippi (1), Wyoming (1)
+[North Carolina](states/north-carolina.md) (200), [Texas](states/texas.md) (200), [California](states/california.md) (195), [Virginia](states/virginia.md) (122), [Washington](states/washington.md) (110), [Florida](states/florida.md) (108), [South Carolina](states/south-carolina.md) (100), [Tennessee](states/tennessee.md) (100), [Georgia](states/georgia.md) (95), [Illinois](states/illinois.md) (95), [Missouri](states/missouri.md) (95), [Colorado](states/colorado.md) (86), [Arizona](states/arizona.md) (78), [Ohio](states/ohio.md) (67), [Maryland](states/maryland.md) (65), [Wisconsin](states/wisconsin.md) (65), [Indiana](states/indiana.md) (61), [Pennsylvania](states/pennsylvania.md) (56), [West Virginia](states/west-virginia.md) (53), [Oregon](states/oregon.md) (51), [Massachusetts](states/massachusetts.md) (50), [New Mexico](states/new-mexico.md) (45), [Kentucky](states/kentucky.md) (37), [Maine](states/maine.md) (36), [New York](states/new-york.md) (35), [Nebraska](states/nebraska.md) (34), [Iowa](states/iowa.md) (33), [New Hampshire](states/new-hampshire.md) (33), [Oklahoma](states/oklahoma.md) (32), [Alabama](states/alabama.md) (28), [New Jersey](states/new-jersey.md) (28), [Kansas](states/kansas.md) (27), [Connecticut](states/connecticut.md) (24), [Michigan](states/michigan.md) (24), [North Dakota](states/north-dakota.md) (24), [Idaho](states/idaho.md) (23), [Minnesota](states/minnesota.md) (23), [Utah](states/utah.md) (23), [Louisiana](states/louisiana.md) (18), [South Dakota](states/south-dakota.md) (17), [Montana](states/montana.md) (15), [District of Columbia](states/district-of-columbia.md) (12), [Vermont](states/vermont.md) (12), [Alaska](states/alaska.md) (9), [Arkansas](states/arkansas.md) (9), [Nevada](states/nevada.md) (6), Hawaii (1), Mississippi (1), Wyoming (1)
 
 ## More for nurses choosing a job
 

@@ -5,7 +5,7 @@ description: "The nurse-to-patient ratios Adena Health System states in 8 open n
 
 # Adena Health System Nurse-to-Patient Ratios
 
-**Adena Health System states 1:1 to 1:6 across 8 open nursing jobs in Ohio. Updated Dec 31, 2026.**
+**Adena Health System states 1:1 to 1:6 across 8 open nursing jobs in Ohio. Updated Jan 1, 2027.**
 
 > A ratio here is what the posting says for that unit on the day it was posted, not a promise and not the hospital's average. A posting that gives one for days and another for nights is listed with its first, so open it. In the interview, ask what the ratio was on the last three shifts.
 

@@ -1,11 +1,11 @@
 ---
 title: "Nurse-to-Patient Ratios in South Dakota"
-description: "What 16 open nursing jobs in South Dakota say about how many patients one nurse gets, by unit and by hospital. Updated every day."
+description: "What 17 open nursing jobs in South Dakota say about how many patients one nurse gets, by unit and by hospital. Updated every day."
 ---
 
 # Nurse-to-Patient Ratios in South Dakota
 
-**16 open nursing jobs in South Dakota state a ratio, 2 of them posted by the hospital or its health system. Updated Dec 31, 2026.**
+**17 open nursing jobs in South Dakota state a ratio, 2 of them posted by the hospital or its health system. Updated Jan 1, 2027.**
 
 > A ratio here is what the posting says for that unit on the day it was posted, not a promise and not the hospital's average. A posting that gives one for days and another for nights is listed with its first, so open it. In the interview, ask what the ratio was on the last three shifts.
 
@@ -13,9 +13,8 @@ description: "What 16 open nursing jobs in South Dakota say about how many patie
 
 | Unit | Stated most often | Nine in ten postings within | Postings |
 |---|---|---|---:|
-| Intensive care (ICU) | **1:1 to 1:2** | 1:1 to 1:5 | 3 |
+| Intensive care (ICU) | **1:1 to 1:2** | 1:1 to 1:5 | 4 |
 | Medical-surgical | **1:4 to 1:5** | 1:4 to 1:5 | 3 |
-| Labor and delivery, postpartum | **1:3** | 1:3 | 3 |
 
 ## Posted by hospitals
 
@@ -30,18 +29,19 @@ Posted by staffing agencies, for a hospital their posting may not name.
 
 | Ratio | Job | Employer | Where | Posted on |
 |---|---|---|---|---|
-| **1:3 to 1:4** | [IMC/PCU/Stepdown - RN](https://nursingjobs.now/jobs/malone-healthcare/imc-pcu-stepdown-rn?utm_source=github&utm_medium=nurse-ratio-list) | Malone Healthcare | Atlanta, GA and 200 more | Dec 31 |
+| **1:5 to 1:6** | [No Specialty - RN](https://nursingjobs.now/jobs/malone-healthcare/no-specialty-rn?utm_source=github&utm_medium=nurse-ratio-list) | Malone Healthcare | Omaha, NE and 68 more | Jan 1 |
+| **1:1 to 1:4** | [Travel RN - Neonatal ICU - Rapid City, SD](https://nursingjobs.now/jobs/american-traveler/travel-rn-neonatal-icu-rapid-city-sd?utm_source=github&utm_medium=nurse-ratio-list) | American Traveler | Rapid City, SD | Dec 31 |
+| **1:3 to 1:5** | [RN: Oncology](https://nursingjobs.now/jobs/atlas-medstaff/rn-oncology?utm_source=github&utm_medium=nurse-ratio-list) | Atlas MedStaff | St. Louis, MO and 58 more | Dec 31 |
+| **1:1 to 1:2** | [Travel RN: ICU - Aberdeen, SD](https://nursingjobs.now/jobs/wellspring-one/travel-rn-icu-aberdeen-sd?utm_source=github&utm_medium=nurse-ratio-list) | Wellspring One | Aberdeen, SD | Dec 31 |
 | **1:1 to 1:2** | [Travel RN - ICU - Rapid City, SD](https://nursingjobs.now/jobs/american-traveler/travel-rn-icu-rapid-city-sd?utm_source=github&utm_medium=nurse-ratio-list) | American Traveler | Rapid City, SD | Dec 30 |
-| **1:3** | [Travel RN - Labor & Delivery - Rapid City, SD](https://nursingjobs.now/jobs/american-traveler/travel-rn-labor-delivery-rapid-city-sd?utm_source=github&utm_medium=nurse-ratio-list) | American Traveler | Rapid City, SD | Dec 29 |
 | **1:4 to 1:5** | [Travel RN - Med/Surg - Orthopedics - Sioux Falls, SD](https://nursingjobs.now/jobs/american-traveler/travel-rn-med-surg-orthopedics-sioux-falls-sd?utm_source=github&utm_medium=nurse-ratio-list) | American Traveler | Sioux Falls, SD | Dec 28 |
-| **1:3** | [Mother Baby/Postpartum - RN](https://nursingjobs.now/jobs/malone-healthcare/mother-baby-postpartum-rn?utm_source=github&utm_medium=nurse-ratio-list) | Malone Healthcare | Arlington, TX and 28 more | Dec 28 |
 | **1:1** | [Travel RN - Operating Room - Aberdeen, SD](https://nursingjobs.now/jobs/american-traveler/travel-rn-operating-room-aberdeen-sd?utm_source=github&utm_medium=nurse-ratio-list) | American Traveler | Aberdeen, SD | Dec 27 |
+| **1:3** | [Travel RN - Labor & Delivery - Rapid City, SD](https://nursingjobs.now/jobs/american-traveler/travel-rn-labor-delivery-rapid-city-sd?utm_source=github&utm_medium=nurse-ratio-list) | American Traveler | Rapid City, SD | Dec 24 |
 | **1:1 to 1:2** | [Travel Registered Nurse - Intensive Care Unit Float - Aberdeen, SD](https://nursingjobs.now/jobs/cross-country-healthcare/travel-registered-nurse-intensive-care-unit-float-aberdeen-sd?utm_source=github&utm_medium=nurse-ratio-list) | Cross Country Healthcare | Aberdeen, SD | Dec 23 |
 | **1:4 to 1:5** | [Travel Registered Nurse - Medical Surgical Floor - Sioux Falls, SD](https://nursingjobs.now/jobs/cross-country-healthcare/travel-registered-nurse-medical-surgical-floor-sioux-falls-sd?utm_source=github&utm_medium=nurse-ratio-list) | Cross Country Healthcare | Sioux Falls, SD | Dec 23 |
 | **1:3** | [Travel RN - Mother Baby - Post Partum - Rapid City, SD](https://nursingjobs.now/jobs/american-traveler/travel-rn-mother-baby-post-partum-rapid-city-sd?utm_source=github&utm_medium=nurse-ratio-list) | American Traveler | Rapid City, SD | Dec 22 |
 | **1:5 to 1:6** | [Travel RN - Telemetry - Progressive Care Unit - Rapid City, SD](https://nursingjobs.now/jobs/american-traveler/travel-rn-telemetry-progressive-care-unit-rapid-city-sd?utm_source=github&utm_medium=nurse-ratio-list) | American Traveler | Rapid City, SD | Dec 20 |
 | **1:5** | [Travel RN - Pediatric ICU - Rapid City, SD](https://nursingjobs.now/jobs/american-traveler/travel-rn-pediatric-icu-rapid-city-sd?utm_source=github&utm_medium=nurse-ratio-list) | American Traveler | Rapid City, SD | Dec 18 |
-| **1:1** | [Travel RN - Interventional Radiology/IR - Rapid City, SD](https://nursingjobs.now/jobs/american-traveler/travel-rn-interventional-radiology-ir-rapid-city-sd?utm_source=github&utm_medium=nurse-ratio-list) | American Traveler | Rapid City, SD | Dec 15 |
 | **1:1** | [Travel RN - GI/Endoscopy - Rapid City, SD](https://nursingjobs.now/jobs/american-traveler/travel-rn-gi-endoscopy-rapid-city-sd?utm_source=github&utm_medium=nurse-ratio-list) | American Traveler | Rapid City, SD | Dec 7 |
 | **1:4** | [Travel RN - Med/Surg - Aberdeen, SD](https://nursingjobs.now/jobs/american-traveler/travel-rn-med-surg-aberdeen-sd?utm_source=github&utm_medium=nurse-ratio-list) | American Traveler | Aberdeen, SD | Nov 19 |
 

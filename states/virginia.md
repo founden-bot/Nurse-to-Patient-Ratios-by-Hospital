@@ -1,11 +1,11 @@
 ---
 title: "Nurse-to-Patient Ratios in Virginia"
-description: "What 115 open nursing jobs in Virginia say about how many patients one nurse gets, by unit and by hospital. Updated every day."
+description: "What 122 open nursing jobs in Virginia say about how many patients one nurse gets, by unit and by hospital. Updated every day."
 ---
 
 # Nurse-to-Patient Ratios in Virginia
 
-**115 open nursing jobs in Virginia state a ratio, 24 of them posted by the hospital or its health system. Updated Dec 31, 2026.**
+**122 open nursing jobs in Virginia state a ratio, 26 of them posted by the hospital or its health system. Updated Jan 1, 2027.**
 
 > A ratio here is what the posting says for that unit on the day it was posted, not a promise and not the hospital's average. A posting that gives one for days and another for nights is listed with its first, so open it. In the interview, ask what the ratio was on the last three shifts.
 
@@ -13,28 +13,30 @@ description: "What 115 open nursing jobs in Virginia say about how many patients
 
 | Unit | Stated most often | Nine in ten postings within | Postings |
 |---|---|---|---:|
-| Intensive care (ICU) | **1:2** | 1:1 to 1:3 | 20 |
-| Step-down and progressive care | **1:4** | 1:3 to 1:5 | 13 |
-| Telemetry | **1:4** | 1:4 to 1:7 | 19 |
-| Medical-surgical | **1:6** | 1:4 to 1:7 | 29 |
+| Intensive care (ICU) | **1:2 to 1:3** | 1:1 to 1:3 | 21 |
+| Step-down and progressive care | **1:4** | 1:4 to 1:5 | 12 |
+| Telemetry | **1:4** | 1:4 to 1:7 | 22 |
+| Medical-surgical | **1:6** | 1:4 to 1:7 | 33 |
 | Emergency | **1:4** | 1:3 to 1:6 | 12 |
-| Labor and delivery, postpartum | **1:1** | 1:1 to 1:3 | 5 |
+| Labor and delivery, postpartum | **1:1** | 1:1 to 1:3 | 4 |
 | Newborn intensive care (NICU) | **1:3** | 1:1 to 1:4 | 4 |
-| Pediatrics | **1:4 to 1:5** | 1:1 to 1:5 | 5 |
+| Pediatrics | **1:4 to 1:5** | 1:2 to 1:5 | 4 |
 | Operating room and perioperative | **1:2** | 1:1 to 1:2 | 5 |
 | Cardiac | **1:1** | 1:1 to 1:5 | 3 |
-| Oncology | **1:4** | 1:4 to 1:6 | 3 |
+| Oncology | **1:3 to 1:5** | 1:3 to 1:6 | 4 |
 
 ## Posted by hospitals
 
 | Ratio | Job | Employer | Where | Posted on |
 |---|---|---|---|---|
+| **1:2 to 1:3** | [Registered Nurse (RN), ICU](https://nursingjobs.now/jobs/lifepoint-health/registered-nurse-rn-icu?utm_source=github&utm_medium=nurse-ratio-list) | LifePoint Health | Wilson, NC and 33 more | Dec 31 |
+| **1:6** | [Registered Nurse (RN) - Medical Telemetry](https://nursingjobs.now/jobs/sentara-health/registered-nurse-rn-medical-telemetry?utm_source=github&utm_medium=nurse-ratio-list) | Sentara Health | Williamsburg, VA | Dec 31 |
 | **1:1 to 1:3** | [Registered Nurse Unit Coordinator - Intensive Care Unit](https://nursingjobs.now/jobs/sentara-health/registered-nurse-unit-coordinator-intensive-care-unit?utm_source=github&utm_medium=nurse-ratio-list) | Sentara Health | Norfolk, VA and 2 more | Dec 29 |
-| **1:4** | [Registered Nurse (RN) - Acute Care - Days](https://nursingjobs.now/jobs/vcu-health/registered-nurse-rn-acute-care-days?utm_source=github&utm_medium=nurse-ratio-list) | VCU Health | South Hill, VA | Dec 23 |
 | **1:1** | [Registered Nurse (RN), Operating Room](https://nursingjobs.now/jobs/lifepoint-health/registered-nurse-rn-operating-room?utm_source=github&utm_medium=nurse-ratio-list) | LifePoint Health | Wilson, NC and 4 more | Dec 19 |
 | **1:5 to 1:6** | [Registered Nurse - Observation/Surgical Short Stay - FT Nights](https://nursingjobs.now/jobs/sentara-health/registered-nurse-observation-surgical-short-stay-ft-nights?utm_source=github&utm_medium=nurse-ratio-list) | Sentara Health | Charlottesville, VA | Dec 17 |
 | **1:5 to 1:6** | [Registered Nurse (RN) - General Med Surg](https://nursingjobs.now/jobs/sentara-health/registered-nurse-rn-general-med-surg?utm_source=github&utm_medium=nurse-ratio-list) | Sentara Health | Suffolk, VA | Dec 17 |
 | **1:5** | [Registered Nurse (RN) IMCU Acute Cardiac](https://nursingjobs.now/jobs/sentara-health/registered-nurse-rn-imcu-acute-cardiac?utm_source=github&utm_medium=nurse-ratio-list) | Sentara Health | Williamsburg, VA | Dec 17 |
+| **1:4** | [Registered Nurse Vascular IMC - New Grads Welcome!](https://nursingjobs.now/jobs/sentara-health/registered-nurse-vascular-imc-new-grads-welcome?utm_source=github&utm_medium=nurse-ratio-list) | Sentara Health | Norfolk, VA | Dec 17 |
 | **1:4 to 1:5** | [Travel Registered Nurse (RN) - Intermediate Care Stepdown/Med-Surg](https://nursingjobs.now/jobs/sentara-health/travel-registered-nurse-rn-intermediate-care-stepdown-med-surg?utm_source=github&utm_medium=nurse-ratio-list) | Sentara Health | Norfolk, VA | Dec 17 |
 | **1:2** | [Travel Registered Nurse (RN) - Labor and Delivery (L&D) and Postpartum](https://nursingjobs.now/jobs/sentara-health/travel-registered-nurse-rn-labor-and-delivery-l-d-and-postpartum?utm_source=github&utm_medium=nurse-ratio-list) | Sentara Health | Suffolk, VA | Dec 17 |
 | **1:4** | [Travel Registered Nurse (RN) - Vascular Stepdown Intermediate Care](https://nursingjobs.now/jobs/sentara-health/travel-registered-nurse-rn-vascular-stepdown-intermediate-care?utm_source=github&utm_medium=nurse-ratio-list) | Sentara Health | Norfolk, VA | Dec 17 |
@@ -60,13 +62,20 @@ Posted by staffing agencies, for a hospital their posting may not name.
 
 | Ratio | Job | Employer | Where | Posted on |
 |---|---|---|---|---|
-| **1:3 to 1:4** | [IMC/PCU/Stepdown - RN](https://nursingjobs.now/jobs/malone-healthcare/imc-pcu-stepdown-rn?utm_source=github&utm_medium=nurse-ratio-list) | Malone Healthcare | Atlanta, GA and 200 more | Dec 31 |
+| **1:6** | [Travel RN ER — Salem, VA — $2555 Est. Wkly - Salem, VA](https://nursingjobs.now/jobs/armstaffing/travel-rn-er-salem-va-2555-est-wkly-salem-va?utm_source=github&utm_medium=nurse-ratio-list) | ARMStaffing | Salem, VA | Jan 1 |
+| **1:6** | [Med Surg/Tele - RN](https://nursingjobs.now/jobs/malone-healthcare/med-surg-tele-rn?utm_source=github&utm_medium=nurse-ratio-list) | Malone Healthcare | Lake Havasu City, AZ and 116 more | Jan 1 |
+| **1:5** | [Telemetry - RN](https://nursingjobs.now/jobs/malone-healthcare/telemetry-rn?utm_source=github&utm_medium=nurse-ratio-list) | Malone Healthcare | St. Louis, MO and 138 more | Jan 1 |
+| **1:3 to 1:5** | [RN: Oncology](https://nursingjobs.now/jobs/atlas-medstaff/rn-oncology?utm_source=github&utm_medium=nurse-ratio-list) | Atlas MedStaff | St. Louis, MO and 58 more | Dec 31 |
+| **1:4** | [Registered Nurse IMC/PCU/Stepdown - Richmond, VA](https://nursingjobs.now/jobs/ideal-hire/registered-nurse-imc-pcu-stepdown-richmond-va?utm_source=github&utm_medium=nurse-ratio-list) | iDEAL Hire | Richmond, VA | Dec 31 |
+| **1:7** | [Registered Nurse Medical Surgical/Tele - Chesapeake, VA](https://nursingjobs.now/jobs/ideal-hire/registered-nurse-medical-surgical-tele-chesapeake-va?utm_source=github&utm_medium=nurse-ratio-list) | iDEAL Hire | Chesapeake, VA | Dec 31 |
+| **1:8** | [Travel RN: Infusion - Fairfax, VA](https://nursingjobs.now/jobs/wellspring-one/travel-rn-infusion-fairfax-va?utm_source=github&utm_medium=nurse-ratio-list) | Wellspring One | Fairfax, VA | Dec 31 |
+| **1:6** | [Travel RN: MS - Fishersville, VA](https://nursingjobs.now/jobs/wellspring-one/travel-rn-ms-fishersville-va?utm_source=github&utm_medium=nurse-ratio-list) | Wellspring One | Fishersville, VA | Dec 31 |
+| **1:6** | [Travel RN: MS - Roanoke, VA](https://nursingjobs.now/jobs/wellspring-one/travel-rn-ms-roanoke-va?utm_source=github&utm_medium=nurse-ratio-list) | Wellspring One | Roanoke, VA | Dec 31 |
+| **1:4 to 1:5** | [Travel RN: PCU/Stepdown - Roanoke, VA](https://nursingjobs.now/jobs/wellspring-one/travel-rn-pcu-stepdown-roanoke-va?utm_source=github&utm_medium=nurse-ratio-list) | Wellspring One | Roanoke, VA | Dec 31 |
 | **1:4 to 1:5** | [Travel RN - Med/Surg Tele - Leesburg, VA](https://nursingjobs.now/jobs/american-traveler/travel-rn-med-surg-tele-leesburg-va?utm_source=github&utm_medium=nurse-ratio-list) | American Traveler | Leesburg, VA | Dec 30 |
-| **1:2** | [RN, Endoscopy](https://nursingjobs.now/jobs/pulse-healthcare-services/rn-endoscopy?utm_source=github&utm_medium=nurse-ratio-list) | Pulse Healthcare Services | Seattle, WA and 7 more | Dec 30 |
+| **1:1** | [CVOR - RN](https://nursingjobs.now/jobs/malone-healthcare/cvor-rn?utm_source=github&utm_medium=nurse-ratio-list) | Malone Healthcare | Fort Walton Beach, FL and 60 more | Dec 30 |
 | **1:4** | [RN, Oncology](https://nursingjobs.now/jobs/pulse-healthcare-services/rn-oncology?utm_source=github&utm_medium=nurse-ratio-list) | Pulse Healthcare Services | Portland, OR and 23 more | Dec 30 |
-| **1:2** | [RN, PACU](https://nursingjobs.now/jobs/pulse-healthcare-services/rn-pacu?utm_source=github&utm_medium=nurse-ratio-list) | Pulse Healthcare Services | Springfield, MO and 25 more | Dec 30 |
-| **1:6** | [RN, Rehab](https://nursingjobs.now/jobs/pulse-healthcare-services/rn-rehab?utm_source=github&utm_medium=nurse-ratio-list) | Pulse Healthcare Services | Arlington, TX and 17 more | Dec 30 |
-| **1:5** | [Travel RN: PCU/Stepdown - Roanoke, VA](https://nursingjobs.now/jobs/wellspring-one/travel-rn-pcu-stepdown-roanoke-va?utm_source=github&utm_medium=nurse-ratio-list) | Wellspring One | Roanoke, VA | Dec 30 |
+| **1:2** | [RN, PACU](https://nursingjobs.now/jobs/pulse-healthcare-services/rn-pacu?utm_source=github&utm_medium=nurse-ratio-list) | Pulse Healthcare Services | Springfield, MO and 24 more | Dec 30 |
 | **1:4** | [Travel RN - Emergency Dept - Chesapeake, VA](https://nursingjobs.now/jobs/american-traveler/travel-rn-emergency-dept-chesapeake-va?utm_source=github&utm_medium=nurse-ratio-list) | American Traveler | Chesapeake, VA | Dec 29 |
 | **1:7** | [Travel RN - Med/Surg Tele - Chesapeake, VA](https://nursingjobs.now/jobs/american-traveler/travel-rn-med-surg-tele-chesapeake-va?utm_source=github&utm_medium=nurse-ratio-list) | American Traveler | Chesapeake, VA | Dec 29 |
 | **1:2 to 1:3** | [Travel RN - Surgical ICU - Fredericksburg, VA](https://nursingjobs.now/jobs/american-traveler/travel-rn-surgical-icu-fredericksburg-va?utm_source=github&utm_medium=nurse-ratio-list) | American Traveler | Fredericksburg, VA | Dec 29 |
@@ -74,20 +83,18 @@ Posted by staffing agencies, for a hospital their posting may not name.
 | **1:1** | [Travel Registered Nurse - Intensive Care Unit Cardiovascular - Reston, VA](https://nursingjobs.now/jobs/cross-country-healthcare/travel-registered-nurse-intensive-care-unit-cardiovascular-reston-va?utm_source=github&utm_medium=nurse-ratio-list) | Cross Country Healthcare | Reston, VA | Dec 29 |
 | **1:6** | [Travel Registered Nurse - Medical Surgical Floor - Danville, VA](https://nursingjobs.now/jobs/cross-country-healthcare/travel-registered-nurse-medical-surgical-floor-danville-va?utm_source=github&utm_medium=nurse-ratio-list) | Cross Country Healthcare | Danville, VA | Dec 29 |
 | **1:4** | [Travel Registered Nurse - Medical Surgical With Telemetry - Martinsville, VA](https://nursingjobs.now/jobs/cross-country-healthcare/travel-registered-nurse-medical-surgical-with-telemetry-martinsville-va?utm_source=github&utm_medium=nurse-ratio-list) | Cross Country Healthcare | Martinsville, VA | Dec 29 |
-| **1:1 to 1:2** | [RN, PICU](https://nursingjobs.now/jobs/pulse-healthcare-services/rn-picu?utm_source=github&utm_medium=nurse-ratio-list) | Pulse Healthcare Services | Cincinnati, OH and 10 more | Dec 29 |
 | **1:4** | [Travel RN - Emergency Dept - Front Royal, VA](https://nursingjobs.now/jobs/american-traveler/travel-rn-emergency-dept-front-royal-va?utm_source=github&utm_medium=nurse-ratio-list) | American Traveler | Front Royal, VA | Dec 28 |
 | **1:6** | [Travel RN - Med/Surg - Salem, VA](https://nursingjobs.now/jobs/american-traveler/travel-rn-med-surg-salem-va?utm_source=github&utm_medium=nurse-ratio-list) | American Traveler | Salem, VA | Dec 28 |
 | **1:4** | [Travel Registered Nurse - Emergency Room - Front Royal, VA](https://nursingjobs.now/jobs/cross-country-healthcare/travel-registered-nurse-emergency-room-front-royal-va?utm_source=github&utm_medium=nurse-ratio-list) | Cross Country Healthcare | Front Royal, VA | Dec 28 |
 | **1:1 to 1:3** | [Travel Registered Nurse - Intensive Care Unit - Salem, VA](https://nursingjobs.now/jobs/cross-country-healthcare/travel-registered-nurse-intensive-care-unit-salem-va?utm_source=github&utm_medium=nurse-ratio-list) | Cross Country Healthcare | Salem, VA | Dec 28 |
 | **1:6** | [Travel Registered Nurse - Medical Surgical Floor - Salem, VA](https://nursingjobs.now/jobs/cross-country-healthcare/travel-registered-nurse-medical-surgical-floor-salem-va?utm_source=github&utm_medium=nurse-ratio-list) | Cross Country Healthcare | Salem, VA | Dec 28 |
-| **1:3** | [Mother Baby/Postpartum - RN](https://nursingjobs.now/jobs/malone-healthcare/mother-baby-postpartum-rn?utm_source=github&utm_medium=nurse-ratio-list) | Malone Healthcare | Arlington, TX and 28 more | Dec 28 |
+| **1:6** | [Travel Med Surg RN - Salem, VA](https://nursingjobs.now/jobs/procare-usa/travel-med-surg-rn-salem-va?utm_source=github&utm_medium=nurse-ratio-list) | ProCare USA | Salem, VA | Dec 28 |
 | **1:2** | [Travel RN CVICU — Reston, VA — $2110 Est. Wkly - Reston, VA](https://nursingjobs.now/jobs/armstaffing/travel-rn-cvicu-reston-va-2110-est-wkly-reston-va?utm_source=github&utm_medium=nurse-ratio-list) | ARMStaffing | Reston, VA | Dec 27 |
 | **1:4** | [Travel RN MedSurg/Tele — Martinsville, VA — $1889 Est. Wkly - Martinsville, VA](https://nursingjobs.now/jobs/armstaffing/travel-rn-medsurg-tele-martinsville-va-1889-est-wkly-martinsville-va?utm_source=github&utm_medium=nurse-ratio-list) | ARMStaffing | Martinsville, VA | Dec 27 |
 | **1:5** | [Travel RN - Telemetry - Progressive Care Unit - Roanoke, VA](https://nursingjobs.now/jobs/american-traveler/travel-rn-telemetry-progressive-care-unit-roanoke-va?utm_source=github&utm_medium=nurse-ratio-list) | American Traveler | Roanoke, VA | Dec 26 |
 | **1:6** | [RN, Neuro](https://nursingjobs.now/jobs/pulse-healthcare-services/rn-neuro?utm_source=github&utm_medium=nurse-ratio-list) | Pulse Healthcare Services | Wilmington, NC and 4 more | Dec 26 |
 | **1:4 to 1:6** | [Travel RN - Interventional Radiology/IR - Fredericksburg, VA](https://nursingjobs.now/jobs/american-traveler/travel-rn-interventional-radiology-ir-fredericksburg-va?utm_source=github&utm_medium=nurse-ratio-list) | American Traveler | Fredericksburg, VA | Dec 25 |
 | **1:5** | [Travel RN - Med/Surg Tele - Charlottesville, VA](https://nursingjobs.now/jobs/american-traveler/travel-rn-med-surg-tele-charlottesville-va?utm_source=github&utm_medium=nurse-ratio-list) | American Traveler | Charlottesville, VA | Dec 25 |
-| **1:6 to 1:7** | [Rehab - RN](https://nursingjobs.now/jobs/malone-healthcare/rehab-rn?utm_source=github&utm_medium=nurse-ratio-list) | Malone Healthcare | Lancaster, PA and 43 more | Dec 25 |
 | **1:7** | [Travel RN - Med/Surg - Hopewell, VA](https://nursingjobs.now/jobs/american-traveler/travel-rn-med-surg-hopewell-va?utm_source=github&utm_medium=nurse-ratio-list) | American Traveler | Hopewell, VA | Dec 24 |
 | **1:6** | [Travel RN - Med/Surg - Roanoke, VA](https://nursingjobs.now/jobs/american-traveler/travel-rn-med-surg-roanoke-va?utm_source=github&utm_medium=nurse-ratio-list) | American Traveler | Roanoke, VA | Dec 24 |
 | **1:1** | [Travel RN - PACU - Dulles, VA](https://nursingjobs.now/jobs/american-traveler/travel-rn-pacu-dulles-va?utm_source=github&utm_medium=nurse-ratio-list) | American Traveler | Dulles, VA | Dec 24 |
@@ -99,7 +106,10 @@ Posted by staffing agencies, for a hospital their posting may not name.
 | **1:5** | [Travel RN - Telemetry - Progressive Care Unit - Fishersville, VA](https://nursingjobs.now/jobs/american-traveler/travel-rn-telemetry-progressive-care-unit-fishersville-va?utm_source=github&utm_medium=nurse-ratio-list) | American Traveler | Fishersville, VA | Dec 23 |
 | **1:4** | [Travel Registered Nurse - Emergency Room Pediatric - Norfolk, VA](https://nursingjobs.now/jobs/cross-country-healthcare/travel-registered-nurse-emergency-room-pediatric-norfolk-va?utm_source=github&utm_medium=nurse-ratio-list) | Cross Country Healthcare | Norfolk, VA | Dec 23 |
 | **1:1 to 1:3** | [Travel Registered Nurse - Post Anesthesia Care Unit - Winchester, VA](https://nursingjobs.now/jobs/cross-country-healthcare/travel-registered-nurse-post-anesthesia-care-unit-winchester-va?utm_source=github&utm_medium=nurse-ratio-list) | Cross Country Healthcare | Winchester, VA | Dec 23 |
-| **1:6** | [Travel RN: MS - Roanoke, VA](https://nursingjobs.now/jobs/wellspring-one/travel-rn-ms-roanoke-va?utm_source=github&utm_medium=nurse-ratio-list) | Wellspring One | Roanoke, VA | Dec 23 |
+| **1:2 to 1:3** | [Travel ICU RN - Reston, VA](https://nursingjobs.now/jobs/procare-usa/travel-icu-rn-reston-va?utm_source=github&utm_medium=nurse-ratio-list) | ProCare USA | Reston, VA | Dec 23 |
+| **1:7** | [Travel Med Surg - Telemetry RN - Hopewell, VA](https://nursingjobs.now/jobs/procare-usa/travel-med-surg-telemetry-rn-hopewell-va?utm_source=github&utm_medium=nurse-ratio-list) | ProCare USA | Hopewell, VA | Dec 23 |
+| **1:4 to 1:5** | [Travel Progressive Care Unit RN - Salem, VA](https://nursingjobs.now/jobs/procare-usa/travel-progressive-care-unit-rn-salem-va?utm_source=github&utm_medium=nurse-ratio-list) | ProCare USA | Salem, VA | Dec 23 |
+| **1:5 to 1:7** | [Travel Rehabilitation RN - Salem, VA](https://nursingjobs.now/jobs/procare-usa/travel-rehabilitation-rn-salem-va?utm_source=github&utm_medium=nurse-ratio-list) | ProCare USA | Salem, VA | Dec 23 |
 | **1:4** | [Travel RN - Emergency Dept - Danville, VA](https://nursingjobs.now/jobs/american-traveler/travel-rn-emergency-dept-danville-va?utm_source=github&utm_medium=nurse-ratio-list) | American Traveler | Danville, VA | Dec 22 |
 | **1:6 to 1:7** | [Travel RN - Med/Surg Tele - Winchester, VA](https://nursingjobs.now/jobs/american-traveler/travel-rn-med-surg-tele-winchester-va?utm_source=github&utm_medium=nurse-ratio-list) | American Traveler | Winchester, VA | Dec 22 |
 | **1:6** | [Travel Registered Nurse - Emergency Room - Salem, VA](https://nursingjobs.now/jobs/cross-country-healthcare/travel-registered-nurse-emergency-room-salem-va?utm_source=github&utm_medium=nurse-ratio-list) | Cross Country Healthcare | Salem, VA | Dec 22 |
@@ -124,6 +134,9 @@ Posted by staffing agencies, for a hospital their posting may not name.
 | **1:2 to 1:3** | [Travel Registered Nurse - Intensive Care Unit - Reston, VA](https://nursingjobs.now/jobs/cross-country-healthcare/travel-registered-nurse-intensive-care-unit-reston-va?utm_source=github&utm_medium=nurse-ratio-list) | Cross Country Healthcare | Reston, VA | Dec 17 |
 | **1:6** | [Travel Registered Nurse - Medical Surgical Floor - Woodstock, VA](https://nursingjobs.now/jobs/cross-country-healthcare/travel-registered-nurse-medical-surgical-floor-woodstock-va?utm_source=github&utm_medium=nurse-ratio-list) | Cross Country Healthcare | Woodstock, VA | Dec 17 |
 | **1:2** | [Travel Registered Nurse - Neonatal Intensive Care Unit - Reston, VA](https://nursingjobs.now/jobs/cross-country-healthcare/travel-registered-nurse-neonatal-intensive-care-unit-reston-va?utm_source=github&utm_medium=nurse-ratio-list) | Cross Country Healthcare | Reston, VA | Dec 17 |
+| **1:1** | [RN CVICU - Reston, VA](https://nursingjobs.now/jobs/ghr-healthcare-llc/rn-cvicu-reston-va?utm_source=github&utm_medium=nurse-ratio-list) | GHR Healthcare | Reston, VA | Dec 17 |
+| **1:4** | [RN ER - Danville, VA](https://nursingjobs.now/jobs/ghr-healthcare-llc/rn-er-danville-va?utm_source=github&utm_medium=nurse-ratio-list) | GHR Healthcare | Danville, VA | Dec 17 |
+| **1:4** | [RN ER - Richmond, VA](https://nursingjobs.now/jobs/ghr-healthcare-llc/rn-er-richmond-va?utm_source=github&utm_medium=nurse-ratio-list) | GHR Healthcare | Richmond, VA | Dec 17 |
 | **1:1** | [Travel RN CVICU- Reston, Virginia - Reston, VA](https://nursingjobs.now/jobs/ghr-healthcare/travel-rn-cvicu-reston-virginia-reston-va?utm_source=github&utm_medium=nurse-ratio-list) | GHR Healthcare | Reston, VA | Dec 17 |
 | **1:4** | [Travel RN ER- Danville, Virginia - Danville, VA](https://nursingjobs.now/jobs/ghr-healthcare/travel-rn-er-danville-virginia-danville-va?utm_source=github&utm_medium=nurse-ratio-list) | GHR Healthcare | Danville, VA | Dec 17 |
 | **1:4** | [Travel RN ER- Richmond, Virginia - Richmond, VA](https://nursingjobs.now/jobs/ghr-healthcare/travel-rn-er-richmond-virginia-richmond-va?utm_source=github&utm_medium=nurse-ratio-list) | GHR Healthcare | Richmond, VA | Dec 17 |
@@ -145,11 +158,5 @@ Posted by staffing agencies, for a hospital their posting may not name.
 | **1:2** | [Travel RN - Pediatrics Float Pool - Charlottesville, VA](https://nursingjobs.now/jobs/american-traveler/travel-rn-pediatrics-float-pool-charlottesville-va?utm_source=github&utm_medium=nurse-ratio-list) | American Traveler | Charlottesville, VA | Dec 2 |
 | **1:1** | [Travel RN - GI/Endoscopy - Richmond, VA](https://nursingjobs.now/jobs/american-traveler/travel-rn-gi-endoscopy-richmond-va?utm_source=github&utm_medium=nurse-ratio-list) | American Traveler | Richmond, VA | Nov 21 |
 | **1:4 to 1:5** | [Travel RN - Pediatrics - Richmond, VA](https://nursingjobs.now/jobs/american-traveler/travel-rn-pediatrics-richmond-va?utm_source=github&utm_medium=nurse-ratio-list) | American Traveler | Richmond, VA | Nov 19 |
-| **1:6** | [Travel RN - Telemetry - Hopewell, VA](https://nursingjobs.now/jobs/american-traveler/travel-rn-telemetry-hopewell-va?utm_source=github&utm_medium=nurse-ratio-list) | American Traveler | Hopewell, VA | Nov 17 |
-| **1:2** | [Travel Registered Nurse - Intensive Care Unit - Dulles, VA](https://nursingjobs.now/jobs/cross-country-healthcare/travel-registered-nurse-intensive-care-unit-dulles-va?utm_source=github&utm_medium=nurse-ratio-list) | Cross Country Healthcare | Dulles, VA | Nov 17 |
-| **1:5** | [Travel Registered Nurse - Progressive Care Unit - Blacksburg, VA](https://nursingjobs.now/jobs/cross-country-healthcare/travel-registered-nurse-progressive-care-unit-blacksburg-va?utm_source=github&utm_medium=nurse-ratio-list) | Cross Country Healthcare | Blacksburg, VA | Nov 17 |
-| **1:4** | [Travel Registered Nurse - Progressive Care Unit - Hopewell, VA](https://nursingjobs.now/jobs/cross-country-healthcare/travel-registered-nurse-progressive-care-unit-hopewell-va?utm_source=github&utm_medium=nurse-ratio-list) | Cross Country Healthcare | Hopewell, VA | Nov 17 |
-| **1:5** | [Travel RN - Telemetry - Progressive Care Unit - Blacksburg, VA](https://nursingjobs.now/jobs/american-traveler/travel-rn-telemetry-progressive-care-unit-blacksburg-va?utm_source=github&utm_medium=nurse-ratio-list) | American Traveler | Blacksburg, VA | Nov 16 |
-| **1:1** | [Travel Registered Nurse - Intensive Care Unit Medical - Salem, VA](https://nursingjobs.now/jobs/cross-country-healthcare/travel-registered-nurse-intensive-care-unit-medical-salem-va?utm_source=github&utm_medium=nurse-ratio-list) | Cross Country Healthcare | Salem, VA | Nov 16 |
 
 [All states](../README.md#by-state)

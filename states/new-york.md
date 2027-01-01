@@ -1,11 +1,11 @@
 ---
 title: "Nurse-to-Patient Ratios in New York"
-description: "What 36 open nursing jobs in New York say about how many patients one nurse gets, by unit and by hospital. Updated every day."
+description: "What 35 open nursing jobs in New York say about how many patients one nurse gets, by unit and by hospital. Updated every day."
 ---
 
 # Nurse-to-Patient Ratios in New York
 
-**36 open nursing jobs in New York state a ratio, 2 of them posted by the hospital or its health system. Updated Dec 31, 2026.**
+**35 open nursing jobs in New York state a ratio, 2 of them posted by the hospital or its health system. Updated Jan 1, 2027.**
 
 > A ratio here is what the posting says for that unit on the day it was posted, not a promise and not the hospital's average. A posting that gives one for days and another for nights is listed with its first, so open it. In the interview, ask what the ratio was on the last three shifts.
 
@@ -14,10 +14,10 @@ description: "What 36 open nursing jobs in New York say about how many patients 
 | Unit | Stated most often | Nine in ten postings within | Postings |
 |---|---|---|---:|
 | Intensive care (ICU) | **1:2** | 1:1 to 1:3 | 7 |
-| Step-down and progressive care | **1:4** | 1:3 to 1:7 | 8 |
-| Telemetry | **1:5** | 1:3 to 1:7 | 10 |
-| Medical-surgical | **1:5** | 1:4 to 1:7 | 8 |
-| Emergency | **1:3 to 1:5** | 1:3 to 1:6 | 3 |
+| Step-down and progressive care | **1:4** | 1:3 to 1:7 | 6 |
+| Telemetry | **1:5** | 1:3 to 1:7 | 12 |
+| Medical-surgical | **1:5** | 1:2 to 1:7 | 11 |
+| Emergency | **1:5** | 1:3 to 1:5 | 3 |
 | Operating room and perioperative | **1:2** | 1:1 to 1:2 | 3 |
 
 ## Posted by hospitals
@@ -33,21 +33,20 @@ Posted by staffing agencies, for a hospital their posting may not name.
 
 | Ratio | Job | Employer | Where | Posted on |
 |---|---|---|---|---|
+| **1:6** | [Travel RN MedSurg/Tele — Rochester, NY — $2036 Est. Wkly - Rochester, NY](https://nursingjobs.now/jobs/armstaffing/travel-rn-medsurg-tele-rochester-ny-2036-est-wkly-rochester-ny?utm_source=github&utm_medium=nurse-ratio-list) | ARMStaffing | Rochester, NY | Jan 1 |
+| **1:6** | [Med Surg/Tele - RN](https://nursingjobs.now/jobs/malone-healthcare/med-surg-tele-rn?utm_source=github&utm_medium=nurse-ratio-list) | Malone Healthcare | Lake Havasu City, AZ and 116 more | Jan 1 |
+| **1:5** | [Travel RN - Emergency Dept - Rochester, NY](https://nursingjobs.now/jobs/american-traveler/travel-rn-emergency-dept-rochester-ny?utm_source=github&utm_medium=nurse-ratio-list) | American Traveler | Rochester, NY | Dec 31 |
+| **1:2** | [Travel RN - Med/Surg - Brooklyn, NY](https://nursingjobs.now/jobs/american-traveler/travel-rn-med-surg-brooklyn-ny?utm_source=github&utm_medium=nurse-ratio-list) | American Traveler | Brooklyn, NY | Dec 31 |
+| **1:6** | [Travel RN - Med/Surg Tele - Rochester, NY](https://nursingjobs.now/jobs/american-traveler/travel-rn-med-surg-tele-rochester-ny?utm_source=github&utm_medium=nurse-ratio-list) | American Traveler | Rochester, NY | Dec 31 |
 | **1:5 to 1:6** | [Travel RN ER — Rochester, NY — $2512 Est. Wkly - Rochester, NY](https://nursingjobs.now/jobs/armstaffing/travel-rn-er-rochester-ny-2512-est-wkly-rochester-ny?utm_source=github&utm_medium=nurse-ratio-list) | ARMStaffing | Rochester, NY | Dec 31 |
 | **1:5 to 1:7** | [Travel RN PCU — Rochester, NY — $2260 Est. Wkly - Rochester, NY](https://nursingjobs.now/jobs/armstaffing/travel-rn-pcu-rochester-ny-2260-est-wkly-rochester-ny?utm_source=github&utm_medium=nurse-ratio-list) | ARMStaffing | Rochester, NY | Dec 31 |
-| **1:3 to 1:4** | [IMC/PCU/Stepdown - RN](https://nursingjobs.now/jobs/malone-healthcare/imc-pcu-stepdown-rn?utm_source=github&utm_medium=nurse-ratio-list) | Malone Healthcare | Atlanta, GA and 200 more | Dec 31 |
-| **1:5 to 1:6** | [Travel RN - Emergency Dept - Rochester, NY](https://nursingjobs.now/jobs/american-traveler/travel-rn-emergency-dept-rochester-ny?utm_source=github&utm_medium=nurse-ratio-list) | American Traveler | Rochester, NY | Dec 30 |
+| **1:3 to 1:5** | [RN: Oncology](https://nursingjobs.now/jobs/atlas-medstaff/rn-oncology?utm_source=github&utm_medium=nurse-ratio-list) | Atlas MedStaff | St. Louis, MO and 58 more | Dec 31 |
 | **1:1** | [Travel RN - Operating Room - Plattsburgh, NY](https://nursingjobs.now/jobs/american-traveler/travel-rn-operating-room-plattsburgh-ny?utm_source=github&utm_medium=nurse-ratio-list) | American Traveler | Plattsburgh, NY | Dec 30 |
-| **1:3** | [Registered Nurse – Infusion - Intravenous Therapy N](https://nursingjobs.now/jobs/amn-healthcare/registered-nurse-infusion-intravenous-therapy-n?utm_source=github&utm_medium=nurse-ratio-list) | AMN Healthcare | Atlanta, GA and 4 more | Dec 30 |
 | **1:5 to 1:7** | [Travel Registered Nurse - Medical Surgical With Telemetry - Rochester, NY](https://nursingjobs.now/jobs/cross-country-healthcare/travel-registered-nurse-medical-surgical-with-telemetry-rochester-ny?utm_source=github&utm_medium=nurse-ratio-list) | Cross Country Healthcare | Rochester, NY | Dec 30 |
-| **1:2** | [RN, Endoscopy](https://nursingjobs.now/jobs/pulse-healthcare-services/rn-endoscopy?utm_source=github&utm_medium=nurse-ratio-list) | Pulse Healthcare Services | Seattle, WA and 7 more | Dec 30 |
 | **1:4** | [RN, Oncology](https://nursingjobs.now/jobs/pulse-healthcare-services/rn-oncology?utm_source=github&utm_medium=nurse-ratio-list) | Pulse Healthcare Services | Portland, OR and 23 more | Dec 30 |
-| **1:2** | [RN, PACU](https://nursingjobs.now/jobs/pulse-healthcare-services/rn-pacu?utm_source=github&utm_medium=nurse-ratio-list) | Pulse Healthcare Services | Springfield, MO and 25 more | Dec 30 |
-| **1:6** | [RN, Rehab](https://nursingjobs.now/jobs/pulse-healthcare-services/rn-rehab?utm_source=github&utm_medium=nurse-ratio-list) | Pulse Healthcare Services | Arlington, TX and 17 more | Dec 30 |
-| **1:3 to 1:4** | [RN, Stepdown](https://nursingjobs.now/jobs/pulse-healthcare-services/rn-stepdown?utm_source=github&utm_medium=nurse-ratio-list) | Pulse Healthcare Services | St. Louis, MO and 37 more | Dec 30 |
+| **1:2** | [RN, PACU](https://nursingjobs.now/jobs/pulse-healthcare-services/rn-pacu?utm_source=github&utm_medium=nurse-ratio-list) | Pulse Healthcare Services | Springfield, MO and 24 more | Dec 30 |
 | **1:4** | [Travel RN - Med/Surg Tele - Plattsburgh, NY](https://nursingjobs.now/jobs/american-traveler/travel-rn-med-surg-tele-plattsburgh-ny?utm_source=github&utm_medium=nurse-ratio-list) | American Traveler | Plattsburgh, NY | Dec 28 |
 | **1:4** | [Travel RN: PCU/Stepdown - Bronx, NY](https://nursingjobs.now/jobs/wellspring-one/travel-rn-pcu-stepdown-bronx-ny?utm_source=github&utm_medium=nurse-ratio-list) | Wellspring One | Bronx, NY | Dec 28 |
-| **1:5 to 1:7** | [Travel RN - Med/Surg Tele - Rochester, NY](https://nursingjobs.now/jobs/american-traveler/travel-rn-med-surg-tele-rochester-ny?utm_source=github&utm_medium=nurse-ratio-list) | American Traveler | Rochester, NY | Dec 25 |
 | **1:5** | [Travel RN ER — Buffalo, NY — $2316 Est. Wkly - Buffalo, NY](https://nursingjobs.now/jobs/armstaffing/travel-rn-er-buffalo-ny-2316-est-wkly-buffalo-ny?utm_source=github&utm_medium=nurse-ratio-list) | ARMStaffing | Buffalo, NY | Dec 25 |
 | **1:2** | [Travel RN ICU — Brooklyn, NY — $2222 Est. Wkly - Brooklyn, NY](https://nursingjobs.now/jobs/armstaffing/travel-rn-icu-brooklyn-ny-2222-est-wkly-brooklyn-ny?utm_source=github&utm_medium=nurse-ratio-list) | ARMStaffing | Brooklyn, NY | Dec 25 |
 | **1:5 to 1:7** | [Travel RN MedSurg/Tele — Rochester, NY — $2152 Est. Wkly - Rochester, NY](https://nursingjobs.now/jobs/armstaffing/travel-rn-medsurg-tele-rochester-ny-2152-est-wkly-rochester-ny?utm_source=github&utm_medium=nurse-ratio-list) | ARMStaffing | Rochester, NY | Dec 25 |

@@ -1,11 +1,11 @@
 ---
 title: "Nurse-to-Patient Ratios in Wisconsin"
-description: "What 59 open nursing jobs in Wisconsin say about how many patients one nurse gets, by unit and by hospital. Updated every day."
+description: "What 65 open nursing jobs in Wisconsin say about how many patients one nurse gets, by unit and by hospital. Updated every day."
 ---
 
 # Nurse-to-Patient Ratios in Wisconsin
 
-**59 open nursing jobs in Wisconsin state a ratio, 1 of them posted by the hospital or its health system. Updated Dec 31, 2026.**
+**65 open nursing jobs in Wisconsin state a ratio, 2 of them posted by the hospital or its health system. Updated Jan 1, 2027.**
 
 > A ratio here is what the posting says for that unit on the day it was posted, not a promise and not the hospital's average. A posting that gives one for days and another for nights is listed with its first, so open it. In the interview, ask what the ratio was on the last three shifts.
 
@@ -14,16 +14,18 @@ description: "What 59 open nursing jobs in Wisconsin say about how many patients
 | Unit | Stated most often | Nine in ten postings within | Postings |
 |---|---|---|---:|
 | Intensive care (ICU) | **1:2** | 1:1 to 1:3 | 9 |
-| Step-down and progressive care | **1:3** | 1:3 to 1:6 | 10 |
-| Telemetry | **1:4** | 1:3 to 1:6 | 10 |
-| Medical-surgical | **1:4 to 1:5** | 1:3 to 1:6 | 17 |
+| Step-down and progressive care | **1:3** | 1:3 to 1:6 | 7 |
+| Telemetry | **1:4** | 1:3 to 1:6 | 11 |
+| Medical-surgical | **1:4 to 1:5** | 1:3 to 1:6 | 19 |
 | Emergency | **1:4** | 1:3 to 1:4 | 8 |
+| Newborn intensive care (NICU) | **1:1 to 1:3** | 1:1 to 1:3 | 4 |
 | Pediatrics | **1:3** | 1:3 to 1:4 | 4 |
 
 ## Posted by hospitals
 
 | Ratio | Job | Employer | Where | Posted on |
 |---|---|---|---|---|
+| **1:4 to 1:6** | [Registered Nurse (RN) Rehabilitation](https://nursingjobs.now/jobs/lifepoint-health/registered-nurse-rn-rehabilitation?utm_source=github&utm_medium=nurse-ratio-list) | LifePoint Health | Tacoma, WA and 43 more | Dec 30 |
 | **1:1 to 1:3** | [Registered Nurse - Stepdown/Critical Care](https://nursingjobs.now/jobs/ssm-health/registered-nurse-stepdown-critical-care?utm_source=github&utm_medium=nurse-ratio-list) | SSM Health | Fond du Lac, WI and 5 more | Dec 28 |
 
 ## Travel and contract assignments
@@ -32,21 +34,22 @@ Posted by staffing agencies, for a hospital their posting may not name.
 
 | Ratio | Job | Employer | Where | Posted on |
 |---|---|---|---|---|
-| **1:3 to 1:4** | [IMC/PCU/Stepdown - RN](https://nursingjobs.now/jobs/malone-healthcare/imc-pcu-stepdown-rn?utm_source=github&utm_medium=nurse-ratio-list) | Malone Healthcare | Atlanta, GA and 200 more | Dec 31 |
-| **1:3 to 1:4** | [RN ER](https://nursingjobs.now/jobs/alliance-services-inc/rn-er?utm_source=github&utm_medium=nurse-ratio-list) | Alliance Services Inc (ASI) | Grafton, WI and 11 more | Dec 30 |
+| **1:6** | [Med Surg/Tele - RN](https://nursingjobs.now/jobs/malone-healthcare/med-surg-tele-rn?utm_source=github&utm_medium=nurse-ratio-list) | Malone Healthcare | Lake Havasu City, AZ and 116 more | Jan 1 |
+| **1:4 to 1:5** | [Oncology - RN](https://nursingjobs.now/jobs/malone-healthcare/oncology-rn?utm_source=github&utm_medium=nurse-ratio-list) | Malone Healthcare | Omaha, NE and 63 more | Jan 1 |
+| **1:3 to 1:5** | [RN: Oncology](https://nursingjobs.now/jobs/atlas-medstaff/rn-oncology?utm_source=github&utm_medium=nurse-ratio-list) | Atlas MedStaff | St. Louis, MO and 58 more | Dec 31 |
+| **1:5 to 1:6** | [Registered Nurse Trauma - Marshfield, WI](https://nursingjobs.now/jobs/ideal-hire/registered-nurse-trauma-marshfield-wi?utm_source=github&utm_medium=nurse-ratio-list) | iDEAL Hire | Marshfield, WI | Dec 31 |
+| **1:1 to 1:3** | [Travel RN: NICU - Green Bay, WI](https://nursingjobs.now/jobs/wellspring-one/travel-rn-nicu-green-bay-wi?utm_source=github&utm_medium=nurse-ratio-list) | Wellspring One | Green Bay, WI | Dec 31 |
+| **1:3 to 1:4** | [RN ER](https://nursingjobs.now/jobs/alliance-services-inc/rn-er?utm_source=github&utm_medium=nurse-ratio-list) | Alliance Services Inc (ASI) | Grafton, WI and 9 more | Dec 30 |
+| **1:1 to 1:3** | [RN Neonatal Intensive Care Nurse](https://nursingjobs.now/jobs/alliance-services-inc/rn-neonatal-intensive-care-nurse?utm_source=github&utm_medium=nurse-ratio-list) | Alliance Services Inc (ASI) | Milwaukee, WI and 1 more | Dec 30 |
 | **1:2** | [Travel RN - ICU - Cudahy, WI](https://nursingjobs.now/jobs/american-traveler/travel-rn-icu-cudahy-wi?utm_source=github&utm_medium=nurse-ratio-list) | American Traveler | Cudahy, WI | Dec 30 |
 | **1:2** | [Travel Registered Nurse - Intensive Care Unit - Cudahy, WI](https://nursingjobs.now/jobs/cross-country-healthcare/travel-registered-nurse-intensive-care-unit-cudahy-wi?utm_source=github&utm_medium=nurse-ratio-list) | Cross Country Healthcare | Cudahy, WI | Dec 30 |
 | **1:5 to 1:6** | [Travel Registered Nurse - Medical Surgical Floor - Appleton, WI](https://nursingjobs.now/jobs/cross-country-healthcare/travel-registered-nurse-medical-surgical-floor-appleton-wi?utm_source=github&utm_medium=nurse-ratio-list) | Cross Country Healthcare | Appleton, WI | Dec 30 |
 | **1:4** | [Travel Registered Nurse - Medical Surgical With Telemetry - Madison, WI](https://nursingjobs.now/jobs/cross-country-healthcare/travel-registered-nurse-medical-surgical-with-telemetry-madison-wi?utm_source=github&utm_medium=nurse-ratio-list) | Cross Country Healthcare | Madison, WI | Dec 30 |
-| **1:4 to 1:6** | [RN Stepdown](https://nursingjobs.now/jobs/alliance-services-inc/rn-stepdown?utm_source=github&utm_medium=nurse-ratio-list) | Alliance Services Inc (ASI) | Macon, GA and 7 more | Dec 29 |
+| **1:1** | [CVOR - RN](https://nursingjobs.now/jobs/malone-healthcare/cvor-rn?utm_source=github&utm_medium=nurse-ratio-list) | Malone Healthcare | Fort Walton Beach, FL and 60 more | Dec 30 |
 | **1:5** | [Travel RN - Med/Surg Tele - Madison, WI](https://nursingjobs.now/jobs/american-traveler/travel-rn-med-surg-tele-madison-wi?utm_source=github&utm_medium=nurse-ratio-list) | American Traveler | Madison, WI | Dec 29 |
-| **1:2** | [RN ICU](https://nursingjobs.now/jobs/alliance-services-inc/rn-icu?utm_source=github&utm_medium=nurse-ratio-list) | Alliance Services Inc (ASI) | Grafton, WI and 9 more | Dec 28 |
 | **1:2** | [Travel RN - ICU - Grafton, WI](https://nursingjobs.now/jobs/american-traveler/travel-rn-icu-grafton-wi?utm_source=github&utm_medium=nurse-ratio-list) | American Traveler | Grafton, WI | Dec 28 |
 | **1:1 to 1:3** | [Travel RN - Neonatal ICU - Milwaukee, WI](https://nursingjobs.now/jobs/american-traveler/travel-rn-neonatal-icu-milwaukee-wi?utm_source=github&utm_medium=nurse-ratio-list) | American Traveler | Milwaukee, WI | Dec 28 |
 | **1:3** | [Travel Registered Nurse - Post Anesthesia Care Unit - Neenah, WI](https://nursingjobs.now/jobs/cross-country-healthcare/travel-registered-nurse-post-anesthesia-care-unit-neenah-wi?utm_source=github&utm_medium=nurse-ratio-list) | Cross Country Healthcare | Neenah, WI | Dec 28 |
-| **1:3** | [Mother Baby/Postpartum - RN](https://nursingjobs.now/jobs/malone-healthcare/mother-baby-postpartum-rn?utm_source=github&utm_medium=nurse-ratio-list) | Malone Healthcare | Arlington, TX and 28 more | Dec 28 |
-| **1:4 to 1:5** | [Travel RN: PCU/Stepdown - Marshfield, WI](https://nursingjobs.now/jobs/wellspring-one/travel-rn-pcu-stepdown-marshfield-wi?utm_source=github&utm_medium=nurse-ratio-list) | Wellspring One | Marshfield, WI | Dec 28 |
-| **1:6 to 1:7** | [Rehab - RN](https://nursingjobs.now/jobs/malone-healthcare/rehab-rn?utm_source=github&utm_medium=nurse-ratio-list) | Malone Healthcare | Lancaster, PA and 43 more | Dec 25 |
 | **1:2 to 1:3** | [Travel RN - ICU - Baraboo, WI](https://nursingjobs.now/jobs/american-traveler/travel-rn-icu-baraboo-wi?utm_source=github&utm_medium=nurse-ratio-list) | American Traveler | Baraboo, WI | Dec 23 |
 | **1:4 to 1:5** | [Travel RN - Med/Surg - Elkhorn, WI](https://nursingjobs.now/jobs/american-traveler/travel-rn-med-surg-elkhorn-wi?utm_source=github&utm_medium=nurse-ratio-list) | American Traveler | Elkhorn, WI | Dec 22 |
 | **1:3** | [Travel Registered Nurse - Intermediate Care Unit - Madison, WI](https://nursingjobs.now/jobs/cross-country-healthcare/travel-registered-nurse-intermediate-care-unit-madison-wi?utm_source=github&utm_medium=nurse-ratio-list) | Cross Country Healthcare | Madison, WI | Dec 22 |
@@ -58,6 +61,7 @@ Posted by staffing agencies, for a hospital their posting may not name.
 | **1:4** | [Travel Registered Nurse - Medical Surgical With Telemetry - Marshfield, WI](https://nursingjobs.now/jobs/cross-country-healthcare/travel-registered-nurse-medical-surgical-with-telemetry-marshfield-wi?utm_source=github&utm_medium=nurse-ratio-list) | Cross Country Healthcare | Marshfield, WI | Dec 21 |
 | **1:4 to 1:5** | [Travel Registered Nurse - Progressive Care Unit - Marshfield, WI](https://nursingjobs.now/jobs/cross-country-healthcare/travel-registered-nurse-progressive-care-unit-marshfield-wi?utm_source=github&utm_medium=nurse-ratio-list) | Cross Country Healthcare | Marshfield, WI | Dec 21 |
 | **1:4 to 1:5** | [Travel Registered Nurse - Step Down Unit - Weston, WI](https://nursingjobs.now/jobs/cross-country-healthcare/travel-registered-nurse-step-down-unit-weston-wi?utm_source=github&utm_medium=nurse-ratio-list) | Cross Country Healthcare | Weston, WI | Dec 21 |
+| **1:3** | [Travel RN: ER - Marshfield, WI](https://nursingjobs.now/jobs/wellspring-one/travel-rn-er-marshfield-wi?utm_source=github&utm_medium=nurse-ratio-list) | Wellspring One | Marshfield, WI | Dec 21 |
 | **1:5** | [RN Tele](https://nursingjobs.now/jobs/alliance-services-inc/rn-tele?utm_source=github&utm_medium=nurse-ratio-list) | Alliance Services Inc (ASI) | Grafton, WI and 2 more | Dec 18 |
 | **1:3 to 1:4** | [Travel RN - Emergency Dept - West Allis, WI](https://nursingjobs.now/jobs/american-traveler/travel-rn-emergency-dept-west-allis-wi?utm_source=github&utm_medium=nurse-ratio-list) | American Traveler | West Allis, WI | Dec 18 |
 | **1:3 to 1:6** | [Travel RN - Telemetry - Progressive Care Unit - Beaver Dam, WI](https://nursingjobs.now/jobs/american-traveler/travel-rn-telemetry-progressive-care-unit-beaver-dam-wi?utm_source=github&utm_medium=nurse-ratio-list) | American Traveler | Beaver Dam, WI | Dec 18 |
@@ -66,6 +70,9 @@ Posted by staffing agencies, for a hospital their posting may not name.
 | **1:4 to 1:5** | [Travel Registered Nurse - Medical Surgical Floor - Wausau, WI](https://nursingjobs.now/jobs/cross-country-healthcare/travel-registered-nurse-medical-surgical-floor-wausau-wi?utm_source=github&utm_medium=nurse-ratio-list) | Cross Country Healthcare | Wausau, WI | Dec 18 |
 | **1:2** | [Travel Registered Nurse - Intensive Care Unit - Antigo, WI](https://nursingjobs.now/jobs/cross-country-healthcare/travel-registered-nurse-intensive-care-unit-antigo-wi?utm_source=github&utm_medium=nurse-ratio-list) | Cross Country Healthcare | Antigo, WI | Dec 17 |
 | **1:4** | [Travel Registered Nurse - Pediatric Floor - Madison, WI](https://nursingjobs.now/jobs/cross-country-healthcare/travel-registered-nurse-pediatric-floor-madison-wi?utm_source=github&utm_medium=nurse-ratio-list) | Cross Country Healthcare | Madison, WI | Dec 17 |
+| **1:2** | [RN ICU - Rhinelander, WI](https://nursingjobs.now/jobs/ghr-healthcare-llc/rn-icu-rhinelander-wi?utm_source=github&utm_medium=nurse-ratio-list) | GHR Healthcare | Rhinelander, WI | Dec 17 |
+| **1:4 to 1:5** | [RN Med/Surg - Wausau, WI](https://nursingjobs.now/jobs/ghr-healthcare-llc/rn-med-surg-wausau-wi?utm_source=github&utm_medium=nurse-ratio-list) | GHR Healthcare | Wausau, WI | Dec 17 |
+| **1:3** | [RN PACU - Madison, WI](https://nursingjobs.now/jobs/ghr-healthcare-llc/rn-pacu-madison-wi?utm_source=github&utm_medium=nurse-ratio-list) | GHR Healthcare | Madison, WI | Dec 17 |
 | **1:2** | [Travel RN ICU- Rhinelander, Wisconsin - Rhinelander, WI](https://nursingjobs.now/jobs/ghr-healthcare/travel-rn-icu-rhinelander-wisconsin-rhinelander-wi?utm_source=github&utm_medium=nurse-ratio-list) | GHR Healthcare | Rhinelander, WI | Dec 17 |
 | **1:4 to 1:5** | [Travel RN Med/Surg- Wausau, Wisconsin - Wausau, WI](https://nursingjobs.now/jobs/ghr-healthcare/travel-rn-med-surg-wausau-wisconsin-wausau-wi?utm_source=github&utm_medium=nurse-ratio-list) | GHR Healthcare | Wausau, WI | Dec 17 |
 | **1:3** | [Travel RN PACU- Madison, Wisconsin - Madison, WI](https://nursingjobs.now/jobs/ghr-healthcare/travel-rn-pacu-madison-wisconsin-madison-wi?utm_source=github&utm_medium=nurse-ratio-list) | GHR Healthcare | Madison, WI | Dec 17 |

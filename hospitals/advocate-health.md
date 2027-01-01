@@ -5,7 +5,7 @@ description: "The nurse-to-patient ratios Advocate Health states in 7 open nursi
 
 # Advocate Health Nurse-to-Patient Ratios
 
-**Advocate Health states 1:2 to 1:5 across 7 open nursing jobs in Georgia, North Carolina. Updated Dec 31, 2026.**
+**Advocate Health states 1:2 to 1:5 across 7 open nursing jobs in Georgia, North Carolina. Updated Jan 1, 2027.**
 
 > A ratio here is what the posting says for that unit on the day it was posted, not a promise and not the hospital's average. A posting that gives one for days and another for nights is listed with its first, so open it. In the interview, ask what the ratio was on the last three shifts.
 

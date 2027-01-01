@@ -5,7 +5,7 @@ description: "What 12 open nursing jobs in District of Columbia say about how ma
 
 # Nurse-to-Patient Ratios in District of Columbia
 
-**12 open nursing jobs in District of Columbia state a ratio, 0 of them posted by the hospital or its health system. Updated Dec 31, 2026.**
+**12 open nursing jobs in District of Columbia state a ratio, 0 of them posted by the hospital or its health system. Updated Jan 1, 2027.**
 
 > A ratio here is what the posting says for that unit on the day it was posted, not a promise and not the hospital's average. A posting that gives one for days and another for nights is listed with its first, so open it. In the interview, ask what the ratio was on the last three shifts.
 

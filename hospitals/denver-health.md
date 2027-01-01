@@ -5,7 +5,7 @@ description: "The nurse-to-patient ratios Denver Health states in 13 open nursin
 
 # Denver Health Nurse-to-Patient Ratios
 
-**Denver Health states 1:2 to 1:8 across 13 open nursing jobs in Colorado. Updated Dec 31, 2026.**
+**Denver Health states 1:2 to 1:8 across 13 open nursing jobs in Colorado. Updated Jan 1, 2027.**
 
 > A ratio here is what the posting says for that unit on the day it was posted, not a promise and not the hospital's average. A posting that gives one for days and another for nights is listed with its first, so open it. In the interview, ask what the ratio was on the last three shifts.
 
