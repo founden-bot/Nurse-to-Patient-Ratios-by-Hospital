@@ -1,11 +1,11 @@
 ---
 title: "Sentara Health Nurse-to-Patient Ratios"
-description: "The nurse-to-patient ratios Sentara Health states in 18 open nursing jobs, by unit. Updated every day."
+description: "The nurse-to-patient ratios Sentara Health states in 17 open nursing jobs, by unit. Updated every day."
 ---
 
 # Sentara Health Nurse-to-Patient Ratios
 
-**Sentara Health states 1:1 to 1:6 across 18 open nursing jobs in North Carolina, Virginia. Updated Jan 1, 2027.**
+**Sentara Health states 1:1 to 1:6 across 17 open nursing jobs in North Carolina, Virginia. Updated Jan 2, 2027.**
 
 > A ratio here is what the posting says for that unit on the day it was posted, not a promise and not the hospital's average. A posting that gives one for days and another for nights is listed with its first, so open it. In the interview, ask what the ratio was on the last three shifts.
 
@@ -14,7 +14,7 @@ description: "The nurse-to-patient ratios Sentara Health states in 18 open nursi
 | Unit | Stated most often | Nine in ten postings within | Postings |
 |---|---|---|---:|
 | Step-down and progressive care | **1:4** | 1:4 to 1:5 | 5 |
-| Medical-surgical | **1:6** | 1:4 to 1:6 | 4 |
+| Medical-surgical | **1:4 to 1:5** | 1:4 to 1:6 | 3 |
 | Cardiac | **1:1** | 1:1 to 1:5 | 3 |
 
 ## The jobs, in the postings' own words
@@ -36,6 +36,5 @@ description: "The nurse-to-patient ratios Sentara Health states in 18 open nursi
 - **1:3** [Registered Nurse (RN) Labor and Delivery](https://nursingjobs.now/jobs/sentara-health/registered-nurse-rn-labor-and-delivery?utm_source=github&utm_medium=nurse-ratio-list), Harrisonburg, VA, posted Dec 1: "nursery has a 1 to 1 ratio while our intermediate care babies have a 1 to 3 nursing ratio. Our LDRP ..."
 - **1:4** [Registered Nurse Unit Coordinator - Vascular Intermediate Care Unit](https://nursingjobs.now/jobs/sentara-health/registered-nurse-unit-coordinator-vascular-intermediate-care-unit?utm_source=github&utm_medium=nurse-ratio-list), Norfolk, VA, posted Nov 24: "... healthcare needs. Nurse to patient ratio on 9 Kaufman is 1:4. Education Bachelor of Science Nursing- BSN or MSN Required Certification/Licensure"
 - **1:6** [Registered Nurse (RN) - Acute Medical Telemetry (Tele)](https://nursingjobs.now/jobs/sentara-health/registered-nurse-rn-acute-medical-telemetry-tele?utm_source=github&utm_medium=nurse-ratio-list), Williamsburg, VA, posted Nov 20: "... chf, CVA, COPD, ARS, and wound patients. We are typically 1:6 and sometimes 1:5 patient ratio. There are also PCTs on the unit to assist ..."
-- **1:6** [Registered Nurse - Med-Surg Oncology](https://nursingjobs.now/jobs/sentara-health/registered-nurse-med-surg-oncology?utm_source=github&utm_medium=nurse-ratio-list), Harrisonburg, VA, posted Nov 18: "electronic medical record Supportive staffing with: RN ratios of 1:6 with charge nurse & PCT support PCT ratios of 1:8-13 with charge nurse & RN ..."
 
 [All hospitals](../README.md)

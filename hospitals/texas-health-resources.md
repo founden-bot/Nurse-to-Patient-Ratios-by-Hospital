@@ -5,7 +5,7 @@ description: "The nurse-to-patient ratios Texas Health Resources states in 5 ope
 
 # Texas Health Resources Nurse-to-Patient Ratios
 
-**Texas Health Resources states 1:2 to 1:5 across 5 open nursing jobs in Texas. Updated Jan 1, 2027.**
+**Texas Health Resources states 1:2 to 1:5 across 5 open nursing jobs in Texas. Updated Jan 2, 2027.**
 
 > A ratio here is what the posting says for that unit on the day it was posted, not a promise and not the hospital's average. A posting that gives one for days and another for nights is listed with its first, so open it. In the interview, ask what the ratio was on the last three shifts.
 

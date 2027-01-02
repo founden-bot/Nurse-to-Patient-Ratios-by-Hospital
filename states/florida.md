@@ -1,11 +1,11 @@
 ---
 title: "Nurse-to-Patient Ratios in Florida"
-description: "What 108 open nursing jobs in Florida say about how many patients one nurse gets, by unit and by hospital. Updated every day."
+description: "What 116 open nursing jobs in Florida say about how many patients one nurse gets, by unit and by hospital. Updated every day."
 ---
 
 # Nurse-to-Patient Ratios in Florida
 
-**108 open nursing jobs in Florida state a ratio, 3 of them posted by the hospital or its health system. Updated Jan 1, 2027.**
+**116 open nursing jobs in Florida state a ratio, 3 of them posted by the hospital or its health system. Updated Jan 2, 2027.**
 
 > A ratio here is what the posting says for that unit on the day it was posted, not a promise and not the hospital's average. A posting that gives one for days and another for nights is listed with its first, so open it. In the interview, ask what the ratio was on the last three shifts.
 
@@ -13,13 +13,13 @@ description: "What 108 open nursing jobs in Florida say about how many patients 
 
 | Unit | Stated most often | Nine in ten postings within | Postings |
 |---|---|---|---:|
-| Intensive care (ICU) | **1:2** | 1:1 to 1:3 | 24 |
-| Step-down and progressive care | **1:4 to 1:5** | 1:3 to 1:6 | 17 |
-| Telemetry | **1:6** | 1:4 to 1:7 | 40 |
-| Medical-surgical | **1:6** | 1:4 to 1:7 | 14 |
+| Intensive care (ICU) | **1:2** | 1:1 to 1:3 | 26 |
+| Step-down and progressive care | **1:4 to 1:5** | 1:3 to 1:6 | 19 |
+| Telemetry | **1:6** | 1:4 to 1:7 | 41 |
+| Medical-surgical | **1:6** | 1:4 to 1:7 | 18 |
 | Emergency | **1:4** | 1:4 to 1:5 | 6 |
 | Operating room and perioperative | **1:1** | 1:1 | 7 |
-| Cardiac | **1:1** | 1:1 to 1:6 | 9 |
+| Cardiac | **1:1** | 1:1 to 1:6 | 10 |
 
 ## Posted by hospitals
 
@@ -35,11 +35,15 @@ Posted by staffing agencies, for a hospital their posting may not name.
 
 | Ratio | Job | Employer | Where | Posted on |
 |---|---|---|---|---|
+| **1:5** | [IMC/PCU/Stepdown - RN](https://nursingjobs.now/jobs/malone-healthcare/imc-pcu-stepdown-rn?utm_source=github&utm_medium=nurse-ratio-list) | Malone Healthcare | Louisville, KY and 208 more | Jan 2 |
+| **1:2** | [L&D - RN](https://nursingjobs.now/jobs/malone-healthcare/l-d-rn?utm_source=github&utm_medium=nurse-ratio-list) | Malone Healthcare | Riverside, CA and 170 more | Jan 2 |
 | **1:6** | [Travel RN MedSurg/Tele — Titusville, FL — $1540 Est. Wkly - Titusville, FL](https://nursingjobs.now/jobs/armstaffing/travel-rn-medsurg-tele-titusville-fl-1540-est-wkly-titusville-fl?utm_source=github&utm_medium=nurse-ratio-list) | ARMStaffing | Titusville, FL | Jan 1 |
 | **1:4** | [Registered Nurse IMC/PCU/Stepdown - Bradenton, FL](https://nursingjobs.now/jobs/ideal-hire/registered-nurse-imc-pcu-stepdown-bradenton-fl?utm_source=github&utm_medium=nurse-ratio-list) | iDEAL Hire | Bradenton, FL | Jan 1 |
 | **1:5** | [Registered Nurse IMC/PCU/Stepdown - Inverness, FL](https://nursingjobs.now/jobs/ideal-hire/registered-nurse-imc-pcu-stepdown-inverness-fl?utm_source=github&utm_medium=nurse-ratio-list) | iDEAL Hire | Inverness, FL | Jan 1 |
-| **1:2 to 1:3** | [CVICU - RN](https://nursingjobs.now/jobs/malone-healthcare/cvicu-rn?utm_source=github&utm_medium=nurse-ratio-list) | Malone Healthcare | North Charleston, SC and 47 more | Jan 1 |
-| **1:5** | [Telemetry - RN](https://nursingjobs.now/jobs/malone-healthcare/telemetry-rn?utm_source=github&utm_medium=nurse-ratio-list) | Malone Healthcare | St. Louis, MO and 138 more | Jan 1 |
+| **1:2** | [CVICU - RN](https://nursingjobs.now/jobs/malone-healthcare/cvicu-rn?utm_source=github&utm_medium=nurse-ratio-list) | Malone Healthcare | Albuquerque, NM and 50 more | Jan 1 |
+| **1:5 to 1:6** | [Med Surg/Ortho - RN](https://nursingjobs.now/jobs/malone-healthcare/med-surg-ortho-rn?utm_source=github&utm_medium=nurse-ratio-list) | Malone Healthcare | Englewood, CO and 12 more | Jan 1 |
+| **1:4** | [RN, MedSurg](https://nursingjobs.now/jobs/pulse-healthcare-services/rn-medsurg?utm_source=github&utm_medium=nurse-ratio-list) | Pulse Healthcare Services | Portland, OR and 87 more | Jan 1 |
+| **1:4** | [RN, PCU](https://nursingjobs.now/jobs/pulse-healthcare-services/rn-pcu?utm_source=github&utm_medium=nurse-ratio-list) | Pulse Healthcare Services | Lubbock, TX and 45 more | Jan 1 |
 | **1:5** | [Travel Registered Nurse - Progressive Care Unit - Fort Myers, FL](https://nursingjobs.now/jobs/cross-country-healthcare/travel-registered-nurse-progressive-care-unit-fort-myers-fl?utm_source=github&utm_medium=nurse-ratio-list) | Cross Country Healthcare | Fort Myers, FL | Dec 31 |
 | **1:2** | [Registered Nurse CVICU - Inverness, FL](https://nursingjobs.now/jobs/ideal-hire/registered-nurse-cvicu-inverness-fl?utm_source=github&utm_medium=nurse-ratio-list) | iDEAL Hire | Inverness, FL | Dec 31 |
 | **1:2** | [Registered Nurse ICU - Brandon, FL](https://nursingjobs.now/jobs/ideal-hire/registered-nurse-icu-brandon-fl?utm_source=github&utm_medium=nurse-ratio-list) | iDEAL Hire | Brandon, FL | Dec 31 |
@@ -53,7 +57,6 @@ Posted by staffing agencies, for a hospital their posting may not name.
 | **1:5 to 1:6** | [Registered Nurse Telemetry - Panama City, FL](https://nursingjobs.now/jobs/ideal-hire/registered-nurse-telemetry-panama-city-fl?utm_source=github&utm_medium=nurse-ratio-list) | iDEAL Hire | Panama City, FL | Dec 31 |
 | **1:5** | [Travel RN - Telemetry - Progressive Care Unit - Melbourne, FL](https://nursingjobs.now/jobs/american-traveler/travel-rn-telemetry-progressive-care-unit-melbourne-fl?utm_source=github&utm_medium=nurse-ratio-list) | American Traveler | Melbourne, FL | Dec 30 |
 | **1:6** | [Travel RN - Telemetry - Tallahassee, FL](https://nursingjobs.now/jobs/american-traveler/travel-rn-telemetry-tallahassee-fl?utm_source=github&utm_medium=nurse-ratio-list) | American Traveler | Tallahassee, FL | Dec 30 |
-| **1:1** | [CVOR - RN](https://nursingjobs.now/jobs/malone-healthcare/cvor-rn?utm_source=github&utm_medium=nurse-ratio-list) | Malone Healthcare | Fort Walton Beach, FL and 60 more | Dec 30 |
 | **1:1** | [Travel RN - Operating Room - Cardiovascular OR/CVOR - Fort Walton Beach, FL](https://nursingjobs.now/jobs/american-traveler/travel-rn-operating-room-cardiovascular-or-cvor-fort-walton-beach-fl?utm_source=github&utm_medium=nurse-ratio-list) | American Traveler | Fort Walton Beach, FL | Dec 29 |
 | **1:2** | [Travel RN CVICU — Inverness, FL — $1812 Est. Wkly - Inverness, FL](https://nursingjobs.now/jobs/armstaffing/travel-rn-cvicu-inverness-fl-1812-est-wkly-inverness-fl?utm_source=github&utm_medium=nurse-ratio-list) | ARMStaffing | Inverness, FL | Dec 29 |
 | **1:1** | [Travel CVOR RN - Wright, FL](https://nursingjobs.now/jobs/procare-usa/travel-cvor-rn-wright-fl?utm_source=github&utm_medium=nurse-ratio-list) | ProCare USA | Wright, FL | Dec 29 |
@@ -117,18 +120,23 @@ Posted by staffing agencies, for a hospital their posting may not name.
 | **1:2** | [Travel Registered Nurse - Intensive Care Unit - Brandon, FL](https://nursingjobs.now/jobs/cross-country-healthcare/travel-registered-nurse-intensive-care-unit-brandon-fl?utm_source=github&utm_medium=nurse-ratio-list) | Cross Country Healthcare | Brandon, FL | Dec 17 |
 | **1:4 to 1:5** | [RN Cardiac Stepdown - Panama City, FL](https://nursingjobs.now/jobs/ghr-healthcare-llc/rn-cardiac-stepdown-panama-city-fl?utm_source=github&utm_medium=nurse-ratio-list) | GHR Healthcare | Panama City, FL | Dec 17 |
 | **1:4 to 1:5** | [Travel RN Cardiac Stepdown- Panama City, Florida - Panama City, FL](https://nursingjobs.now/jobs/ghr-healthcare/travel-rn-cardiac-stepdown-panama-city-florida-panama-city-fl?utm_source=github&utm_medium=nurse-ratio-list) | GHR Healthcare | Panama City, FL | Dec 17 |
+| **1:1 to 1:3** | [Travel ICU RN - Gainesville, FL](https://nursingjobs.now/jobs/procare-usa/travel-icu-rn-gainesville-fl?utm_source=github&utm_medium=nurse-ratio-list) | ProCare USA | Gainesville, FL | Dec 17 |
 | **1:6** | [Travel RN - Cardiac Telemetry - Fort Lauderdale, FL](https://nursingjobs.now/jobs/american-traveler/travel-rn-cardiac-telemetry-fort-lauderdale-fl?utm_source=github&utm_medium=nurse-ratio-list) | American Traveler | Fort Lauderdale, FL | Dec 16 |
 | **1:1** | [Travel RN - Operating Room - Bradenton, FL](https://nursingjobs.now/jobs/american-traveler/travel-rn-operating-room-bradenton-fl?utm_source=github&utm_medium=nurse-ratio-list) | American Traveler | Bradenton, FL | Dec 16 |
 | **1:6** | [Travel RN - Telemetry - Fort Lauderdale, FL](https://nursingjobs.now/jobs/american-traveler/travel-rn-telemetry-fort-lauderdale-fl?utm_source=github&utm_medium=nurse-ratio-list) | American Traveler | Fort Lauderdale, FL | Dec 16 |
 | **1:3** | [Travel RN - Telemetry - Stepdown - Fort Lauderdale, FL](https://nursingjobs.now/jobs/american-traveler/travel-rn-telemetry-stepdown-fort-lauderdale-fl?utm_source=github&utm_medium=nurse-ratio-list) | American Traveler | Fort Lauderdale, FL | Dec 16 |
+| **1:1** | [Travel Cardiac Cath Lab RN - Hudson, FL](https://nursingjobs.now/jobs/procare-usa/travel-cardiac-cath-lab-rn-hudson-fl?utm_source=github&utm_medium=nurse-ratio-list) | ProCare USA | Hudson, FL | Dec 16 |
+| **1:6** | [Travel Med Surg - Telemetry RN - Largo, FL](https://nursingjobs.now/jobs/procare-usa/travel-med-surg-telemetry-rn-largo-fl?utm_source=github&utm_medium=nurse-ratio-list) | ProCare USA | Largo, FL | Dec 16 |
 | **1:1** | [Travel RN - Cardiac Cath Lab - Pensacola, FL](https://nursingjobs.now/jobs/american-traveler/travel-rn-cardiac-cath-lab-pensacola-fl?utm_source=github&utm_medium=nurse-ratio-list) | American Traveler | Pensacola, FL | Dec 15 |
 | **1:2** | [Travel RN - ICU - Brandon, FL](https://nursingjobs.now/jobs/american-traveler/travel-rn-icu-brandon-fl?utm_source=github&utm_medium=nurse-ratio-list) | American Traveler | Brandon, FL | Dec 14 |
 | **1:2** | [Travel RN - Medical ICU - Melbourne, FL](https://nursingjobs.now/jobs/american-traveler/travel-rn-medical-icu-melbourne-fl?utm_source=github&utm_medium=nurse-ratio-list) | American Traveler | Melbourne, FL | Dec 14 |
 | **1:4** | [Travel RN - Telemetry - Progressive Care Unit - Brandon, FL](https://nursingjobs.now/jobs/american-traveler/travel-rn-telemetry-progressive-care-unit-brandon-fl?utm_source=github&utm_medium=nurse-ratio-list) | American Traveler | Brandon, FL | Dec 14 |
 | **1:1** | [Travel Registered Nurse - Charge Nurse - Bradenton, FL](https://nursingjobs.now/jobs/cross-country-healthcare/travel-registered-nurse-charge-nurse-bradenton-fl?utm_source=github&utm_medium=nurse-ratio-list) | Cross Country Healthcare | Bradenton, FL | Dec 14 |
+| **1:2** | [Travel ICU RN - Brandon, FL](https://nursingjobs.now/jobs/procare-usa/travel-icu-rn-brandon-fl?utm_source=github&utm_medium=nurse-ratio-list) | ProCare USA | Brandon, FL | Dec 14 |
 | **1:2** | [Travel RN - Cardiovascular ICU - Melbourne, FL](https://nursingjobs.now/jobs/american-traveler/travel-rn-cardiovascular-icu-melbourne-fl?utm_source=github&utm_medium=nurse-ratio-list) | American Traveler | Melbourne, FL | Dec 9 |
 | **1:6** | [Travel RN - Med/Surg Tele - Titusville, FL](https://nursingjobs.now/jobs/american-traveler/travel-rn-med-surg-tele-titusville-fl?utm_source=github&utm_medium=nurse-ratio-list) | American Traveler | Titusville, FL | Dec 8 |
 | **1:5 to 1:7** | [Travel RN - Telemetry - Bradenton, FL](https://nursingjobs.now/jobs/american-traveler/travel-rn-telemetry-bradenton-fl?utm_source=github&utm_medium=nurse-ratio-list) | American Traveler | Bradenton, FL | Dec 7 |
+| **1:5 to 1:7** | [Travel Med Surg - Telemetry RN - Bradenton, FL](https://nursingjobs.now/jobs/procare-usa/travel-med-surg-telemetry-rn-bradenton-fl?utm_source=github&utm_medium=nurse-ratio-list) | ProCare USA | Bradenton, FL | Dec 7 |
 | **1:2** | [Travel RN - Cardiovascular ICU - Bradenton, FL](https://nursingjobs.now/jobs/american-traveler/travel-rn-cardiovascular-icu-bradenton-fl?utm_source=github&utm_medium=nurse-ratio-list) | American Traveler | Bradenton, FL | Dec 3 |
 | **1:5 to 1:6** | [Travel RN - Telemetry - Panama City, FL](https://nursingjobs.now/jobs/american-traveler/travel-rn-telemetry-panama-city-fl?utm_source=github&utm_medium=nurse-ratio-list) | American Traveler | Panama City, FL | Dec 3 |
 | **1:4 to 1:5** | [Travel RN - Telemetry - Progressive Care Unit - Panama City, FL](https://nursingjobs.now/jobs/american-traveler/travel-rn-telemetry-progressive-care-unit-panama-city-fl?utm_source=github&utm_medium=nurse-ratio-list) | American Traveler | Panama City, FL | Dec 3 |

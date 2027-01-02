@@ -5,7 +5,7 @@ description: "The nurse-to-patient ratios Trinity Health states in 5 open nursin
 
 # Trinity Health Nurse-to-Patient Ratios
 
-**Trinity Health states 1:1 to 1:3 across 5 open nursing jobs in New York, Ohio, Pennsylvania. Updated Jan 1, 2027.**
+**Trinity Health states 1:1 to 1:3 across 5 open nursing jobs in New York, Ohio, Pennsylvania. Updated Jan 2, 2027.**
 
 > A ratio here is what the posting says for that unit on the day it was posted, not a promise and not the hospital's average. A posting that gives one for days and another for nights is listed with its first, so open it. In the interview, ask what the ratio was on the last three shifts.
 

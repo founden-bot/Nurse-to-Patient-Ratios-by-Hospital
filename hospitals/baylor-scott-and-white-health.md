@@ -1,11 +1,11 @@
 ---
 title: "Baylor Scott & White Health Nurse-to-Patient Ratios"
-description: "The nurse-to-patient ratios Baylor Scott & White Health states in 29 open nursing jobs, by unit. Updated every day."
+description: "The nurse-to-patient ratios Baylor Scott & White Health states in 28 open nursing jobs, by unit. Updated every day."
 ---
 
 # Baylor Scott & White Health Nurse-to-Patient Ratios
 
-**Baylor Scott & White Health states 1:1 to 1:5 across 29 open nursing jobs in Texas. Updated Jan 1, 2027.**
+**Baylor Scott & White Health states 1:1 to 1:5 across 28 open nursing jobs in Texas. Updated Jan 2, 2027.**
 
 > A ratio here is what the posting says for that unit on the day it was posted, not a promise and not the hospital's average. A posting that gives one for days and another for nights is listed with its first, so open it. In the interview, ask what the ratio was on the last three shifts.
 
@@ -15,8 +15,8 @@ description: "The nurse-to-patient ratios Baylor Scott & White Health states in 
 |---|---|---|---:|
 | Intensive care (ICU) | **1:2** | 1:1 to 1:3 | 21 |
 | Step-down and progressive care | **1:3 to 1:4** | 1:3 to 1:5 | 16 |
-| Telemetry | **1:4 to 1:5** | 1:3 to 1:5 | 18 |
-| Medical-surgical | **1:5** | 1:4 to 1:5 | 20 |
+| Telemetry | **1:4 to 1:5** | 1:3 to 1:5 | 17 |
+| Medical-surgical | **1:5** | 1:4 to 1:5 | 18 |
 | Emergency | **1:4** | 1:3 to 1:5 | 10 |
 | Labor and delivery, postpartum | **1:1** | 1:1 to 1:4 | 13 |
 | Newborn intensive care (NICU) | **1:1 to 1:4** | 1:1 to 1:4 | 5 |
@@ -54,6 +54,5 @@ description: "The nurse-to-patient ratios Baylor Scott & White Health states in 
 - **1:5** [RN Post Surgical](https://nursingjobs.now/jobs/baylor-scott-and-white-health/rn-post-surgical?utm_source=github&utm_medium=nurse-ratio-list), Dallas, TX, posted Dec 21: "member. Patient Population: Urology, Colon, Rectal Patient Ratios: 1: 5 Number of Beds: 35 Unit specific points: Tenured staff for mentoring and"
 - **1:5** [RN Registered Nurse – Med Surg Telemetry/Neuro – Days – Waxahachie](https://nursingjobs.now/jobs/baylor-scott-and-white-health/rn-registered-nurse-med-surg-telemetry-neuro-days-waxahachie?utm_source=github&utm_medium=nurse-ratio-list), Waxahachie, TX, posted Dec 21: "... hours per week Unit Size: 25 beds Typical Patient Ratio: 1:5, subject to staffing needs Team Structure: Typically 6 nurses and 3 PCTs per ..."
 - **1:4** [RN Tele Days 5k Sign on Bonus](https://nursingjobs.now/jobs/baylor-scott-and-white-health/rn-tele-days-5k-sign-on-bonus?utm_source=github&utm_medium=nurse-ratio-list), Dallas, TX, posted Dec 21: "Surgical/Interventional, Advanced heart Failure etc. Patient Ratios: 1:4 Tele/PCU Here at Baylor Scott & White Health we promote the well-being of all"
-- **1:4 to 1:5** [RN Med Surg Tele Observation Nights](https://nursingjobs.now/jobs/baylor-scott-and-white-health/rn-med-surg-tele-observation-nights?utm_source=github&utm_medium=nurse-ratio-list), Grapevine, TX, posted Dec 18: "patient turnover on a daily basis and is fast paced Patient Ratios: 1:4-5, depending on acuity Number of Beds: 25 beds Department Specifics : 95% BSN,"
 
 [All hospitals](../README.md)

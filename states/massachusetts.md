@@ -1,11 +1,11 @@
 ---
 title: "Nurse-to-Patient Ratios in Massachusetts"
-description: "What 50 open nursing jobs in Massachusetts say about how many patients one nurse gets, by unit and by hospital. Updated every day."
+description: "What 48 open nursing jobs in Massachusetts say about how many patients one nurse gets, by unit and by hospital. Updated every day."
 ---
 
 # Nurse-to-Patient Ratios in Massachusetts
 
-**50 open nursing jobs in Massachusetts state a ratio, 4 of them posted by the hospital or its health system. Updated Jan 1, 2027.**
+**48 open nursing jobs in Massachusetts state a ratio, 4 of them posted by the hospital or its health system. Updated Jan 2, 2027.**
 
 > A ratio here is what the posting says for that unit on the day it was posted, not a promise and not the hospital's average. A posting that gives one for days and another for nights is listed with its first, so open it. In the interview, ask what the ratio was on the last three shifts.
 
@@ -13,12 +13,11 @@ description: "What 50 open nursing jobs in Massachusetts say about how many pati
 
 | Unit | Stated most often | Nine in ten postings within | Postings |
 |---|---|---|---:|
-| Intensive care (ICU) | **1:1 to 1:2** | 1:1 to 1:6 | 8 |
-| Telemetry | **1:5** | 1:3 to 1:6 | 12 |
+| Intensive care (ICU) | **1:1 to 1:2** | 1:1 to 1:6 | 9 |
+| Telemetry | **1:3 to 1:5** | 1:3 to 1:6 | 12 |
 | Medical-surgical | **1:6** | 1:3 to 1:6 | 13 |
 | Emergency | **1:4** | 1:4 to 1:6 | 5 |
 | Cardiac | **1:4** | 1:3 to 1:4 | 3 |
-| Oncology | **1:3 to 1:5** | 1:3 to 1:6 | 3 |
 | Behavioral health | **1:3** | 1:3 to 1:8 | 3 |
 
 ## Posted by hospitals
@@ -36,17 +35,13 @@ Posted by staffing agencies, for a hospital their posting may not name.
 
 | Ratio | Job | Employer | Where | Posted on |
 |---|---|---|---|---|
-| **1:6** | [Nephrology - RN](https://nursingjobs.now/jobs/malone-healthcare/nephrology-rn?utm_source=github&utm_medium=nurse-ratio-list) | Malone Healthcare | Topeka, KS and 3 more | Jan 1 |
-| **1:5 to 1:6** | [No Specialty - RN](https://nursingjobs.now/jobs/malone-healthcare/no-specialty-rn?utm_source=github&utm_medium=nurse-ratio-list) | Malone Healthcare | Omaha, NE and 68 more | Jan 1 |
-| **1:4 to 1:5** | [Oncology - RN](https://nursingjobs.now/jobs/malone-healthcare/oncology-rn?utm_source=github&utm_medium=nurse-ratio-list) | Malone Healthcare | Omaha, NE and 63 more | Jan 1 |
-| **1:5** | [Telemetry - RN](https://nursingjobs.now/jobs/malone-healthcare/telemetry-rn?utm_source=github&utm_medium=nurse-ratio-list) | Malone Healthcare | St. Louis, MO and 138 more | Jan 1 |
 | **1:4** | [Travel RN - Emergency Dept - Salem, MA](https://nursingjobs.now/jobs/american-traveler/travel-rn-emergency-dept-salem-ma?utm_source=github&utm_medium=nurse-ratio-list) | American Traveler | Salem, MA | Dec 31 |
-| **1:3 to 1:5** | [RN: Oncology](https://nursingjobs.now/jobs/atlas-medstaff/rn-oncology?utm_source=github&utm_medium=nurse-ratio-list) | Atlas MedStaff | St. Louis, MO and 58 more | Dec 31 |
 | **1:4** | [Travel Registered Nurse - Emergency Room - Salem, MA](https://nursingjobs.now/jobs/cross-country-healthcare/travel-registered-nurse-emergency-room-salem-ma?utm_source=github&utm_medium=nurse-ratio-list) | Cross Country Healthcare | Salem, MA | Dec 31 |
 | **1:3 to 1:5** | [Travel Registered Nurse - Medical Surgical With Telemetry - Burlington, MA](https://nursingjobs.now/jobs/cross-country-healthcare/travel-registered-nurse-medical-surgical-with-telemetry-burlington-ma?utm_source=github&utm_medium=nurse-ratio-list) | Cross Country Healthcare | Burlington, MA | Dec 31 |
 | **1:1** | [Travel RN: Endo - Salem, MA](https://nursingjobs.now/jobs/wellspring-one/travel-rn-endo-salem-ma?utm_source=github&utm_medium=nurse-ratio-list) | Wellspring One | Salem, MA | Dec 31 |
 | **1:2 to 1:3** | [Travel RN: L&D - Salem, MA](https://nursingjobs.now/jobs/wellspring-one/travel-rn-l-d-salem-ma?utm_source=github&utm_medium=nurse-ratio-list) | Wellspring One | Salem, MA | Dec 31 |
 | **1:4** | [Travel RN: MS - Tele - Boston, MA](https://nursingjobs.now/jobs/wellspring-one/travel-rn-ms-tele-boston-ma?utm_source=github&utm_medium=nurse-ratio-list) | Wellspring One | Boston, MA | Dec 31 |
+| **1:3 to 1:5** | [Travel RN: MS - Tele - Burlington, MA](https://nursingjobs.now/jobs/wellspring-one/travel-rn-ms-tele-burlington-ma?utm_source=github&utm_medium=nurse-ratio-list) | Wellspring One | Burlington, MA | Dec 31 |
 | **1:2 to 1:3** | [Travel RN: Newborn Nursery - Salem, MA](https://nursingjobs.now/jobs/wellspring-one/travel-rn-newborn-nursery-salem-ma?utm_source=github&utm_medium=nurse-ratio-list) | Wellspring One | Salem, MA | Dec 31 |
 | **1:6** | [Travel RN - Med/Surg - Oncology - Boston, MA](https://nursingjobs.now/jobs/american-traveler/travel-rn-med-surg-oncology-boston-ma?utm_source=github&utm_medium=nurse-ratio-list) | American Traveler | Boston, MA | Dec 30 |
 | **1:5** | [Travel RN - Med/Surg Tele - Gardner, MA](https://nursingjobs.now/jobs/american-traveler/travel-rn-med-surg-tele-gardner-ma?utm_source=github&utm_medium=nurse-ratio-list) | American Traveler | Gardner, MA | Dec 30 |
@@ -68,6 +63,8 @@ Posted by staffing agencies, for a hospital their posting may not name.
 | **1:6** | [Travel RN - Med/Surg - Pittsfield, MA](https://nursingjobs.now/jobs/american-traveler/travel-rn-med-surg-pittsfield-ma?utm_source=github&utm_medium=nurse-ratio-list) | American Traveler | Pittsfield, MA | Dec 18 |
 | **1:6** | [Travel Registered Nurse - Medical Surgical Floor - Pittsfield, MA](https://nursingjobs.now/jobs/cross-country-healthcare/travel-registered-nurse-medical-surgical-floor-pittsfield-ma?utm_source=github&utm_medium=nurse-ratio-list) | Cross Country Healthcare | Pittsfield, MA | Dec 18 |
 | **1:3** | [Travel Registered Nurse - Endoscopy Lab - Cambridge, MA](https://nursingjobs.now/jobs/cross-country-healthcare/travel-registered-nurse-endoscopy-lab-cambridge-ma?utm_source=github&utm_medium=nurse-ratio-list) | Cross Country Healthcare | Cambridge, MA | Dec 17 |
+| **1:3** | [Travel Endoscopy RN - Cambridge, MA](https://nursingjobs.now/jobs/procare-usa/travel-endoscopy-rn-cambridge-ma?utm_source=github&utm_medium=nurse-ratio-list) | ProCare USA | Cambridge, MA | Dec 17 |
+| **1:2 to 1:3** | [Travel ICU RN - Winchester, MA](https://nursingjobs.now/jobs/procare-usa/travel-icu-rn-winchester-ma?utm_source=github&utm_medium=nurse-ratio-list) | ProCare USA | Winchester, MA | Dec 17 |
 | **1:3** | [Travel RN - Cardiac Telemetry - Worcester, MA](https://nursingjobs.now/jobs/american-traveler/travel-rn-cardiac-telemetry-worcester-ma?utm_source=github&utm_medium=nurse-ratio-list) | American Traveler | Worcester, MA | Dec 16 |
 | **1:1 to 1:3** | [Travel RN - Surgical ICU - Boston, MA](https://nursingjobs.now/jobs/american-traveler/travel-rn-surgical-icu-boston-ma?utm_source=github&utm_medium=nurse-ratio-list) | American Traveler | Boston, MA | Dec 16 |
 | **1:2 to 1:3** | [Travel Registered Nurse - Endoscopy Lab - Salem, MA](https://nursingjobs.now/jobs/cross-country-healthcare/travel-registered-nurse-endoscopy-lab-salem-ma?utm_source=github&utm_medium=nurse-ratio-list) | Cross Country Healthcare | Salem, MA | Dec 16 |

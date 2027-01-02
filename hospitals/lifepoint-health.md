@@ -5,7 +5,7 @@ description: "The nurse-to-patient ratios LifePoint Health states in 15 open nur
 
 # LifePoint Health Nurse-to-Patient Ratios
 
-**LifePoint Health states 1:1 to 1:6 across 15 open nursing jobs in Alabama, Arizona, Arkansas, California, Florida, Indiana, Iowa, Kentucky, Michigan, Missouri, Montana, Nevada, New Mexico, North Carolina, Oklahoma, Oregon, Pennsylvania, Tennessee, Texas, Utah, Virginia, Washington, Wisconsin. Updated Jan 1, 2027.**
+**LifePoint Health states 1:1 to 1:6 across 15 open nursing jobs in Alabama, Arizona, Arkansas, California, Florida, Indiana, Iowa, Kentucky, Michigan, Missouri, Montana, Nevada, New Mexico, North Carolina, Oklahoma, Oregon, Pennsylvania, Tennessee, Texas, Utah, Virginia, Washington, Wisconsin. Updated Jan 2, 2027.**
 
 > A ratio here is what the posting says for that unit on the day it was posted, not a promise and not the hospital's average. A posting that gives one for days and another for nights is listed with its first, so open it. In the interview, ask what the ratio was on the last three shifts.
 

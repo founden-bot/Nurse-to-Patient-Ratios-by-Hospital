@@ -5,7 +5,7 @@ description: "What 86 open nursing jobs in Colorado say about how many patients 
 
 # Nurse-to-Patient Ratios in Colorado
 
-**86 open nursing jobs in Colorado state a ratio, 15 of them posted by the hospital or its health system. Updated Jan 1, 2027.**
+**86 open nursing jobs in Colorado state a ratio, 15 of them posted by the hospital or its health system. Updated Jan 2, 2027.**
 
 > A ratio here is what the posting says for that unit on the day it was posted, not a promise and not the hospital's average. A posting that gives one for days and another for nights is listed with its first, so open it. In the interview, ask what the ratio was on the last three shifts.
 
@@ -13,15 +13,14 @@ description: "What 86 open nursing jobs in Colorado say about how many patients 
 
 | Unit | Stated most often | Nine in ten postings within | Postings |
 |---|---|---|---:|
-| Intensive care (ICU) | **1:2** | 1:1 to 1:2 | 12 |
-| Step-down and progressive care | **1:3** | 1:3 to 1:5 | 7 |
-| Telemetry | **1:4** | 1:3 to 1:6 | 12 |
-| Medical-surgical | **1:4 to 1:6** | 1:4 to 1:6 | 18 |
-| Emergency | **1:4** | 1:4 to 1:5 | 10 |
+| Intensive care (ICU) | **1:2** | 1:1 to 1:2 | 13 |
+| Step-down and progressive care | **1:3** | 1:3 to 1:5 | 8 |
+| Telemetry | **1:4** | 1:3 to 1:6 | 10 |
+| Medical-surgical | **1:4 to 1:6** | 1:4 to 1:6 | 16 |
+| Emergency | **1:4** | 1:4 to 1:5 | 13 |
 | Labor and delivery, postpartum | **1:2** | 1:1 to 1:4 | 10 |
 | Newborn intensive care (NICU) | **1:1 to 1:4** | 1:1 to 1:4 | 3 |
-| Pediatrics | **1:4** | 1:2 to 1:4 | 5 |
-| Oncology | **1:3 to 1:5** | 1:3 to 1:6 | 4 |
+| Pediatrics | **1:2** | 1:1 to 1:4 | 5 |
 
 ## Posted by hospitals
 
@@ -49,14 +48,14 @@ Posted by staffing agencies, for a hospital their posting may not name.
 
 | Ratio | Job | Employer | Where | Posted on |
 |---|---|---|---|---|
-| **1:6** | [Med Surg/Tele - RN](https://nursingjobs.now/jobs/malone-healthcare/med-surg-tele-rn?utm_source=github&utm_medium=nurse-ratio-list) | Malone Healthcare | Lake Havasu City, AZ and 116 more | Jan 1 |
-| **1:4 to 1:5** | [Oncology - RN](https://nursingjobs.now/jobs/malone-healthcare/oncology-rn?utm_source=github&utm_medium=nurse-ratio-list) | Malone Healthcare | Omaha, NE and 63 more | Jan 1 |
+| **1:5** | [IMC/PCU/Stepdown - RN](https://nursingjobs.now/jobs/malone-healthcare/imc-pcu-stepdown-rn?utm_source=github&utm_medium=nurse-ratio-list) | Malone Healthcare | Louisville, KY and 208 more | Jan 2 |
+| **1:1 to 1:2** | [PICU - RN](https://nursingjobs.now/jobs/malone-healthcare/picu-rn?utm_source=github&utm_medium=nurse-ratio-list) | Malone Healthcare | Alexandria, LA and 27 more | Jan 2 |
+| **1:5 to 1:6** | [Med Surg/Ortho - RN](https://nursingjobs.now/jobs/malone-healthcare/med-surg-ortho-rn?utm_source=github&utm_medium=nurse-ratio-list) | Malone Healthcare | Englewood, CO and 12 more | Jan 1 |
 | **1:1 to 1:2** | [Travel RN - Cardiothoracic ICU - Aurora, CO](https://nursingjobs.now/jobs/american-traveler/travel-rn-cardiothoracic-icu-aurora-co?utm_source=github&utm_medium=nurse-ratio-list) | American Traveler | Aurora, CO | Dec 31 |
 | **1:2** | [Travel RN - ICU - Englewood, CO](https://nursingjobs.now/jobs/american-traveler/travel-rn-icu-englewood-co?utm_source=github&utm_medium=nurse-ratio-list) | American Traveler | Englewood, CO | Dec 31 |
 | **1:5 to 1:6** | [Travel RN - Med/Surg - Orthopedics - Englewood, CO](https://nursingjobs.now/jobs/american-traveler/travel-rn-med-surg-orthopedics-englewood-co?utm_source=github&utm_medium=nurse-ratio-list) | American Traveler | Englewood, CO | Dec 31 |
 | **1:6** | [Travel RN - Med/Surg Tele - Aurora, CO](https://nursingjobs.now/jobs/american-traveler/travel-rn-med-surg-tele-aurora-co?utm_source=github&utm_medium=nurse-ratio-list) | American Traveler | Aurora, CO | Dec 31 |
 | **1:4** | [Travel RN - Telemetry - Progressive Care Unit - Englewood, CO](https://nursingjobs.now/jobs/american-traveler/travel-rn-telemetry-progressive-care-unit-englewood-co?utm_source=github&utm_medium=nurse-ratio-list) | American Traveler | Englewood, CO | Dec 31 |
-| **1:3 to 1:5** | [RN: Oncology](https://nursingjobs.now/jobs/atlas-medstaff/rn-oncology?utm_source=github&utm_medium=nurse-ratio-list) | Atlas MedStaff | St. Louis, MO and 58 more | Dec 31 |
 | **1:4** | [Registered Nurse Emergency Room - Denver, CO](https://nursingjobs.now/jobs/ideal-hire/registered-nurse-emergency-room-denver-co?utm_source=github&utm_medium=nurse-ratio-list) | iDEAL Hire | Denver, CO | Dec 31 |
 | **1:2** | [Registered Nurse ICU - Denver, CO](https://nursingjobs.now/jobs/ideal-hire/registered-nurse-icu-denver-co?utm_source=github&utm_medium=nurse-ratio-list) | iDEAL Hire | Denver, CO | Dec 31 |
 | **1:4 to 1:5** | [Registered Nurse IMC/PCU/Stepdown - Denver, CO](https://nursingjobs.now/jobs/ideal-hire/registered-nurse-imc-pcu-stepdown-denver-co?utm_source=github&utm_medium=nurse-ratio-list) | iDEAL Hire | Denver, CO | Dec 31 |
@@ -69,8 +68,8 @@ Posted by staffing agencies, for a hospital their posting may not name.
 | **1:5** | [Travel RN: ER - Meeker, CO](https://nursingjobs.now/jobs/wellspring-one/travel-rn-er-meeker-co?utm_source=github&utm_medium=nurse-ratio-list) | Wellspring One | Meeker, CO | Dec 31 |
 | **1:5** | [Travel RN - Emergency Dept - Meeker, CO](https://nursingjobs.now/jobs/american-traveler/travel-rn-emergency-dept-meeker-co?utm_source=github&utm_medium=nurse-ratio-list) | American Traveler | Meeker, CO | Dec 30 |
 | **1:5** | [Travel Registered Nurse - Emergency Room - Meeker, CO](https://nursingjobs.now/jobs/cross-country-healthcare/travel-registered-nurse-emergency-room-meeker-co?utm_source=github&utm_medium=nurse-ratio-list) | Cross Country Healthcare | Meeker, CO | Dec 30 |
+| **1:5** | [Registered Nurse Emergency Room - Meeker, CO](https://nursingjobs.now/jobs/ideal-hire/registered-nurse-emergency-room-meeker-co?utm_source=github&utm_medium=nurse-ratio-list) | iDEAL Hire | Meeker, CO | Dec 30 |
 | **1:1 to 1:4** | [Registered Nurse NICU - Denver, CO](https://nursingjobs.now/jobs/ideal-hire/registered-nurse-nicu-denver-co?utm_source=github&utm_medium=nurse-ratio-list) | iDEAL Hire | Denver, CO | Dec 30 |
-| **1:1** | [CVOR - RN](https://nursingjobs.now/jobs/malone-healthcare/cvor-rn?utm_source=github&utm_medium=nurse-ratio-list) | Malone Healthcare | Fort Walton Beach, FL and 60 more | Dec 30 |
 | **1:5** | [Travel ED RN - Meeker, CO](https://nursingjobs.now/jobs/procare-usa/travel-ed-rn-meeker-co?utm_source=github&utm_medium=nurse-ratio-list) | ProCare USA | Meeker, CO | Dec 30 |
 | **1:4 to 1:6** | [Travel RN - Med/Surg Float Pool - Colorado Springs, CO](https://nursingjobs.now/jobs/american-traveler/travel-rn-med-surg-float-pool-colorado-springs-co?utm_source=github&utm_medium=nurse-ratio-list) | American Traveler | Colorado Springs, CO | Dec 29 |
 | **1:6** | [Travel RN - Med/Surg Tele - Colorado Springs, CO](https://nursingjobs.now/jobs/american-traveler/travel-rn-med-surg-tele-colorado-springs-co?utm_source=github&utm_medium=nurse-ratio-list) | American Traveler | Colorado Springs, CO | Dec 29 |
@@ -80,7 +79,6 @@ Posted by staffing agencies, for a hospital their posting may not name.
 | **1:4 to 1:6** | [Travel Registered Nurse - Medical Surgical With Telemetry - Colorado Springs, CO](https://nursingjobs.now/jobs/cross-country-healthcare/travel-registered-nurse-medical-surgical-with-telemetry-colorado-springs-co?utm_source=github&utm_medium=nurse-ratio-list) | Cross Country Healthcare | Colorado Springs, CO | Dec 28 |
 | **1:4** | [RN, Observation](https://nursingjobs.now/jobs/pulse-healthcare-services/rn-observation?utm_source=github&utm_medium=nurse-ratio-list) | Pulse Healthcare Services | Denver, CO | Dec 28 |
 | **1:4** | [Travel RN - Emergency Dept - Lakewood, CO](https://nursingjobs.now/jobs/american-traveler/travel-rn-emergency-dept-lakewood-co?utm_source=github&utm_medium=nurse-ratio-list) | American Traveler | Lakewood, CO | Dec 25 |
-| **1:4** | [Pediatric ER - RN](https://nursingjobs.now/jobs/malone-healthcare/pediatric-er-rn?utm_source=github&utm_medium=nurse-ratio-list) | Malone Healthcare | Albuquerque, NM and 10 more | Dec 25 |
 | **1:2** | [RN L&D - Loveland, CO](https://nursingjobs.now/jobs/ghr-healthcare-llc/rn-l-d-loveland-co?utm_source=github&utm_medium=nurse-ratio-list) | GHR Healthcare | Loveland, CO | Dec 24 |
 | **1:4** | [Travel RN - Emergency Dept - Denver, CO](https://nursingjobs.now/jobs/american-traveler/travel-rn-emergency-dept-denver-co?utm_source=github&utm_medium=nurse-ratio-list) | American Traveler | Denver, CO | Dec 23 |
 | **1:2** | [Travel RN - Labor & Delivery - Colorado Springs, CO](https://nursingjobs.now/jobs/american-traveler/travel-rn-labor-delivery-colorado-springs-co?utm_source=github&utm_medium=nurse-ratio-list) | American Traveler | Colorado Springs, CO | Dec 23 |
@@ -102,7 +100,6 @@ Posted by staffing agencies, for a hospital their posting may not name.
 | **1:4** | [Travel Registered Nurse - Medical Surgical Floor - Colorado Springs, CO](https://nursingjobs.now/jobs/cross-country-healthcare/travel-registered-nurse-medical-surgical-floor-colorado-springs-co?utm_source=github&utm_medium=nurse-ratio-list) | Cross Country Healthcare | Colorado Springs, CO | Dec 20 |
 | **1:4 to 1:5** | [Travel Registered Nurse - Medical Surgical Neurology Floor - Denver, CO](https://nursingjobs.now/jobs/cross-country-healthcare/travel-registered-nurse-medical-surgical-neurology-floor-denver-co?utm_source=github&utm_medium=nurse-ratio-list) | Cross Country Healthcare | Denver, CO | Dec 20 |
 | **1:3** | [Travel RN - Telemetry - Progressive Care Unit - Loveland, CO](https://nursingjobs.now/jobs/american-traveler/travel-rn-telemetry-progressive-care-unit-loveland-co?utm_source=github&utm_medium=nurse-ratio-list) | American Traveler | Loveland, CO | Dec 19 |
-| **1:6** | [Med Surg/Neuro - RN](https://nursingjobs.now/jobs/malone-healthcare/med-surg-neuro-rn?utm_source=github&utm_medium=nurse-ratio-list) | Malone Healthcare | Parkersburg, WV and 12 more | Dec 18 |
 | **1:1** | [Travel RN - Cath Lab - Electrophysiology (EP) - Aurora, CO](https://nursingjobs.now/jobs/american-traveler/travel-rn-cath-lab-electrophysiology-ep-aurora-co?utm_source=github&utm_medium=nurse-ratio-list) | American Traveler | Aurora, CO | Dec 17 |
 | **1:4** | [Travel RN - Emergency Dept - Colorado Springs, CO](https://nursingjobs.now/jobs/american-traveler/travel-rn-emergency-dept-colorado-springs-co?utm_source=github&utm_medium=nurse-ratio-list) | American Traveler | Colorado Springs, CO | Dec 17 |
 | **1:2 to 1:3** | [Travel RN - Labor & Delivery - LDRP - Longmont, CO](https://nursingjobs.now/jobs/american-traveler/travel-rn-labor-delivery-ldrp-longmont-co?utm_source=github&utm_medium=nurse-ratio-list) | American Traveler | Longmont, CO | Dec 17 |
@@ -111,11 +108,13 @@ Posted by staffing agencies, for a hospital their posting may not name.
 | **1:3 to 1:4** | [Travel RN - Mother Baby - Post Partum - Lone Tree, CO](https://nursingjobs.now/jobs/american-traveler/travel-rn-mother-baby-post-partum-lone-tree-co?utm_source=github&utm_medium=nurse-ratio-list) | American Traveler | Lone Tree, CO | Dec 15 |
 | **1:2** | [Travel RN - Pediatric ICU - Denver, CO](https://nursingjobs.now/jobs/american-traveler/travel-rn-pediatric-icu-denver-co?utm_source=github&utm_medium=nurse-ratio-list) | American Traveler | Denver, CO | Dec 15 |
 | **1:4 to 1:5** | [Travel RN - Emergency Dept - Aurora, CO](https://nursingjobs.now/jobs/american-traveler/travel-rn-emergency-dept-aurora-co?utm_source=github&utm_medium=nurse-ratio-list) | American Traveler | Aurora, CO | Dec 14 |
+| **1:4 to 1:5** | [Travel ED RN - Aurora, CO](https://nursingjobs.now/jobs/procare-usa/travel-ed-rn-aurora-co?utm_source=github&utm_medium=nurse-ratio-list) | ProCare USA | Aurora, CO | Dec 14 |
 | **1:4** | [Travel Registered Nurse - Emergency Room - Colorado Springs, CO](https://nursingjobs.now/jobs/cross-country-healthcare/travel-registered-nurse-emergency-room-colorado-springs-co?utm_source=github&utm_medium=nurse-ratio-list) | Cross Country Healthcare | Colorado Springs, CO | Dec 13 |
 | **1:2** | [Travel Registered Nurse - Intensive Care Unit - Colorado Springs, CO](https://nursingjobs.now/jobs/cross-country-healthcare/travel-registered-nurse-intensive-care-unit-colorado-springs-co?utm_source=github&utm_medium=nurse-ratio-list) | Cross Country Healthcare | Colorado Springs, CO | Dec 12 |
 | **1:5 to 1:6** | [Travel RN - Med/Surg - Oncology - Highlands Ranch, CO](https://nursingjobs.now/jobs/american-traveler/travel-rn-med-surg-oncology-highlands-ranch-co?utm_source=github&utm_medium=nurse-ratio-list) | American Traveler | Highlands Ranch, CO | Dec 11 |
 | **1:5** | [Travel Registered Nurse - Medical Surgical Floor - Meeker, CO](https://nursingjobs.now/jobs/cross-country-healthcare/travel-registered-nurse-medical-surgical-floor-meeker-co?utm_source=github&utm_medium=nurse-ratio-list) | Cross Country Healthcare | Meeker, CO | Dec 11 |
-| **1:5** | [Travel RN - Med/Surg Tele - Fort Collins, CO](https://nursingjobs.now/jobs/american-traveler/travel-rn-med-surg-tele-fort-collins-co?utm_source=github&utm_medium=nurse-ratio-list) | American Traveler | Fort Collins, CO | Dec 10 |
+| **1:2** | [Travel CVICU RN - Denver, CO](https://nursingjobs.now/jobs/procare-usa/travel-cvicu-rn-denver-co?utm_source=github&utm_medium=nurse-ratio-list) | ProCare USA | Denver, CO | Dec 10 |
+| **1:4** | [Travel ED RN - Denver, CO](https://nursingjobs.now/jobs/procare-usa/travel-ed-rn-denver-co?utm_source=github&utm_medium=nurse-ratio-list) | ProCare USA | Denver, CO | Dec 10 |
 | **1:4 to 1:5** | [Travel Registered Nurse - Medical Surgical Floor - Denver, CO](https://nursingjobs.now/jobs/cross-country-healthcare/travel-registered-nurse-medical-surgical-floor-denver-co?utm_source=github&utm_medium=nurse-ratio-list) | Cross Country Healthcare | Denver, CO | Dec 6 |
 | **1:4** | [Travel RN - Med/Surg Tele - Westminster, CO](https://nursingjobs.now/jobs/american-traveler/travel-rn-med-surg-tele-westminster-co?utm_source=github&utm_medium=nurse-ratio-list) | American Traveler | Westminster, CO | Nov 30 |
 | **1:4** | [Travel Registered Nurse - Telemetry - Broomfield, CO](https://nursingjobs.now/jobs/cross-country-healthcare/travel-registered-nurse-telemetry-broomfield-co?utm_source=github&utm_medium=nurse-ratio-list) | Cross Country Healthcare | Broomfield, CO | Nov 23 |

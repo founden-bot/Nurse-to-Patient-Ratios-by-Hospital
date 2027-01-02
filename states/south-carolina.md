@@ -1,11 +1,11 @@
 ---
 title: "Nurse-to-Patient Ratios in South Carolina"
-description: "What 100 open nursing jobs in South Carolina say about how many patients one nurse gets, by unit and by hospital. Updated every day."
+description: "What 101 open nursing jobs in South Carolina say about how many patients one nurse gets, by unit and by hospital. Updated every day."
 ---
 
 # Nurse-to-Patient Ratios in South Carolina
 
-**100 open nursing jobs in South Carolina state a ratio, 41 of them posted by the hospital or its health system. Updated Jan 1, 2027.**
+**101 open nursing jobs in South Carolina state a ratio, 38 of them posted by the hospital or its health system. Updated Jan 2, 2027.**
 
 > A ratio here is what the posting says for that unit on the day it was posted, not a promise and not the hospital's average. A posting that gives one for days and another for nights is listed with its first, so open it. In the interview, ask what the ratio was on the last three shifts.
 
@@ -13,12 +13,13 @@ description: "What 100 open nursing jobs in South Carolina say about how many pa
 
 | Unit | Stated most often | Nine in ten postings within | Postings |
 |---|---|---|---:|
-| Intensive care (ICU) | **1:2** | 1:1 to 1:3 | 29 |
-| Step-down and progressive care | **1:4 to 1:5** | 1:3 to 1:5 | 11 |
-| Telemetry | **1:6** | 1:4 to 1:6 | 22 |
-| Medical-surgical | **1:6** | 1:4 to 1:7 | 18 |
+| Intensive care (ICU) | **1:2** | 1:1 to 1:3 | 32 |
+| Step-down and progressive care | **1:4** | 1:3 to 1:5 | 14 |
+| Telemetry | **1:6** | 1:4 to 1:6 | 21 |
+| Medical-surgical | **1:5** | 1:4 to 1:7 | 16 |
 | Emergency | **1:4** | 1:4 to 1:6 | 11 |
-| Cardiac | **1:1** | 1:1 to 1:5 | 4 |
+| Labor and delivery, postpartum | **1:2** | 1:1 to 1:3 | 3 |
+| Cardiac | **1:4 to 1:5** | 1:1 to 1:5 | 5 |
 
 ## Posted by hospitals
 
@@ -62,9 +63,6 @@ description: "What 100 open nursing jobs in South Carolina say about how many pa
 | **1:4** | [Registered Nurse- RN II- Rapid Treatment Unit (RTU)](https://nursingjobs.now/jobs/spartanburg-regional-healthcare-system/registered-nurse-rn-ii-rapid-treatment-unit-rtu?utm_source=github&utm_medium=nurse-ratio-list) | Spartanburg Regional Healthcare System | Spartanburg, SC | Dec 1 |
 | **1:4 to 1:5** | [Registered Nurse (RN) PRN Tier II- MB Med Surg](https://nursingjobs.now/jobs/spartanburg-regional-healthcare-system/registered-nurse-rn-prn-tier-ii-mb-med-surg?utm_source=github&utm_medium=nurse-ratio-list) | Spartanburg Regional Healthcare System | Spartanburg, SC | Nov 30 |
 | **1:3 to 1:4** | [Registered Nurse (RN) - 4 Heart Cardiovascular Surgery Telemetry Step-Down](https://nursingjobs.now/jobs/spartanburg-regional-healthcare-system/registered-nurse-rn-4-heart-cardiovascular-surgery-telemetry-step-down?utm_source=github&utm_medium=nurse-ratio-list) | Spartanburg Regional Healthcare System | Spartanburg, SC | Nov 24 |
-| **1:4 to 1:5** | [Registered Nurse (RN) - Weekend Staffing Team III](https://nursingjobs.now/jobs/spartanburg-regional-healthcare-system/registered-nurse-rn-weekend-staffing-team-iii?utm_source=github&utm_medium=nurse-ratio-list) | Spartanburg Regional Healthcare System | Spartanburg, SC | Nov 18 |
-| **1:4 to 1:5** | [Registered Nurse (RN) - Weekend Staffing Team III-MB Med Surg 3](https://nursingjobs.now/jobs/spartanburg-regional-healthcare-system/registered-nurse-rn-weekend-staffing-team-iii-mb-med-surg-3?utm_source=github&utm_medium=nurse-ratio-list) | Spartanburg Regional Healthcare System | Spartanburg, SC | Nov 18 |
-| **1:4** | [Registered Nurse (RN)- Med Surg 1 Overflow PMC](https://nursingjobs.now/jobs/spartanburg-regional-healthcare-system/registered-nurse-rn-med-surg-1-overflow-pmc?utm_source=github&utm_medium=nurse-ratio-list) | Spartanburg Regional Healthcare System | Greer, SC | Nov 17 |
 
 ## Travel and contract assignments
 
@@ -72,38 +70,37 @@ Posted by staffing agencies, for a hospital their posting may not name.
 
 | Ratio | Job | Employer | Where | Posted on |
 |---|---|---|---|---|
+| **1:5** | [IMC/PCU/Stepdown - RN](https://nursingjobs.now/jobs/malone-healthcare/imc-pcu-stepdown-rn?utm_source=github&utm_medium=nurse-ratio-list) | Malone Healthcare | Louisville, KY and 208 more | Jan 2 |
+| **1:2** | [L&D - RN](https://nursingjobs.now/jobs/malone-healthcare/l-d-rn?utm_source=github&utm_medium=nurse-ratio-list) | Malone Healthcare | Riverside, CA and 170 more | Jan 2 |
 | **1:4 to 1:6** | [Travel RN ER — Greenville, SC — $1907 Est. Wkly - Greenville, SC](https://nursingjobs.now/jobs/armstaffing/travel-rn-er-greenville-sc-1907-est-wkly-greenville-sc?utm_source=github&utm_medium=nurse-ratio-list) | ARMStaffing | Greenville, SC | Jan 1 |
+| **1:4 to 1:6** | [Registered Nurse Emergency Room - Greenville, SC](https://nursingjobs.now/jobs/ideal-hire/registered-nurse-emergency-room-greenville-sc?utm_source=github&utm_medium=nurse-ratio-list) | iDEAL Hire | Greenville, SC | Jan 1 |
 | **1:4** | [Registered Nurse Emergency Room - Spartanburg, SC](https://nursingjobs.now/jobs/ideal-hire/registered-nurse-emergency-room-spartanburg-sc?utm_source=github&utm_medium=nurse-ratio-list) | iDEAL Hire | Spartanburg, SC | Jan 1 |
-| **1:2 to 1:3** | [CVICU - RN](https://nursingjobs.now/jobs/malone-healthcare/cvicu-rn?utm_source=github&utm_medium=nurse-ratio-list) | Malone Healthcare | North Charleston, SC and 47 more | Jan 1 |
-| **1:6** | [Med Surg/Tele - RN](https://nursingjobs.now/jobs/malone-healthcare/med-surg-tele-rn?utm_source=github&utm_medium=nurse-ratio-list) | Malone Healthcare | Lake Havasu City, AZ and 116 more | Jan 1 |
-| **1:6** | [Nephrology - RN](https://nursingjobs.now/jobs/malone-healthcare/nephrology-rn?utm_source=github&utm_medium=nurse-ratio-list) | Malone Healthcare | Topeka, KS and 3 more | Jan 1 |
+| **1:2** | [CVICU - RN](https://nursingjobs.now/jobs/malone-healthcare/cvicu-rn?utm_source=github&utm_medium=nurse-ratio-list) | Malone Healthcare | Albuquerque, NM and 50 more | Jan 1 |
+| **1:4 to 1:5** | [RN, Cardiac Tele](https://nursingjobs.now/jobs/pulse-healthcare-services/rn-cardiac-tele?utm_source=github&utm_medium=nurse-ratio-list) | Pulse Healthcare Services | Augusta, GA and 6 more | Jan 1 |
+| **1:4** | [RN, PCU](https://nursingjobs.now/jobs/pulse-healthcare-services/rn-pcu?utm_source=github&utm_medium=nurse-ratio-list) | Pulse Healthcare Services | Lubbock, TX and 45 more | Jan 1 |
 | **1:5** | [Travel RN - Cardiac Telemetry - Greenville, SC](https://nursingjobs.now/jobs/american-traveler/travel-rn-cardiac-telemetry-greenville-sc?utm_source=github&utm_medium=nurse-ratio-list) | American Traveler | Greenville, SC | Dec 31 |
 | **1:4 to 1:6** | [Travel RN - Emergency Dept - Greenville, SC](https://nursingjobs.now/jobs/american-traveler/travel-rn-emergency-dept-greenville-sc?utm_source=github&utm_medium=nurse-ratio-list) | American Traveler | Greenville, SC | Dec 31 |
-| **1:4 to 1:6** | [Registered Nurse Emergency Room - Greenville, SC](https://nursingjobs.now/jobs/ideal-hire/registered-nurse-emergency-room-greenville-sc?utm_source=github&utm_medium=nurse-ratio-list) | iDEAL Hire | Greenville, SC | Dec 31 |
 | **1:3** | [Registered Nurse ICU - Columbia, SC](https://nursingjobs.now/jobs/ideal-hire/registered-nurse-icu-columbia-sc?utm_source=github&utm_medium=nurse-ratio-list) | iDEAL Hire | Columbia, SC | Dec 31 |
 | **1:1 to 1:3** | [RN, SICU](https://nursingjobs.now/jobs/pulse-healthcare-services/rn-sicu?utm_source=github&utm_medium=nurse-ratio-list) | Pulse Healthcare Services | Poplar Bluff, MO and 2 more | Dec 31 |
-| **1:6** | [RN, Telemetry](https://nursingjobs.now/jobs/pulse-healthcare-services/rn-telemetry?utm_source=github&utm_medium=nurse-ratio-list) | Pulse Healthcare Services | Ottumwa, IA and 38 more | Dec 31 |
 | **1:4 to 1:6** | [Travel RN: ER - Greenville, SC](https://nursingjobs.now/jobs/wellspring-one/travel-rn-er-greenville-sc?utm_source=github&utm_medium=nurse-ratio-list) | Wellspring One | Greenville, SC | Dec 31 |
 | **1:3** | [Travel RN: ICU - Columbia, SC](https://nursingjobs.now/jobs/wellspring-one/travel-rn-icu-columbia-sc?utm_source=github&utm_medium=nurse-ratio-list) | Wellspring One | Columbia, SC | Dec 31 |
 | **1:4 to 1:5** | [Travel RN: IMCU - Sumter, SC](https://nursingjobs.now/jobs/wellspring-one/travel-rn-imcu-sumter-sc?utm_source=github&utm_medium=nurse-ratio-list) | Wellspring One | Sumter, SC | Dec 31 |
 | **1:6 to 1:7** | [Travel RN: MS - Tele - Lancaster, SC](https://nursingjobs.now/jobs/wellspring-one/travel-rn-ms-tele-lancaster-sc?utm_source=github&utm_medium=nurse-ratio-list) | Wellspring One | Lancaster, SC | Dec 31 |
+| **1:5 to 1:6** | [Travel RN: MS - Tele - Orangeburg, SC](https://nursingjobs.now/jobs/wellspring-one/travel-rn-ms-tele-orangeburg-sc?utm_source=github&utm_medium=nurse-ratio-list) | Wellspring One | Orangeburg, SC | Dec 31 |
 | **1:4** | [Travel RN: PCU/Stepdown - Columbia, SC](https://nursingjobs.now/jobs/wellspring-one/travel-rn-pcu-stepdown-columbia-sc?utm_source=github&utm_medium=nurse-ratio-list) | Wellspring One | Columbia, SC | Dec 31 |
 | **1:2** | [Registered Nurse CVICU - Florence, SC](https://nursingjobs.now/jobs/ideal-hire/registered-nurse-cvicu-florence-sc?utm_source=github&utm_medium=nurse-ratio-list) | iDEAL Hire | Florence, SC | Dec 30 |
 | **1:2** | [Registered Nurse Labor and Delivery - Summerville, SC](https://nursingjobs.now/jobs/ideal-hire/registered-nurse-labor-and-delivery-summerville-sc?utm_source=github&utm_medium=nurse-ratio-list) | iDEAL Hire | Summerville, SC | Dec 30 |
 | **1:6 to 1:7** | [Registered Nurse Medical Surgical - Florence, SC](https://nursingjobs.now/jobs/ideal-hire/registered-nurse-medical-surgical-florence-sc?utm_source=github&utm_medium=nurse-ratio-list) | iDEAL Hire | Florence, SC | Dec 30 |
 | **1:6** | [Registered Nurse Medical Surgical/Tele - Greer, SC](https://nursingjobs.now/jobs/ideal-hire/registered-nurse-medical-surgical-tele-greer-sc?utm_source=github&utm_medium=nurse-ratio-list) | iDEAL Hire | Greer, SC | Dec 30 |
 | **1:2** | [Registered Nurse SICU - Florence, SC](https://nursingjobs.now/jobs/ideal-hire/registered-nurse-sicu-florence-sc?utm_source=github&utm_medium=nurse-ratio-list) | iDEAL Hire | Florence, SC | Dec 30 |
-| **1:1** | [CVOR - RN](https://nursingjobs.now/jobs/malone-healthcare/cvor-rn?utm_source=github&utm_medium=nurse-ratio-list) | Malone Healthcare | Fort Walton Beach, FL and 60 more | Dec 30 |
+| **1:6** | [Registered Nurse Telemetry - Charleston, SC](https://nursingjobs.now/jobs/ideal-hire/registered-nurse-telemetry-charleston-sc?utm_source=github&utm_medium=nurse-ratio-list) | iDEAL Hire | Charleston, SC | Dec 30 |
 | **1:2** | [Travel ICU RN - Orangeburg, SC](https://nursingjobs.now/jobs/procare-usa/travel-icu-rn-orangeburg-sc?utm_source=github&utm_medium=nurse-ratio-list) | ProCare USA | Orangeburg, SC | Dec 30 |
 | **1:4** | [RN, Oncology](https://nursingjobs.now/jobs/pulse-healthcare-services/rn-oncology?utm_source=github&utm_medium=nurse-ratio-list) | Pulse Healthcare Services | Portland, OR and 23 more | Dec 30 |
-| **1:2** | [RN, PACU](https://nursingjobs.now/jobs/pulse-healthcare-services/rn-pacu?utm_source=github&utm_medium=nurse-ratio-list) | Pulse Healthcare Services | Springfield, MO and 24 more | Dec 30 |
-| **1:6** | [Travel RN: MS - Tele - Orangeburg, SC](https://nursingjobs.now/jobs/wellspring-one/travel-rn-ms-tele-orangeburg-sc?utm_source=github&utm_medium=nurse-ratio-list) | Wellspring One | Orangeburg, SC | Dec 30 |
 | **1:2** | [Travel RN - ICU - Beaufort, SC](https://nursingjobs.now/jobs/american-traveler/travel-rn-icu-beaufort-sc?utm_source=github&utm_medium=nurse-ratio-list) | American Traveler | Beaufort, SC | Dec 29 |
 | **1:5 to 1:6** | [Travel RN - Med/Surg - Beaufort, SC](https://nursingjobs.now/jobs/american-traveler/travel-rn-med-surg-beaufort-sc?utm_source=github&utm_medium=nurse-ratio-list) | American Traveler | Beaufort, SC | Dec 29 |
 | **1:4 to 1:5** | [Travel RN - Telemetry - Progressive Care Unit - Beaufort, SC](https://nursingjobs.now/jobs/american-traveler/travel-rn-telemetry-progressive-care-unit-beaufort-sc?utm_source=github&utm_medium=nurse-ratio-list) | American Traveler | Beaufort, SC | Dec 29 |
 | **1:4 to 1:5** | [Travel RN - Telemetry - Stepdown - Beaufort, SC](https://nursingjobs.now/jobs/american-traveler/travel-rn-telemetry-stepdown-beaufort-sc?utm_source=github&utm_medium=nurse-ratio-list) | American Traveler | Beaufort, SC | Dec 29 |
 | **1:4** | [Travel RN - Telemetry - Stepdown - Columbia, SC](https://nursingjobs.now/jobs/american-traveler/travel-rn-telemetry-stepdown-columbia-sc?utm_source=github&utm_medium=nurse-ratio-list) | American Traveler | Columbia, SC | Dec 28 |
-| **1:5 to 1:6** | [Travel RN: MS - Tele - Columbia, SC](https://nursingjobs.now/jobs/wellspring-one/travel-rn-ms-tele-columbia-sc?utm_source=github&utm_medium=nurse-ratio-list) | Wellspring One | Columbia, SC | Dec 28 |
 | **1:2** | [Travel RN: SICU - Florence, SC](https://nursingjobs.now/jobs/wellspring-one/travel-rn-sicu-florence-sc?utm_source=github&utm_medium=nurse-ratio-list) | Wellspring One | Florence, SC | Dec 28 |
 | **1:2 to 1:3** | [Travel RN CVICU — Charleston, SC — $1748 Est. Wkly - Charleston, SC](https://nursingjobs.now/jobs/armstaffing/travel-rn-cvicu-charleston-sc-1748-est-wkly-charleston-sc?utm_source=github&utm_medium=nurse-ratio-list) | ARMStaffing | Charleston, SC | Dec 27 |
 | **1:2 to 1:3** | [Travel RN ICU — Charleston, SC — $1820 Est. Wkly - Charleston, SC](https://nursingjobs.now/jobs/armstaffing/travel-rn-icu-charleston-sc-1820-est-wkly-charleston-sc?utm_source=github&utm_medium=nurse-ratio-list) | ARMStaffing | Charleston, SC | Dec 27 |
@@ -121,13 +118,18 @@ Posted by staffing agencies, for a hospital their posting may not name.
 | **1:5** | [Travel RN Med/Surg Tele- Greer, South Carolina - Greer, SC](https://nursingjobs.now/jobs/ghr-healthcare/travel-rn-med-surg-tele-greer-south-carolina-greer-sc?utm_source=github&utm_medium=nurse-ratio-list) | GHR Healthcare | Greer, SC | Dec 17 |
 | **1:6** | [Travel RN - Med/Surg - Conway, SC](https://nursingjobs.now/jobs/american-traveler/travel-rn-med-surg-conway-sc?utm_source=github&utm_medium=nurse-ratio-list) | American Traveler | Conway, SC | Dec 16 |
 | **1:3** | [Travel RN - Medical ICU - Columbia, SC](https://nursingjobs.now/jobs/american-traveler/travel-rn-medical-icu-columbia-sc?utm_source=github&utm_medium=nurse-ratio-list) | American Traveler | Columbia, SC | Dec 16 |
+| **1:2** | [Travel ICU RN - Easley, SC](https://nursingjobs.now/jobs/procare-usa/travel-icu-rn-easley-sc?utm_source=github&utm_medium=nurse-ratio-list) | ProCare USA | Easley, SC | Dec 16 |
 | **1:1** | [Travel RN - Cath Lab/EP - Columbia, SC](https://nursingjobs.now/jobs/american-traveler/travel-rn-cath-lab-ep-columbia-sc?utm_source=github&utm_medium=nurse-ratio-list) | American Traveler | Columbia, SC | Dec 15 |
 | **1:4** | [Travel RN - Telemetry - Progressive Care Unit - Columbia, SC](https://nursingjobs.now/jobs/american-traveler/travel-rn-telemetry-progressive-care-unit-columbia-sc?utm_source=github&utm_medium=nurse-ratio-list) | American Traveler | Columbia, SC | Dec 15 |
+| **1:4** | [Travel Progressive Care Unit RN - Columbia, SC](https://nursingjobs.now/jobs/procare-usa/travel-progressive-care-unit-rn-columbia-sc?utm_source=github&utm_medium=nurse-ratio-list) | ProCare USA | Columbia, SC | Dec 15 |
 | **1:1 to 1:2** | [Travel RN - PACU - Orangeburg, SC](https://nursingjobs.now/jobs/american-traveler/travel-rn-pacu-orangeburg-sc?utm_source=github&utm_medium=nurse-ratio-list) | American Traveler | Orangeburg, SC | Dec 14 |
 | **1:4** | [Travel RN - Emergency Dept - Orangeburg, SC](https://nursingjobs.now/jobs/american-traveler/travel-rn-emergency-dept-orangeburg-sc?utm_source=github&utm_medium=nurse-ratio-list) | American Traveler | Orangeburg, SC | Dec 8 |
+| **1:5** | [Travel Med Surg RN - Charleston, SC](https://nursingjobs.now/jobs/procare-usa/travel-med-surg-rn-charleston-sc?utm_source=github&utm_medium=nurse-ratio-list) | ProCare USA | Charleston, SC | Dec 8 |
 | **1:2 to 1:3** | [Travel RN - Cardiovascular ICU - Charleston, SC](https://nursingjobs.now/jobs/american-traveler/travel-rn-cardiovascular-icu-charleston-sc?utm_source=github&utm_medium=nurse-ratio-list) | American Traveler | Charleston, SC | Dec 4 |
 | **1:2** | [Travel RN - Cardiovascular ICU - Florence, SC](https://nursingjobs.now/jobs/american-traveler/travel-rn-cardiovascular-icu-florence-sc?utm_source=github&utm_medium=nurse-ratio-list) | American Traveler | Florence, SC | Dec 4 |
 | **1:2** | [Travel RN - Surgical ICU - Florence, SC](https://nursingjobs.now/jobs/american-traveler/travel-rn-surgical-icu-florence-sc?utm_source=github&utm_medium=nurse-ratio-list) | American Traveler | Florence, SC | Dec 4 |
+| **1:2** | [Travel CVICU RN - Florence, SC](https://nursingjobs.now/jobs/procare-usa/travel-cvicu-rn-florence-sc?utm_source=github&utm_medium=nurse-ratio-list) | ProCare USA | Florence, SC | Dec 4 |
+| **1:2** | [Travel SICU RN - Florence, SC](https://nursingjobs.now/jobs/procare-usa/travel-sicu-rn-florence-sc?utm_source=github&utm_medium=nurse-ratio-list) | ProCare USA | Florence, SC | Dec 4 |
 | **1:2 to 1:3** | [Travel RN - ICU - Charleston, SC](https://nursingjobs.now/jobs/american-traveler/travel-rn-icu-charleston-sc?utm_source=github&utm_medium=nurse-ratio-list) | American Traveler | Charleston, SC | Dec 2 |
 | **1:6** | [Travel RN - Med/Surg Tele - Greer, SC](https://nursingjobs.now/jobs/american-traveler/travel-rn-med-surg-tele-greer-sc?utm_source=github&utm_medium=nurse-ratio-list) | American Traveler | Greer, SC | Nov 27 |
 | **1:6** | [Travel RN - Telemetry - Charleston, SC](https://nursingjobs.now/jobs/american-traveler/travel-rn-telemetry-charleston-sc?utm_source=github&utm_medium=nurse-ratio-list) | American Traveler | Charleston, SC | Nov 25 |

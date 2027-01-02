@@ -1,11 +1,11 @@
 ---
 title: "Nurse-to-Patient Ratios in Tennessee"
-description: "What 100 open nursing jobs in Tennessee say about how many patients one nurse gets, by unit and by hospital. Updated every day."
+description: "What 107 open nursing jobs in Tennessee say about how many patients one nurse gets, by unit and by hospital. Updated every day."
 ---
 
 # Nurse-to-Patient Ratios in Tennessee
 
-**100 open nursing jobs in Tennessee state a ratio, 18 of them posted by the hospital or its health system. Updated Jan 1, 2027.**
+**107 open nursing jobs in Tennessee state a ratio, 18 of them posted by the hospital or its health system. Updated Jan 2, 2027.**
 
 > A ratio here is what the posting says for that unit on the day it was posted, not a promise and not the hospital's average. A posting that gives one for days and another for nights is listed with its first, so open it. In the interview, ask what the ratio was on the last three shifts.
 
@@ -14,12 +14,13 @@ description: "What 100 open nursing jobs in Tennessee say about how many patient
 | Unit | Stated most often | Nine in ten postings within | Postings |
 |---|---|---|---:|
 | Intensive care (ICU) | **1:2** | 1:1 to 1:3 | 22 |
-| Step-down and progressive care | **1:4 to 1:5** | 1:2 to 1:5 | 16 |
-| Telemetry | **1:6** | 1:4 to 1:7 | 12 |
-| Medical-surgical | **1:6** | 1:1 to 1:6 | 33 |
-| Emergency | **1:4 to 1:5** | 1:4 to 1:5 | 5 |
-| Labor and delivery, postpartum | **1:1** | 1:1 to 1:4 | 7 |
-| Oncology | **1:4** | 1:4 to 1:6 | 4 |
+| Step-down and progressive care | **1:4** | 1:2 to 1:5 | 18 |
+| Telemetry | **1:5** | 1:4 to 1:7 | 12 |
+| Medical-surgical | **1:6** | 1:1 to 1:6 | 34 |
+| Emergency | **1:4 to 1:5** | 1:4 to 1:7 | 7 |
+| Labor and delivery, postpartum | **1:2** | 1:1 to 1:4 | 9 |
+| Cardiac | **1:4 to 1:5** | 1:4 to 1:8 | 3 |
+| Oncology | **1:4** | 1:4 to 1:6 | 3 |
 
 ## Posted by hospitals
 
@@ -50,10 +51,14 @@ Posted by staffing agencies, for a hospital their posting may not name.
 
 | Ratio | Job | Employer | Where | Posted on |
 |---|---|---|---|---|
+| **1:5** | [IMC/PCU/Stepdown - RN](https://nursingjobs.now/jobs/malone-healthcare/imc-pcu-stepdown-rn?utm_source=github&utm_medium=nurse-ratio-list) | Malone Healthcare | Louisville, KY and 208 more | Jan 2 |
+| **1:2** | [L&D - RN](https://nursingjobs.now/jobs/malone-healthcare/l-d-rn?utm_source=github&utm_medium=nurse-ratio-list) | Malone Healthcare | Riverside, CA and 170 more | Jan 2 |
+| **1:4** | [Travel RN - Emergency Dept - Greeneville, TN](https://nursingjobs.now/jobs/american-traveler/travel-rn-emergency-dept-greeneville-tn?utm_source=github&utm_medium=nurse-ratio-list) | American Traveler | Greeneville, TN | Jan 1 |
 | **1:2** | [Travel RN ICU — Nashville, TN — $2344 Est. Wkly - Nashville, TN](https://nursingjobs.now/jobs/armstaffing/travel-rn-icu-nashville-tn-2344-est-wkly-nashville-tn?utm_source=github&utm_medium=nurse-ratio-list) | ARMStaffing | Nashville, TN | Jan 1 |
-| **1:2 to 1:3** | [CVICU - RN](https://nursingjobs.now/jobs/malone-healthcare/cvicu-rn?utm_source=github&utm_medium=nurse-ratio-list) | Malone Healthcare | North Charleston, SC and 47 more | Jan 1 |
-| **1:6** | [Med Surg/Tele - RN](https://nursingjobs.now/jobs/malone-healthcare/med-surg-tele-rn?utm_source=github&utm_medium=nurse-ratio-list) | Malone Healthcare | Lake Havasu City, AZ and 116 more | Jan 1 |
-| **1:4 to 1:5** | [Oncology - RN](https://nursingjobs.now/jobs/malone-healthcare/oncology-rn?utm_source=github&utm_medium=nurse-ratio-list) | Malone Healthcare | Omaha, NE and 63 more | Jan 1 |
+| **1:4 to 1:5** | [Registered Nurse Medical Surgical - Nashville, TN](https://nursingjobs.now/jobs/ideal-hire/registered-nurse-medical-surgical-nashville-tn?utm_source=github&utm_medium=nurse-ratio-list) | iDEAL Hire | Nashville, TN | Jan 1 |
+| **1:5 to 1:6** | [Med Surg/Ortho - RN](https://nursingjobs.now/jobs/malone-healthcare/med-surg-ortho-rn?utm_source=github&utm_medium=nurse-ratio-list) | Malone Healthcare | Englewood, CO and 12 more | Jan 1 |
+| **1:4 to 1:5** | [RN, Cardiac Tele](https://nursingjobs.now/jobs/pulse-healthcare-services/rn-cardiac-tele?utm_source=github&utm_medium=nurse-ratio-list) | Pulse Healthcare Services | Augusta, GA and 6 more | Jan 1 |
+| **1:4** | [RN, PCU](https://nursingjobs.now/jobs/pulse-healthcare-services/rn-pcu?utm_source=github&utm_medium=nurse-ratio-list) | Pulse Healthcare Services | Lubbock, TX and 45 more | Jan 1 |
 | **1:4** | [Travel RN - Telemetry - Stepdown - Clarksville, TN](https://nursingjobs.now/jobs/american-traveler/travel-rn-telemetry-stepdown-clarksville-tn?utm_source=github&utm_medium=nurse-ratio-list) | American Traveler | Clarksville, TN | Dec 31 |
 | **1:4 to 1:5** | [Registered Nurse Emergency Room - Clarksville, TN](https://nursingjobs.now/jobs/ideal-hire/registered-nurse-emergency-room-clarksville-tn?utm_source=github&utm_medium=nurse-ratio-list) | iDEAL Hire | Clarksville, TN | Dec 31 |
 | **1:2** | [Registered Nurse ICU - Clarksville, TN](https://nursingjobs.now/jobs/ideal-hire/registered-nurse-icu-clarksville-tn?utm_source=github&utm_medium=nurse-ratio-list) | iDEAL Hire | Clarksville, TN | Dec 31 |
@@ -123,6 +128,9 @@ Posted by staffing agencies, for a hospital their posting may not name.
 | **1:2** | [Travel RN - ICU - Chattanooga, TN](https://nursingjobs.now/jobs/american-traveler/travel-rn-icu-chattanooga-tn?utm_source=github&utm_medium=nurse-ratio-list) | American Traveler | Chattanooga, TN | Dec 15 |
 | **1:4 to 1:5** | [Travel Registered Nurse - Emergency Room - Clarksville, TN](https://nursingjobs.now/jobs/cross-country-healthcare/travel-registered-nurse-emergency-room-clarksville-tn?utm_source=github&utm_medium=nurse-ratio-list) | Cross Country Healthcare | Clarksville, TN | Dec 15 |
 | **1:6** | [Travel Registered Nurse - Medical Surgical Floor - Winchester, TN](https://nursingjobs.now/jobs/cross-country-healthcare/travel-registered-nurse-medical-surgical-floor-winchester-tn?utm_source=github&utm_medium=nurse-ratio-list) | Cross Country Healthcare | Winchester, TN | Dec 15 |
+| **1:7** | [Travel ED RN - Pulaski, TN](https://nursingjobs.now/jobs/procare-usa/travel-ed-rn-pulaski-tn?utm_source=github&utm_medium=nurse-ratio-list) | ProCare USA | Pulaski, TN | Dec 15 |
+| **1:2** | [Travel ICU RN - Nashville, TN](https://nursingjobs.now/jobs/procare-usa/travel-icu-rn-nashville-tn?utm_source=github&utm_medium=nurse-ratio-list) | ProCare USA | Nashville, TN | Dec 15 |
+| **1:2** | [Travel Labor and Delivery RN - Nashville, TN](https://nursingjobs.now/jobs/procare-usa/travel-labor-and-delivery-rn-nashville-tn?utm_source=github&utm_medium=nurse-ratio-list) | ProCare USA | Nashville, TN | Dec 15 |
 | **1:4** | [Travel RN - Emergency Dept - Cookeville, TN](https://nursingjobs.now/jobs/american-traveler/travel-rn-emergency-dept-cookeville-tn?utm_source=github&utm_medium=nurse-ratio-list) | American Traveler | Cookeville, TN | Dec 11 |
 | **1:6** | [Travel RN - Med/Surg - Winchester, TN](https://nursingjobs.now/jobs/american-traveler/travel-rn-med-surg-winchester-tn?utm_source=github&utm_medium=nurse-ratio-list) | American Traveler | Winchester, TN | Dec 10 |
 | **1:1 to 1:2** | [Travel RN - Pediatric ICU - Nashville, TN](https://nursingjobs.now/jobs/american-traveler/travel-rn-pediatric-icu-nashville-tn?utm_source=github&utm_medium=nurse-ratio-list) | American Traveler | Nashville, TN | Dec 8 |

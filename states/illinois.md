@@ -1,11 +1,11 @@
 ---
 title: "Nurse-to-Patient Ratios in Illinois"
-description: "What 95 open nursing jobs in Illinois say about how many patients one nurse gets, by unit and by hospital. Updated every day."
+description: "What 93 open nursing jobs in Illinois say about how many patients one nurse gets, by unit and by hospital. Updated every day."
 ---
 
 # Nurse-to-Patient Ratios in Illinois
 
-**95 open nursing jobs in Illinois state a ratio, 4 of them posted by the hospital or its health system. Updated Jan 1, 2027.**
+**93 open nursing jobs in Illinois state a ratio, 4 of them posted by the hospital or its health system. Updated Jan 2, 2027.**
 
 > A ratio here is what the posting says for that unit on the day it was posted, not a promise and not the hospital's average. A posting that gives one for days and another for nights is listed with its first, so open it. In the interview, ask what the ratio was on the last three shifts.
 
@@ -15,12 +15,13 @@ description: "What 95 open nursing jobs in Illinois say about how many patients 
 |---|---|---|---:|
 | Intensive care (ICU) | **1:2** | 1:1 to 1:3 | 28 |
 | Step-down and progressive care | **1:3 to 1:4** | 1:3 to 1:7 | 4 |
-| Telemetry | **1:5 to 1:7** | 1:3 to 1:7 | 18 |
-| Medical-surgical | **1:4 to 1:5** | 1:4 to 1:7 | 24 |
-| Emergency | **1:4** | 1:3 to 1:6 | 13 |
+| Telemetry | **1:4 to 1:5** | 1:3 to 1:7 | 18 |
+| Medical-surgical | **1:4 to 1:5** | 1:4 to 1:7 | 25 |
+| Emergency | **1:4** | 1:3 to 1:6 | 14 |
 | Pediatrics | **1:4** | 1:1 to 1:4 | 3 |
-| Neurology | **1:6** | 1:4 to 1:7 | 4 |
-| Oncology | **1:3 to 1:5** | 1:3 to 1:7 | 5 |
+| Cardiac | **1:3** | 1:3 to 1:5 | 3 |
+| Neurology | **1:4 to 1:5** | 1:4 to 1:7 | 3 |
+| Oncology | **1:4** | 1:4 to 1:7 | 3 |
 
 ## Posted by hospitals
 
@@ -37,20 +38,19 @@ Posted by staffing agencies, for a hospital their posting may not name.
 
 | Ratio | Job | Employer | Where | Posted on |
 |---|---|---|---|---|
+| **1:5 to 1:6** | [Registered Nurse Telemetry - Alton, IL](https://nursingjobs.now/jobs/ideal-hire/registered-nurse-telemetry-alton-il?utm_source=github&utm_medium=nurse-ratio-list) | iDEAL Hire | Alton, IL | Jan 2 |
 | **1:3** | [Registered Nurse Emergency Room - Shiloh, IL](https://nursingjobs.now/jobs/ideal-hire/registered-nurse-emergency-room-shiloh-il?utm_source=github&utm_medium=nurse-ratio-list) | iDEAL Hire | Shiloh, IL | Jan 1 |
-| **1:2 to 1:3** | [CVICU - RN](https://nursingjobs.now/jobs/malone-healthcare/cvicu-rn?utm_source=github&utm_medium=nurse-ratio-list) | Malone Healthcare | North Charleston, SC and 47 more | Jan 1 |
-| **1:5 to 1:6** | [No Specialty - RN](https://nursingjobs.now/jobs/malone-healthcare/no-specialty-rn?utm_source=github&utm_medium=nurse-ratio-list) | Malone Healthcare | Omaha, NE and 68 more | Jan 1 |
-| **1:4 to 1:5** | [Oncology - RN](https://nursingjobs.now/jobs/malone-healthcare/oncology-rn?utm_source=github&utm_medium=nurse-ratio-list) | Malone Healthcare | Omaha, NE and 63 more | Jan 1 |
-| **1:5** | [Telemetry - RN](https://nursingjobs.now/jobs/malone-healthcare/telemetry-rn?utm_source=github&utm_medium=nurse-ratio-list) | Malone Healthcare | St. Louis, MO and 138 more | Jan 1 |
+| **1:2** | [CVICU - RN](https://nursingjobs.now/jobs/malone-healthcare/cvicu-rn?utm_source=github&utm_medium=nurse-ratio-list) | Malone Healthcare | Albuquerque, NM and 50 more | Jan 1 |
+| **1:5 to 1:6** | [Med Surg/Ortho - RN](https://nursingjobs.now/jobs/malone-healthcare/med-surg-ortho-rn?utm_source=github&utm_medium=nurse-ratio-list) | Malone Healthcare | Englewood, CO and 12 more | Jan 1 |
+| **1:4 to 1:5** | [RN, Cardiac Tele](https://nursingjobs.now/jobs/pulse-healthcare-services/rn-cardiac-tele?utm_source=github&utm_medium=nurse-ratio-list) | Pulse Healthcare Services | Augusta, GA and 6 more | Jan 1 |
+| **1:4** | [RN, MedSurg](https://nursingjobs.now/jobs/pulse-healthcare-services/rn-medsurg?utm_source=github&utm_medium=nurse-ratio-list) | Pulse Healthcare Services | Portland, OR and 87 more | Jan 1 |
 | **1:4** | [Travel RN - Emergency Dept - Harvey, IL](https://nursingjobs.now/jobs/american-traveler/travel-rn-emergency-dept-harvey-il?utm_source=github&utm_medium=nurse-ratio-list) | American Traveler | Harvey, IL | Dec 31 |
-| **1:3 to 1:5** | [RN: Oncology](https://nursingjobs.now/jobs/atlas-medstaff/rn-oncology?utm_source=github&utm_medium=nurse-ratio-list) | Atlas MedStaff | St. Louis, MO and 58 more | Dec 31 |
 | **1:2** | [Travel Registered Nurse - Intensive Care Unit - Belleville, IL](https://nursingjobs.now/jobs/cross-country-healthcare/travel-registered-nurse-intensive-care-unit-belleville-il?utm_source=github&utm_medium=nurse-ratio-list) | Cross Country Healthcare | Belleville, IL | Dec 31 |
 | **1:1 to 1:2** | [Registered Nurse ICU - Elmhurst, IL](https://nursingjobs.now/jobs/ideal-hire/registered-nurse-icu-elmhurst-il?utm_source=github&utm_medium=nurse-ratio-list) | iDEAL Hire | Elmhurst, IL | Dec 31 |
 | **1:2** | [Registered Nurse ICU - Peru, IL](https://nursingjobs.now/jobs/ideal-hire/registered-nurse-icu-peru-il?utm_source=github&utm_medium=nurse-ratio-list) | iDEAL Hire | Peru, IL | Dec 31 |
 | **1:1 to 1:3** | [Registered Nurse NICU - Peoria, IL](https://nursingjobs.now/jobs/ideal-hire/registered-nurse-nicu-peoria-il?utm_source=github&utm_medium=nurse-ratio-list) | iDEAL Hire | Peoria, IL | Dec 31 |
 | **1:5** | [Registered Nurse Observation - Peoria, IL](https://nursingjobs.now/jobs/ideal-hire/registered-nurse-observation-peoria-il?utm_source=github&utm_medium=nurse-ratio-list) | iDEAL Hire | Peoria, IL | Dec 31 |
 | **1:1 to 1:2** | [Registered Nurse PICU - Peoria, IL](https://nursingjobs.now/jobs/ideal-hire/registered-nurse-picu-peoria-il?utm_source=github&utm_medium=nurse-ratio-list) | iDEAL Hire | Peoria, IL | Dec 31 |
-| **1:5 to 1:6** | [Registered Nurse Telemetry - Alton, IL](https://nursingjobs.now/jobs/ideal-hire/registered-nurse-telemetry-alton-il?utm_source=github&utm_medium=nurse-ratio-list) | iDEAL Hire | Alton, IL | Dec 31 |
 | **1:4** | [RN, Pediatrics](https://nursingjobs.now/jobs/pulse-healthcare-services/rn-pediatrics?utm_source=github&utm_medium=nurse-ratio-list) | Pulse Healthcare Services | Salinas, CA and 7 more | Dec 31 |
 | **1:2** | [Travel RN - ICU - Macomb, IL](https://nursingjobs.now/jobs/american-traveler/travel-rn-icu-macomb-il?utm_source=github&utm_medium=nurse-ratio-list) | American Traveler | Macomb, IL | Dec 30 |
 | **1:6** | [Travel RN - Med/Surg - Harvey, IL](https://nursingjobs.now/jobs/american-traveler/travel-rn-med-surg-harvey-il?utm_source=github&utm_medium=nurse-ratio-list) | American Traveler | Harvey, IL | Dec 30 |
@@ -58,11 +58,12 @@ Posted by staffing agencies, for a hospital their posting may not name.
 | **1:4 to 1:6** | [Travel RN - Med/Surg Tele - Jerseyville, IL](https://nursingjobs.now/jobs/american-traveler/travel-rn-med-surg-tele-jerseyville-il?utm_source=github&utm_medium=nurse-ratio-list) | American Traveler | Jerseyville, IL | Dec 30 |
 | **1:4** | [Travel Registered Nurse - Emergency Room - Alton, IL](https://nursingjobs.now/jobs/cross-country-healthcare/travel-registered-nurse-emergency-room-alton-il?utm_source=github&utm_medium=nurse-ratio-list) | Cross Country Healthcare | Alton, IL | Dec 30 |
 | **1:5 to 1:6** | [Travel Registered Nurse - Medical Surgical Floor - Alton, IL](https://nursingjobs.now/jobs/cross-country-healthcare/travel-registered-nurse-medical-surgical-floor-alton-il?utm_source=github&utm_medium=nurse-ratio-list) | Cross Country Healthcare | Alton, IL | Dec 30 |
+| **1:4** | [Registered Nurse Emergency Room - Decatur, IL](https://nursingjobs.now/jobs/ideal-hire/registered-nurse-emergency-room-decatur-il?utm_source=github&utm_medium=nurse-ratio-list) | iDEAL Hire | Decatur, IL | Dec 30 |
 | **1:4** | [Registered Nurse Emergency Room - Jacksonville, IL](https://nursingjobs.now/jobs/ideal-hire/registered-nurse-emergency-room-jacksonville-il?utm_source=github&utm_medium=nurse-ratio-list) | iDEAL Hire | Jacksonville, IL | Dec 30 |
+| **1:2** | [Registered Nurse ICU - Decatur, IL](https://nursingjobs.now/jobs/ideal-hire/registered-nurse-icu-decatur-il?utm_source=github&utm_medium=nurse-ratio-list) | iDEAL Hire | Decatur, IL | Dec 30 |
 | **1:2 to 1:3** | [Registered Nurse ICU - Peoria, IL](https://nursingjobs.now/jobs/ideal-hire/registered-nurse-icu-peoria-il?utm_source=github&utm_medium=nurse-ratio-list) | iDEAL Hire | Peoria, IL | Dec 30 |
 | **1:5** | [Registered Nurse Medical Surgical - Springfield, IL](https://nursingjobs.now/jobs/ideal-hire/registered-nurse-medical-surgical-springfield-il?utm_source=github&utm_medium=nurse-ratio-list) | iDEAL Hire | Springfield, IL | Dec 30 |
 | **1:4** | [RN, Oncology](https://nursingjobs.now/jobs/pulse-healthcare-services/rn-oncology?utm_source=github&utm_medium=nurse-ratio-list) | Pulse Healthcare Services | Portland, OR and 23 more | Dec 30 |
-| **1:2** | [RN, PACU](https://nursingjobs.now/jobs/pulse-healthcare-services/rn-pacu?utm_source=github&utm_medium=nurse-ratio-list) | Pulse Healthcare Services | Springfield, MO and 24 more | Dec 30 |
 | **1:2 to 1:3** | [Travel RN - ICU - Peoria, IL](https://nursingjobs.now/jobs/american-traveler/travel-rn-icu-peoria-il?utm_source=github&utm_medium=nurse-ratio-list) | American Traveler | Peoria, IL | Dec 28 |
 | **1:5** | [Travel RN - Med/Surg - Long Term Care - Peoria, IL](https://nursingjobs.now/jobs/american-traveler/travel-rn-med-surg-long-term-care-peoria-il?utm_source=github&utm_medium=nurse-ratio-list) | American Traveler | Peoria, IL | Dec 28 |
 | **1:2 to 1:3** | [Travel Registered Nurse - Intensive Care Unit - Peoria, IL](https://nursingjobs.now/jobs/cross-country-healthcare/travel-registered-nurse-intensive-care-unit-peoria-il?utm_source=github&utm_medium=nurse-ratio-list) | Cross Country Healthcare | Peoria, IL | Dec 28 |
@@ -90,7 +91,6 @@ Posted by staffing agencies, for a hospital their posting may not name.
 | **1:4 to 1:5** | [Travel Registered Nurse - Telemetry - Peoria, IL](https://nursingjobs.now/jobs/cross-country-healthcare/travel-registered-nurse-telemetry-peoria-il?utm_source=github&utm_medium=nurse-ratio-list) | Cross Country Healthcare | Peoria, IL | Dec 21 |
 | **1:5 to 1:7** | [Travel RN - Med/Surg Tele - Maryville, IL](https://nursingjobs.now/jobs/american-traveler/travel-rn-med-surg-tele-maryville-il?utm_source=github&utm_medium=nurse-ratio-list) | American Traveler | Maryville, IL | Dec 18 |
 | **1:2** | [Travel Registered Nurse - Intensive Care Unit - Springfield, IL](https://nursingjobs.now/jobs/cross-country-healthcare/travel-registered-nurse-intensive-care-unit-springfield-il?utm_source=github&utm_medium=nurse-ratio-list) | Cross Country Healthcare | Springfield, IL | Dec 18 |
-| **1:6** | [Med Surg/Neuro - RN](https://nursingjobs.now/jobs/malone-healthcare/med-surg-neuro-rn?utm_source=github&utm_medium=nurse-ratio-list) | Malone Healthcare | Parkersburg, WV and 12 more | Dec 18 |
 | **1:2** | [Travel RN - Labor & Delivery - Springfield, IL](https://nursingjobs.now/jobs/american-traveler/travel-rn-labor-delivery-springfield-il?utm_source=github&utm_medium=nurse-ratio-list) | American Traveler | Springfield, IL | Dec 17 |
 | **1:5** | [Travel RN - Med/Surg - Mt. Vernon, IL](https://nursingjobs.now/jobs/american-traveler/travel-rn-med-surg-mt-vernon-il?utm_source=github&utm_medium=nurse-ratio-list) | American Traveler | Mount Vernon, IL | Dec 17 |
 | **1:6 to 1:7** | [Travel RN - Med/Surg - Oncology - Chemo Certified - Springfield, IL](https://nursingjobs.now/jobs/american-traveler/travel-rn-med-surg-oncology-chemo-certified-springfield-il?utm_source=github&utm_medium=nurse-ratio-list) | American Traveler | Springfield, IL | Dec 17 |
@@ -127,6 +127,5 @@ Posted by staffing agencies, for a hospital their posting may not name.
 | **1:4** | [Travel Registered Nurse - Medical Surgical With Telemetry - Marion, IL](https://nursingjobs.now/jobs/cross-country-healthcare/travel-registered-nurse-medical-surgical-with-telemetry-marion-il?utm_source=github&utm_medium=nurse-ratio-list) | Cross Country Healthcare | Marion, IL | Dec 2 |
 | **1:5** | [Travel RN - Emergency Dept - Hazel Crest, IL](https://nursingjobs.now/jobs/american-traveler/travel-rn-emergency-dept-hazel-crest-il?utm_source=github&utm_medium=nurse-ratio-list) | American Traveler | Hazel Crest, IL | Nov 30 |
 | **1:3 to 1:4** | [Travel RN - Emergency Dept - Macomb, IL](https://nursingjobs.now/jobs/american-traveler/travel-rn-emergency-dept-macomb-il?utm_source=github&utm_medium=nurse-ratio-list) | American Traveler | Macomb, IL | Nov 21 |
-| **1:2** | [Travel RN - ICU - Evanston, IL](https://nursingjobs.now/jobs/american-traveler/travel-rn-icu-evanston-il?utm_source=github&utm_medium=nurse-ratio-list) | American Traveler | Evanston, IL | Nov 17 |
 
 [All states](../README.md#by-state)

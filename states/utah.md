@@ -1,11 +1,11 @@
 ---
 title: "Nurse-to-Patient Ratios in Utah"
-description: "What 23 open nursing jobs in Utah say about how many patients one nurse gets, by unit and by hospital. Updated every day."
+description: "What 24 open nursing jobs in Utah say about how many patients one nurse gets, by unit and by hospital. Updated every day."
 ---
 
 # Nurse-to-Patient Ratios in Utah
 
-**23 open nursing jobs in Utah state a ratio, 3 of them posted by the hospital or its health system. Updated Jan 1, 2027.**
+**24 open nursing jobs in Utah state a ratio, 3 of them posted by the hospital or its health system. Updated Jan 2, 2027.**
 
 > A ratio here is what the posting says for that unit on the day it was posted, not a promise and not the hospital's average. A posting that gives one for days and another for nights is listed with its first, so open it. In the interview, ask what the ratio was on the last three shifts.
 
@@ -13,7 +13,7 @@ description: "What 23 open nursing jobs in Utah say about how many patients one 
 
 | Unit | Stated most often | Nine in ten postings within | Postings |
 |---|---|---|---:|
-| Intensive care (ICU) | **1:2** | 1:1 to 1:3 | 4 |
+| Intensive care (ICU) | **1:2** | 1:1 to 1:3 | 5 |
 | Telemetry | **1:6** | 1:5 to 1:6 | 4 |
 | Medical-surgical | **1:6** | 1:5 to 1:6 | 3 |
 | Emergency | **1:4** | 1:4 | 3 |
@@ -52,6 +52,7 @@ Posted by staffing agencies, for a hospital their posting may not name.
 | **1:4** | [Travel Registered Nurse - Emergency Room - Salt Lake City, UT](https://nursingjobs.now/jobs/cross-country-healthcare/travel-registered-nurse-emergency-room-salt-lake-city-ut?utm_source=github&utm_medium=nurse-ratio-list) | Cross Country Healthcare | Salt Lake City, UT | Dec 20 |
 | **1:1** | [RN ER - Orem, UT](https://nursingjobs.now/jobs/ghr-healthcare-llc/rn-er-orem-ut?utm_source=github&utm_medium=nurse-ratio-list) | GHR Healthcare | Orem, UT | Dec 17 |
 | **1:1** | [Travel RN ER- Orem, Utah - Orem, UT](https://nursingjobs.now/jobs/ghr-healthcare/travel-rn-er-orem-utah-orem-ut?utm_source=github&utm_medium=nurse-ratio-list) | GHR Healthcare | Orem, UT | Dec 17 |
+| **1:2** | [Travel ICU RN - Millcreek, UT](https://nursingjobs.now/jobs/procare-usa/travel-icu-rn-millcreek-ut?utm_source=github&utm_medium=nurse-ratio-list) | ProCare USA | Millcreek, UT | Dec 17 |
 | **1:4** | [Travel RN - Emergency Dept - Ogden, UT](https://nursingjobs.now/jobs/american-traveler/travel-rn-emergency-dept-ogden-ut?utm_source=github&utm_medium=nurse-ratio-list) | American Traveler | Ogden, UT | Dec 15 |
 
 [All states](../README.md#by-state)

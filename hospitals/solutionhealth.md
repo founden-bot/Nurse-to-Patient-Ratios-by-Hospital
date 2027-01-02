@@ -5,7 +5,7 @@ description: "The nurse-to-patient ratios SolutionHealth states in 8 open nursin
 
 # SolutionHealth Nurse-to-Patient Ratios
 
-**SolutionHealth states 1:3 to 1:4 across 8 open nursing jobs in New Hampshire. Updated Jan 1, 2027.**
+**SolutionHealth states 1:3 to 1:4 across 8 open nursing jobs in New Hampshire. Updated Jan 2, 2027.**
 
 > A ratio here is what the posting says for that unit on the day it was posted, not a promise and not the hospital's average. A posting that gives one for days and another for nights is listed with its first, so open it. In the interview, ask what the ratio was on the last three shifts.
 

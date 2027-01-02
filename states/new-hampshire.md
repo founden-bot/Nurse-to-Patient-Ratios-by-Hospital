@@ -1,11 +1,11 @@
 ---
 title: "Nurse-to-Patient Ratios in New Hampshire"
-description: "What 33 open nursing jobs in New Hampshire say about how many patients one nurse gets, by unit and by hospital. Updated every day."
+description: "What 34 open nursing jobs in New Hampshire say about how many patients one nurse gets, by unit and by hospital. Updated every day."
 ---
 
 # Nurse-to-Patient Ratios in New Hampshire
 
-**33 open nursing jobs in New Hampshire state a ratio, 9 of them posted by the hospital or its health system. Updated Jan 1, 2027.**
+**34 open nursing jobs in New Hampshire state a ratio, 9 of them posted by the hospital or its health system. Updated Jan 2, 2027.**
 
 > A ratio here is what the posting says for that unit on the day it was posted, not a promise and not the hospital's average. A posting that gives one for days and another for nights is listed with its first, so open it. In the interview, ask what the ratio was on the last three shifts.
 
@@ -16,6 +16,7 @@ description: "What 33 open nursing jobs in New Hampshire say about how many pati
 | Step-down and progressive care | **1:3** | 1:3 to 1:4 | 6 |
 | Telemetry | **1:5** | 1:3 to 1:6 | 5 |
 | Medical-surgical | **1:5** | 1:5 to 1:6 | 10 |
+| Emergency | **1:5** | 1:4 to 1:5 | 3 |
 | Operating room and perioperative | **1:1** | 1:1 | 3 |
 
 ## Posted by hospitals
@@ -38,9 +39,10 @@ Posted by staffing agencies, for a hospital their posting may not name.
 
 | Ratio | Job | Employer | Where | Posted on |
 |---|---|---|---|---|
+| **1:4 to 1:5** | [Travel RN - Emergency Dept - Manchester, NH](https://nursingjobs.now/jobs/american-traveler/travel-rn-emergency-dept-manchester-nh?utm_source=github&utm_medium=nurse-ratio-list) | American Traveler | Manchester, NH | Jan 1 |
 | **1:5** | [Travel RN - Med/Surg Tele - Manchester, NH](https://nursingjobs.now/jobs/american-traveler/travel-rn-med-surg-tele-manchester-nh?utm_source=github&utm_medium=nurse-ratio-list) | American Traveler | Manchester, NH | Jan 1 |
+| **1:6** | [Travel RN - Psychiatric - Manchester, NH](https://nursingjobs.now/jobs/american-traveler/travel-rn-psychiatric-manchester-nh?utm_source=github&utm_medium=nurse-ratio-list) | American Traveler | Manchester, NH | Jan 1 |
 | **1:5** | [Travel RN MedSurg — Manchester, NH — $2182 Est. Wkly - Manchester, NH](https://nursingjobs.now/jobs/armstaffing/travel-rn-medsurg-manchester-nh-2182-est-wkly-manchester-nh?utm_source=github&utm_medium=nurse-ratio-list) | ARMStaffing | Manchester, NH | Jan 1 |
-| **1:5 to 1:6** | [No Specialty - RN](https://nursingjobs.now/jobs/malone-healthcare/no-specialty-rn?utm_source=github&utm_medium=nurse-ratio-list) | Malone Healthcare | Omaha, NE and 68 more | Jan 1 |
 | **1:5** | [Travel RN - Med/Surg - Lebanon, NH](https://nursingjobs.now/jobs/american-traveler/travel-rn-med-surg-lebanon-nh?utm_source=github&utm_medium=nurse-ratio-list) | American Traveler | Lebanon, NH | Dec 31 |
 | **1:5** | [Travel Registered Nurse - Medical Surgical Floor - Lebanon, NH](https://nursingjobs.now/jobs/cross-country-healthcare/travel-registered-nurse-medical-surgical-floor-lebanon-nh?utm_source=github&utm_medium=nurse-ratio-list) | Cross Country Healthcare | Lebanon, NH | Dec 31 |
 | **1:1** | [Registered Nurse Operating Room - Portsmouth, NH](https://nursingjobs.now/jobs/ideal-hire/registered-nurse-operating-room-portsmouth-nh?utm_source=github&utm_medium=nurse-ratio-list) | iDEAL Hire | Portsmouth, NH | Dec 31 |

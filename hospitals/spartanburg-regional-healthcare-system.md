@@ -1,11 +1,11 @@
 ---
 title: "Spartanburg Regional Healthcare System Nurse-to-Patient Ratios"
-description: "The nurse-to-patient ratios Spartanburg Regional Healthcare System states in 36 open nursing jobs, by unit. Updated every day."
+description: "The nurse-to-patient ratios Spartanburg Regional Healthcare System states in 33 open nursing jobs, by unit. Updated every day."
 ---
 
 # Spartanburg Regional Healthcare System Nurse-to-Patient Ratios
 
-**Spartanburg Regional Healthcare System states 1:1 to 1:6 across 36 open nursing jobs in South Carolina. Updated Jan 1, 2027.**
+**Spartanburg Regional Healthcare System states 1:1 to 1:6 across 33 open nursing jobs in South Carolina. Updated Jan 2, 2027.**
 
 > A ratio here is what the posting says for that unit on the day it was posted, not a promise and not the hospital's average. A posting that gives one for days and another for nights is listed with its first, so open it. In the interview, ask what the ratio was on the last three shifts.
 
@@ -16,7 +16,7 @@ description: "The nurse-to-patient ratios Spartanburg Regional Healthcare System
 | Intensive care (ICU) | **1:2** | 1:1 to 1:3 | 10 |
 | Step-down and progressive care | **1:3 to 1:4** | 1:3 to 1:5 | 3 |
 | Telemetry | **1:5** | 1:3 to 1:5 | 3 |
-| Medical-surgical | **1:4 to 1:5** | 1:4 to 1:6 | 7 |
+| Medical-surgical | **1:4 to 1:5** | 1:4 to 1:6 | 5 |
 | Emergency | **1:4** | 1:4 | 6 |
 
 ## The jobs, in the postings' own words
@@ -54,8 +54,5 @@ description: "The nurse-to-patient ratios Spartanburg Regional Healthcare System
 - **1:4** [Registered Nurse- RN II- Rapid Treatment Unit (RTU)](https://nursingjobs.now/jobs/spartanburg-regional-healthcare-system/registered-nurse-rn-ii-rapid-treatment-unit-rtu?utm_source=github&utm_medium=nurse-ratio-list), Spartanburg, SC, posted Dec 1: "... excellent team of healthcare professionals. Ratios are 1:4, average patient age is 65, and average length of stay is 1.06 days. Position ..."
 - **1:4 to 1:5** [Registered Nurse (RN) PRN Tier II- MB Med Surg](https://nursingjobs.now/jobs/spartanburg-regional-healthcare-system/registered-nurse-rn-prn-tier-ii-mb-med-surg?utm_source=github&utm_medium=nurse-ratio-list), Spartanburg, SC, posted Nov 30: "... possible to our patients. Our nurse-to-patient ratio is 1:4/5 depending upon acuity and case types include cardiac, congestive heart failure"
 - **1:3 to 1:4** [Registered Nurse (RN) - 4 Heart Cardiovascular Surgery Telemetry Step-Down](https://nursingjobs.now/jobs/spartanburg-regional-healthcare-system/registered-nurse-rn-4-heart-cardiovascular-surgery-telemetry-step-down?utm_source=github&utm_medium=nurse-ratio-list), Spartanburg, SC, posted Nov 24: "... open-heart patients post-op. Typical nurse to patient ratio is 1:3, or 1:4, with a free charge available on all shifts. This is a great unit for ..."
-- **1:4 to 1:5** [Registered Nurse (RN) - Weekend Staffing Team III](https://nursingjobs.now/jobs/spartanburg-regional-healthcare-system/registered-nurse-rn-weekend-staffing-team-iii?utm_source=github&utm_medium=nurse-ratio-list), Spartanburg, SC, posted Nov 18: "... possible to our patients. Our nurse-to-patient ratio is 1:4/5 depending upon acuity and case types include cardiac, congestive heart failure"
-- **1:4 to 1:5** [Registered Nurse (RN) - Weekend Staffing Team III-MB Med Surg 3](https://nursingjobs.now/jobs/spartanburg-regional-healthcare-system/registered-nurse-rn-weekend-staffing-team-iii-mb-med-surg-3?utm_source=github&utm_medium=nurse-ratio-list), Spartanburg, SC, posted Nov 18: "... disease, and cellulitis. Nurse-to-patient ratios range from 1:4 to 1:5 based on patient acuity. Position Summary The Acute Care Registered ..."
-- **1:4** [Registered Nurse (RN)- Med Surg 1 Overflow PMC](https://nursingjobs.now/jobs/spartanburg-regional-healthcare-system/registered-nurse-rn-med-surg-1-overflow-pmc?utm_source=github&utm_medium=nurse-ratio-list), Greer, SC, posted Nov 17: "and Med Surg/Telemetry cases Nurse-to-patient ratio: 1:4 Spacious rooms with advanced monitoring technology What You’ll Do: Deliver"
 
 [All hospitals](../README.md)

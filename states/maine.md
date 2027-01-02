@@ -1,11 +1,11 @@
 ---
 title: "Nurse-to-Patient Ratios in Maine"
-description: "What 36 open nursing jobs in Maine say about how many patients one nurse gets, by unit and by hospital. Updated every day."
+description: "What 37 open nursing jobs in Maine say about how many patients one nurse gets, by unit and by hospital. Updated every day."
 ---
 
 # Nurse-to-Patient Ratios in Maine
 
-**36 open nursing jobs in Maine state a ratio, 0 of them posted by the hospital or its health system. Updated Jan 1, 2027.**
+**37 open nursing jobs in Maine state a ratio, 0 of them posted by the hospital or its health system. Updated Jan 2, 2027.**
 
 > A ratio here is what the posting says for that unit on the day it was posted, not a promise and not the hospital's average. A posting that gives one for days and another for nights is listed with its first, so open it. In the interview, ask what the ratio was on the last three shifts.
 
@@ -15,7 +15,7 @@ description: "What 36 open nursing jobs in Maine say about how many patients one
 |---|---|---|---:|
 | Intensive care (ICU) | **1:2** | 1:1 to 1:4 | 11 |
 | Telemetry | **1:4 to 1:5** | 1:4 to 1:5 | 7 |
-| Medical-surgical | **1:4 to 1:5** | 1:4 to 1:6 | 8 |
+| Medical-surgical | **1:4 to 1:5** | 1:4 to 1:6 | 9 |
 | Behavioral health | **1:5** | 1:5 to 1:7 | 4 |
 
 ## Travel and contract assignments
@@ -24,6 +24,7 @@ Posted by staffing agencies, for a hospital their posting may not name.
 
 | Ratio | Job | Employer | Where | Posted on |
 |---|---|---|---|---|
+| **1:4** | [RN, MedSurg](https://nursingjobs.now/jobs/pulse-healthcare-services/rn-medsurg?utm_source=github&utm_medium=nurse-ratio-list) | Pulse Healthcare Services | Portland, OR and 87 more | Jan 1 |
 | **1:4** | [Travel RN - Dialysis - Hemodialysis - Presque Isle, ME](https://nursingjobs.now/jobs/american-traveler/travel-rn-dialysis-hemodialysis-presque-isle-me?utm_source=github&utm_medium=nurse-ratio-list) | American Traveler | Presque Isle, ME | Dec 31 |
 | **1:4** | [Travel Registered Nurse - Emergency Room - Presque, ME](https://nursingjobs.now/jobs/cross-country-healthcare/travel-registered-nurse-emergency-room-presque-me?utm_source=github&utm_medium=nurse-ratio-list) | Cross Country Healthcare | Presque, ME | Dec 31 |
 | **1:4** | [Travel Registered Nurse - Intermediate Care Unit - Lewiston, ME](https://nursingjobs.now/jobs/cross-country-healthcare/travel-registered-nurse-intermediate-care-unit-lewiston-me?utm_source=github&utm_medium=nurse-ratio-list) | Cross Country Healthcare | Lewiston, ME | Dec 31 |

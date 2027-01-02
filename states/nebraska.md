@@ -1,11 +1,11 @@
 ---
 title: "Nurse-to-Patient Ratios in Nebraska"
-description: "What 34 open nursing jobs in Nebraska say about how many patients one nurse gets, by unit and by hospital. Updated every day."
+description: "What 32 open nursing jobs in Nebraska say about how many patients one nurse gets, by unit and by hospital. Updated every day."
 ---
 
 # Nurse-to-Patient Ratios in Nebraska
 
-**34 open nursing jobs in Nebraska state a ratio, 0 of them posted by the hospital or its health system. Updated Jan 1, 2027.**
+**32 open nursing jobs in Nebraska state a ratio, 0 of them posted by the hospital or its health system. Updated Jan 2, 2027.**
 
 > A ratio here is what the posting says for that unit on the day it was posted, not a promise and not the hospital's average. A posting that gives one for days and another for nights is listed with its first, so open it. In the interview, ask what the ratio was on the last three shifts.
 
@@ -15,8 +15,8 @@ description: "What 34 open nursing jobs in Nebraska say about how many patients 
 |---|---|---|---:|
 | Intensive care (ICU) | **1:2** | 1:1 to 1:3 | 10 |
 | Step-down and progressive care | **1:4 to 1:5** | 1:4 to 1:5 | 5 |
-| Telemetry | **1:4 to 1:5** | 1:4 to 1:6 | 5 |
-| Medical-surgical | **1:5 to 1:6** | 1:4 to 1:6 | 9 |
+| Telemetry | **1:4 to 1:5** | 1:4 to 1:6 | 4 |
+| Medical-surgical | **1:5 to 1:6** | 1:4 to 1:6 | 8 |
 | Pediatrics | **1:2** | 1:2 | 4 |
 
 ## Travel and contract assignments
@@ -25,10 +25,8 @@ Posted by staffing agencies, for a hospital their posting may not name.
 
 | Ratio | Job | Employer | Where | Posted on |
 |---|---|---|---|---|
-| **1:2 to 1:3** | [CVICU - RN](https://nursingjobs.now/jobs/malone-healthcare/cvicu-rn?utm_source=github&utm_medium=nurse-ratio-list) | Malone Healthcare | North Charleston, SC and 47 more | Jan 1 |
-| **1:6** | [Med Surg/Tele - RN](https://nursingjobs.now/jobs/malone-healthcare/med-surg-tele-rn?utm_source=github&utm_medium=nurse-ratio-list) | Malone Healthcare | Lake Havasu City, AZ and 116 more | Jan 1 |
-| **1:5 to 1:6** | [No Specialty - RN](https://nursingjobs.now/jobs/malone-healthcare/no-specialty-rn?utm_source=github&utm_medium=nurse-ratio-list) | Malone Healthcare | Omaha, NE and 68 more | Jan 1 |
-| **1:4 to 1:5** | [Oncology - RN](https://nursingjobs.now/jobs/malone-healthcare/oncology-rn?utm_source=github&utm_medium=nurse-ratio-list) | Malone Healthcare | Omaha, NE and 63 more | Jan 1 |
+| **1:2** | [L&D - RN](https://nursingjobs.now/jobs/malone-healthcare/l-d-rn?utm_source=github&utm_medium=nurse-ratio-list) | Malone Healthcare | Riverside, CA and 170 more | Jan 2 |
+| **1:2** | [CVICU - RN](https://nursingjobs.now/jobs/malone-healthcare/cvicu-rn?utm_source=github&utm_medium=nurse-ratio-list) | Malone Healthcare | Albuquerque, NM and 50 more | Jan 1 |
 | **1:2** | [Travel RN - ICU - Omaha, NE](https://nursingjobs.now/jobs/american-traveler/travel-rn-icu-omaha-ne?utm_source=github&utm_medium=nurse-ratio-list) | American Traveler | Omaha, NE | Dec 30 |
 | **1:2** | [Travel RN - ICU - Lincoln, NE](https://nursingjobs.now/jobs/american-traveler/travel-rn-icu-lincoln-ne?utm_source=github&utm_medium=nurse-ratio-list) | American Traveler | Lincoln, NE | Dec 29 |
 | **1:6** | [Travel RN - Med/Surg - Norfolk, NE](https://nursingjobs.now/jobs/american-traveler/travel-rn-med-surg-norfolk-ne?utm_source=github&utm_medium=nurse-ratio-list) | American Traveler | Norfolk, NE | Dec 29 |

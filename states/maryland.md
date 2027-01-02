@@ -1,11 +1,11 @@
 ---
 title: "Nurse-to-Patient Ratios in Maryland"
-description: "What 65 open nursing jobs in Maryland say about how many patients one nurse gets, by unit and by hospital. Updated every day."
+description: "What 66 open nursing jobs in Maryland say about how many patients one nurse gets, by unit and by hospital. Updated every day."
 ---
 
 # Nurse-to-Patient Ratios in Maryland
 
-**65 open nursing jobs in Maryland state a ratio, 0 of them posted by the hospital or its health system. Updated Jan 1, 2027.**
+**66 open nursing jobs in Maryland state a ratio, 0 of them posted by the hospital or its health system. Updated Jan 2, 2027.**
 
 > A ratio here is what the posting says for that unit on the day it was posted, not a promise and not the hospital's average. A posting that gives one for days and another for nights is listed with its first, so open it. In the interview, ask what the ratio was on the last three shifts.
 
@@ -13,10 +13,10 @@ description: "What 65 open nursing jobs in Maryland say about how many patients 
 
 | Unit | Stated most often | Nine in ten postings within | Postings |
 |---|---|---|---:|
-| Intensive care (ICU) | **1:1 to 1:2** | 1:1 to 1:4 | 5 |
+| Intensive care (ICU) | **1:1 to 1:2** | 1:1 to 1:4 | 6 |
 | Step-down and progressive care | **1:4** | 1:4 to 1:6 | 12 |
-| Telemetry | **1:4** | 1:4 to 1:6 | 30 |
-| Medical-surgical | **1:5** | 1:5 to 1:6 | 18 |
+| Telemetry | **1:4** | 1:4 to 1:6 | 28 |
+| Medical-surgical | **1:5** | 1:5 to 1:6 | 17 |
 | Emergency | **1:4** | 1:4 | 7 |
 
 ## Travel and contract assignments
@@ -25,23 +25,28 @@ Posted by staffing agencies, for a hospital their posting may not name.
 
 | Ratio | Job | Employer | Where | Posted on |
 |---|---|---|---|---|
+| **1:4** | [Travel RN ER — Easton, MD — $2409 Est. Wkly - Easton, MD](https://nursingjobs.now/jobs/armstaffing/travel-rn-er-easton-md-2409-est-wkly-easton-md?utm_source=github&utm_medium=nurse-ratio-list) | ARMStaffing | Easton, MD | Jan 2 |
+| **1:4** | [Travel RN - Emergency Dept - Baltimore, MD](https://nursingjobs.now/jobs/american-traveler/travel-rn-emergency-dept-baltimore-md?utm_source=github&utm_medium=nurse-ratio-list) | American Traveler | Baltimore, MD | Jan 1 |
+| **1:4** | [Travel RN - Emergency Dept - Easton, MD](https://nursingjobs.now/jobs/american-traveler/travel-rn-emergency-dept-easton-md?utm_source=github&utm_medium=nurse-ratio-list) | American Traveler | Easton, MD | Jan 1 |
 | **1:4** | [Travel RN ER — La Plata, MD — $2357 Est. Wkly - La Plata, MD](https://nursingjobs.now/jobs/armstaffing/travel-rn-er-la-plata-md-2357-est-wkly-la-plata-md?utm_source=github&utm_medium=nurse-ratio-list) | ARMStaffing | La Plata, MD | Jan 1 |
-| **1:6** | [Med Surg/Tele - RN](https://nursingjobs.now/jobs/malone-healthcare/med-surg-tele-rn?utm_source=github&utm_medium=nurse-ratio-list) | Malone Healthcare | Lake Havasu City, AZ and 116 more | Jan 1 |
+| **1:4** | [Travel Registered Nurse - Emergency Room - Baltimore, MD](https://nursingjobs.now/jobs/cross-country-healthcare/travel-registered-nurse-emergency-room-baltimore-md?utm_source=github&utm_medium=nurse-ratio-list) | Cross Country Healthcare | Baltimore, MD | Jan 1 |
+| **1:2** | [Travel Registered Nurse - Intensive Care Unit - Baltimore, MD](https://nursingjobs.now/jobs/cross-country-healthcare/travel-registered-nurse-intensive-care-unit-baltimore-md?utm_source=github&utm_medium=nurse-ratio-list) | Cross Country Healthcare | Baltimore, MD | Jan 1 |
 | **1:4** | [Travel RN - Emergency Dept - La Plata, MD](https://nursingjobs.now/jobs/american-traveler/travel-rn-emergency-dept-la-plata-md?utm_source=github&utm_medium=nurse-ratio-list) | American Traveler | La Plata, MD | Dec 31 |
 | **1:4** | [Travel Registered Nurse - Progressive Care Unit - Baltimore, MD](https://nursingjobs.now/jobs/cross-country-healthcare/travel-registered-nurse-progressive-care-unit-baltimore-md?utm_source=github&utm_medium=nurse-ratio-list) | Cross Country Healthcare | Baltimore, MD | Dec 31 |
 | **1:4** | [Travel RN: ER - Baltimore, MD](https://nursingjobs.now/jobs/wellspring-one/travel-rn-er-baltimore-md?utm_source=github&utm_medium=nurse-ratio-list) | Wellspring One | Baltimore, MD | Dec 31 |
-| **1:4 to 1:6** | [Travel RN: ER - Randallstown, MD](https://nursingjobs.now/jobs/wellspring-one/travel-rn-er-randallstown-md?utm_source=github&utm_medium=nurse-ratio-list) | Wellspring One | Randallstown, MD | Dec 31 |
+| **1:4 to 1:5** | [Travel RN: ER - Easton, MD](https://nursingjobs.now/jobs/wellspring-one/travel-rn-er-easton-md?utm_source=github&utm_medium=nurse-ratio-list) | Wellspring One | Easton, MD | Dec 31 |
+| **1:4 to 1:6** | [Travel RN: ER - Leonardtown, MD](https://nursingjobs.now/jobs/wellspring-one/travel-rn-er-leonardtown-md?utm_source=github&utm_medium=nurse-ratio-list) | Wellspring One | Leonardtown, MD | Dec 31 |
+| **1:4** | [Travel RN: ER - Randallstown, MD](https://nursingjobs.now/jobs/wellspring-one/travel-rn-er-randallstown-md?utm_source=github&utm_medium=nurse-ratio-list) | Wellspring One | Randallstown, MD | Dec 31 |
+| **1:5** | [Travel RN: ER - Rossville, MD](https://nursingjobs.now/jobs/wellspring-one/travel-rn-er-rossville-md?utm_source=github&utm_medium=nurse-ratio-list) | Wellspring One | Rossville, MD | Dec 31 |
 | **1:5 to 1:6** | [Travel RN: Float - Frederick, MD](https://nursingjobs.now/jobs/wellspring-one/travel-rn-float-frederick-md?utm_source=github&utm_medium=nurse-ratio-list) | Wellspring One | Frederick, MD | Dec 31 |
 | **1:4 to 1:6** | [Travel RN: Float - Hagerstown, MD](https://nursingjobs.now/jobs/wellspring-one/travel-rn-float-hagerstown-md?utm_source=github&utm_medium=nurse-ratio-list) | Wellspring One | Hagerstown, MD | Dec 31 |
 | **1:4** | [Travel RN: Float - Leonardtown, MD](https://nursingjobs.now/jobs/wellspring-one/travel-rn-float-leonardtown-md?utm_source=github&utm_medium=nurse-ratio-list) | Wellspring One | Leonardtown, MD | Dec 31 |
 | **1:5** | [Travel RN: MS - Tele - Baltimore, MD](https://nursingjobs.now/jobs/wellspring-one/travel-rn-ms-tele-baltimore-md?utm_source=github&utm_medium=nurse-ratio-list) | Wellspring One | Baltimore, MD | Dec 31 |
-| **1:5** | [Travel RN: MS - Tele - Prince Frederick, MD](https://nursingjobs.now/jobs/wellspring-one/travel-rn-ms-tele-prince-frederick-md?utm_source=github&utm_medium=nurse-ratio-list) | Wellspring One | Prince Frederick, MD | Dec 31 |
 | **1:4** | [Travel RN: PCU/Stepdown - Leonardtown, MD](https://nursingjobs.now/jobs/wellspring-one/travel-rn-pcu-stepdown-leonardtown-md?utm_source=github&utm_medium=nurse-ratio-list) | Wellspring One | Leonardtown, MD | Dec 31 |
 | **1:4** | [Travel RN: PCU/Stepdown - Rossville, MD](https://nursingjobs.now/jobs/wellspring-one/travel-rn-pcu-stepdown-rossville-md?utm_source=github&utm_medium=nurse-ratio-list) | Wellspring One | Rossville, MD | Dec 31 |
 | **1:4** | [Travel RN: PEDS - ER - Prince Frederick, MD](https://nursingjobs.now/jobs/wellspring-one/travel-rn-peds-er-prince-frederick-md?utm_source=github&utm_medium=nurse-ratio-list) | Wellspring One | Prince Frederick, MD | Dec 31 |
 | **1:4** | [Travel RN: Tele - Baltimore, MD](https://nursingjobs.now/jobs/wellspring-one/travel-rn-tele-baltimore-md?utm_source=github&utm_medium=nurse-ratio-list) | Wellspring One | Baltimore, MD | Dec 31 |
 | **1:5** | [Registered Nurse Medical Surgical/Tele - Randallstown, MD](https://nursingjobs.now/jobs/ideal-hire/registered-nurse-medical-surgical-tele-randallstown-md?utm_source=github&utm_medium=nurse-ratio-list) | iDEAL Hire | Randallstown, MD | Dec 30 |
-| **1:2** | [RN, PACU](https://nursingjobs.now/jobs/pulse-healthcare-services/rn-pacu?utm_source=github&utm_medium=nurse-ratio-list) | Pulse Healthcare Services | Springfield, MO and 24 more | Dec 30 |
 | **1:4** | [Travel RN TELE — Baltimore, MD — $2246 Est. Wkly - Baltimore, MD](https://nursingjobs.now/jobs/armstaffing/travel-rn-tele-baltimore-md-2246-est-wkly-baltimore-md?utm_source=github&utm_medium=nurse-ratio-list) | ARMStaffing | Baltimore, MD | Dec 28 |
 | **1:5 to 1:6** | [Travel RN - Med/Surg Tele - Clinton, MD](https://nursingjobs.now/jobs/american-traveler/travel-rn-med-surg-tele-clinton-md?utm_source=github&utm_medium=nurse-ratio-list) | American Traveler | Clinton, MD | Dec 26 |
 | **1:4** | [Travel RN - Telemetry - Baltimore, MD](https://nursingjobs.now/jobs/american-traveler/travel-rn-telemetry-baltimore-md?utm_source=github&utm_medium=nurse-ratio-list) | American Traveler | Baltimore, MD | Dec 26 |
@@ -50,21 +55,17 @@ Posted by staffing agencies, for a hospital their posting may not name.
 | **1:5 to 1:6** | [Travel RN - Med/Surg - Easton, MD](https://nursingjobs.now/jobs/american-traveler/travel-rn-med-surg-easton-md?utm_source=github&utm_medium=nurse-ratio-list) | American Traveler | Easton, MD | Dec 25 |
 | **1:5** | [Travel RN MedSurg/Tele — Baltimore, MD — $2246 Est. Wkly - Baltimore, MD](https://nursingjobs.now/jobs/armstaffing/travel-rn-medsurg-tele-baltimore-md-2246-est-wkly-baltimore-md?utm_source=github&utm_medium=nurse-ratio-list) | ARMStaffing | Baltimore, MD | Dec 25 |
 | **1:5 to 1:6** | [Travel Registered Nurse - Medical Surgical Floor - Easton, MD](https://nursingjobs.now/jobs/cross-country-healthcare/travel-registered-nurse-medical-surgical-floor-easton-md?utm_source=github&utm_medium=nurse-ratio-list) | Cross Country Healthcare | Easton, MD | Dec 25 |
-| **1:4** | [Travel RN - Emergency Dept - Easton, MD](https://nursingjobs.now/jobs/american-traveler/travel-rn-emergency-dept-easton-md?utm_source=github&utm_medium=nurse-ratio-list) | American Traveler | Easton, MD | Dec 24 |
 | **1:4 to 1:6** | [Travel RN - Telemetry - Intermediate Care - Hagerstown, MD](https://nursingjobs.now/jobs/american-traveler/travel-rn-telemetry-intermediate-care-hagerstown-md?utm_source=github&utm_medium=nurse-ratio-list) | American Traveler | Hagerstown, MD | Dec 24 |
 | **1:5 to 1:6** | [Travel RN MedSurg/Tele — Frederick, MD — $2015 Est. Wkly - Frederick, MD](https://nursingjobs.now/jobs/armstaffing/travel-rn-medsurg-tele-frederick-md-2015-est-wkly-frederick-md?utm_source=github&utm_medium=nurse-ratio-list) | ARMStaffing | Frederick, MD | Dec 24 |
 | **1:5** | [Travel RN MedSurg/Tele — Glen Burnie, MD — $2236 Est. Wkly - Glen Burnie, MD](https://nursingjobs.now/jobs/armstaffing/travel-rn-medsurg-tele-glen-burnie-md-2236-est-wkly-glen-burnie-md?utm_source=github&utm_medium=nurse-ratio-list) | ARMStaffing | Glen Burnie, MD | Dec 24 |
 | **1:4** | [Travel RN TELE — Upper Marlboro, MD — $2248 Est. Wkly - Upper Marlboro, MD](https://nursingjobs.now/jobs/armstaffing/travel-rn-tele-upper-marlboro-md-2248-est-wkly-upper-marlboro-md?utm_source=github&utm_medium=nurse-ratio-list) | ARMStaffing | Upper Marlboro, MD | Dec 24 |
 | **1:1** | [Travel RN - Cardiovascular ICU - Baltimore, MD](https://nursingjobs.now/jobs/american-traveler/travel-rn-cardiovascular-icu-baltimore-md?utm_source=github&utm_medium=nurse-ratio-list) | American Traveler | Baltimore, MD | Dec 23 |
-| **1:4** | [Travel RN - Emergency Dept - Baltimore, MD](https://nursingjobs.now/jobs/american-traveler/travel-rn-emergency-dept-baltimore-md?utm_source=github&utm_medium=nurse-ratio-list) | American Traveler | Baltimore, MD | Dec 23 |
 | **1:5** | [Travel RN - Med/Surg Tele - Glen Burnie, MD](https://nursingjobs.now/jobs/american-traveler/travel-rn-med-surg-tele-glen-burnie-md?utm_source=github&utm_medium=nurse-ratio-list) | American Traveler | Glen Burnie, MD | Dec 23 |
 | **1:4** | [Travel RN - Telemetry - Intermediate Care - Baltimore, MD](https://nursingjobs.now/jobs/american-traveler/travel-rn-telemetry-intermediate-care-baltimore-md?utm_source=github&utm_medium=nurse-ratio-list) | American Traveler | Baltimore, MD | Dec 23 |
 | **1:4** | [Travel RN - Telemetry - Largo, MD](https://nursingjobs.now/jobs/american-traveler/travel-rn-telemetry-largo-md?utm_source=github&utm_medium=nurse-ratio-list) | American Traveler | Largo, MD | Dec 23 |
-| **1:4** | [Travel Registered Nurse - Emergency Room - Baltimore, MD](https://nursingjobs.now/jobs/cross-country-healthcare/travel-registered-nurse-emergency-room-baltimore-md?utm_source=github&utm_medium=nurse-ratio-list) | Cross Country Healthcare | Baltimore, MD | Dec 23 |
 | **1:1 to 1:2** | [Travel Registered Nurse - Intensive Care Unit Cardiovascular - Baltimore, MD](https://nursingjobs.now/jobs/cross-country-healthcare/travel-registered-nurse-intensive-care-unit-cardiovascular-baltimore-md?utm_source=github&utm_medium=nurse-ratio-list) | Cross Country Healthcare | Baltimore, MD | Dec 23 |
 | **1:5** | [Travel Registered Nurse - Medical Surgical With Telemetry - Glen Burnie, MD](https://nursingjobs.now/jobs/cross-country-healthcare/travel-registered-nurse-medical-surgical-with-telemetry-glen-burnie-md?utm_source=github&utm_medium=nurse-ratio-list) | Cross Country Healthcare | Glen Burnie, MD | Dec 23 |
 | **1:4** | [Travel Registered Nurse - Telemetry - Largo, MD](https://nursingjobs.now/jobs/cross-country-healthcare/travel-registered-nurse-telemetry-largo-md?utm_source=github&utm_medium=nurse-ratio-list) | Cross Country Healthcare | Largo, MD | Dec 23 |
-| **1:5** | [Travel RN: ER - Rossville, MD](https://nursingjobs.now/jobs/wellspring-one/travel-rn-er-rossville-md?utm_source=github&utm_medium=nurse-ratio-list) | Wellspring One | Rossville, MD | Dec 22 |
 | **1:5** | [Travel RN MedSurg/Tele — Prince Frederick, MD — $2069 Est. Wkly - Prince Frederick, MD](https://nursingjobs.now/jobs/armstaffing/travel-rn-medsurg-tele-prince-frederick-md-2069-est-wkly-prince-frederick-md?utm_source=github&utm_medium=nurse-ratio-list) | ARMStaffing | Prince Frederick, MD | Dec 21 |
 | **1:6** | [Travel RN MedSurg/Tele — Upper Marlboro, MD — $2248 Est. Wkly - Upper Marlboro, MD](https://nursingjobs.now/jobs/armstaffing/travel-rn-medsurg-tele-upper-marlboro-md-2248-est-wkly-upper-marlboro-md?utm_source=github&utm_medium=nurse-ratio-list) | ARMStaffing | Upper Marlboro, MD | Dec 20 |
 | **1:6** | [Travel RN MedSurg/Tele — Upper Marlboro, MD — $2251 Est. Wkly - Upper Marlboro, MD](https://nursingjobs.now/jobs/armstaffing/travel-rn-medsurg-tele-upper-marlboro-md-2251-est-wkly-upper-marlboro-md?utm_source=github&utm_medium=nurse-ratio-list) | ARMStaffing | Upper Marlboro, MD | Dec 20 |

@@ -1,11 +1,11 @@
 ---
 title: "Nurse-to-Patient Ratios in Alabama"
-description: "What 28 open nursing jobs in Alabama say about how many patients one nurse gets, by unit and by hospital. Updated every day."
+description: "What 30 open nursing jobs in Alabama say about how many patients one nurse gets, by unit and by hospital. Updated every day."
 ---
 
 # Nurse-to-Patient Ratios in Alabama
 
-**28 open nursing jobs in Alabama state a ratio, 6 of them posted by the hospital or its health system. Updated Jan 1, 2027.**
+**30 open nursing jobs in Alabama state a ratio, 6 of them posted by the hospital or its health system. Updated Jan 2, 2027.**
 
 > A ratio here is what the posting says for that unit on the day it was posted, not a promise and not the hospital's average. A posting that gives one for days and another for nights is listed with its first, so open it. In the interview, ask what the ratio was on the last three shifts.
 
@@ -14,10 +14,10 @@ description: "What 28 open nursing jobs in Alabama say about how many patients o
 | Unit | Stated most often | Nine in ten postings within | Postings |
 |---|---|---|---:|
 | Intensive care (ICU) | **1:2 to 1:3** | 1:2 to 1:3 | 3 |
-| Step-down and progressive care | **1:4** | 1:2 to 1:5 | 5 |
+| Step-down and progressive care | **1:4** | 1:2 to 1:5 | 6 |
 | Telemetry | **1:5** | 1:4 to 1:6 | 7 |
-| Medical-surgical | **1:6** | 1:4 to 1:6 | 8 |
-| Emergency | **1:1** | 1:1 to 1:5 | 5 |
+| Medical-surgical | **1:6** | 1:4 to 1:6 | 9 |
+| Emergency | **1:1** | 1:1 to 1:5 | 6 |
 
 ## Posted by hospitals
 
@@ -36,9 +36,11 @@ Posted by staffing agencies, for a hospital their posting may not name.
 
 | Ratio | Job | Employer | Where | Posted on |
 |---|---|---|---|---|
+| **1:4** | [RN, MedSurg](https://nursingjobs.now/jobs/pulse-healthcare-services/rn-medsurg?utm_source=github&utm_medium=nurse-ratio-list) | Pulse Healthcare Services | Portland, OR and 87 more | Jan 1 |
+| **1:4** | [RN, PCU](https://nursingjobs.now/jobs/pulse-healthcare-services/rn-pcu?utm_source=github&utm_medium=nurse-ratio-list) | Pulse Healthcare Services | Lubbock, TX and 45 more | Jan 1 |
 | **1:4 to 1:5** | [Travel RN - Telemetry - Progressive Care Unit - Florence, AL](https://nursingjobs.now/jobs/american-traveler/travel-rn-telemetry-progressive-care-unit-florence-al?utm_source=github&utm_medium=nurse-ratio-list) | American Traveler | Florence, AL | Dec 31 |
 | **1:4** | [Travel RN - Emergency Dept - Montgomery, AL](https://nursingjobs.now/jobs/american-traveler/travel-rn-emergency-dept-montgomery-al?utm_source=github&utm_medium=nurse-ratio-list) | American Traveler | Montgomery, AL | Dec 30 |
-| **1:2** | [RN, PACU](https://nursingjobs.now/jobs/pulse-healthcare-services/rn-pacu?utm_source=github&utm_medium=nurse-ratio-list) | Pulse Healthcare Services | Springfield, MO and 24 more | Dec 30 |
+| **1:1** | [Registered Nurse Emergency Room - Tuscaloosa, AL](https://nursingjobs.now/jobs/ideal-hire/registered-nurse-emergency-room-tuscaloosa-al?utm_source=github&utm_medium=nurse-ratio-list) | iDEAL Hire | Tuscaloosa, AL | Dec 30 |
 | **1:6** | [Travel RN - Med/Surg - Anniston, AL](https://nursingjobs.now/jobs/american-traveler/travel-rn-med-surg-anniston-al?utm_source=github&utm_medium=nurse-ratio-list) | American Traveler | Anniston, AL | Dec 28 |
 | **1:5 to 1:6** | [Travel RN - Med/Surg - Opelika, AL](https://nursingjobs.now/jobs/american-traveler/travel-rn-med-surg-opelika-al?utm_source=github&utm_medium=nurse-ratio-list) | American Traveler | Opelika, AL | Dec 24 |
 | **1:6** | [Travel RN - Psychiatric - Anniston, AL](https://nursingjobs.now/jobs/american-traveler/travel-rn-psychiatric-anniston-al?utm_source=github&utm_medium=nurse-ratio-list) | American Traveler | Anniston, AL | Dec 23 |

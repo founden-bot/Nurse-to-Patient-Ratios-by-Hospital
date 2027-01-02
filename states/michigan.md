@@ -1,11 +1,11 @@
 ---
 title: "Nurse-to-Patient Ratios in Michigan"
-description: "What 24 open nursing jobs in Michigan say about how many patients one nurse gets, by unit and by hospital. Updated every day."
+description: "What 25 open nursing jobs in Michigan say about how many patients one nurse gets, by unit and by hospital. Updated every day."
 ---
 
 # Nurse-to-Patient Ratios in Michigan
 
-**24 open nursing jobs in Michigan state a ratio, 7 of them posted by the hospital or its health system. Updated Jan 1, 2027.**
+**25 open nursing jobs in Michigan state a ratio, 7 of them posted by the hospital or its health system. Updated Jan 2, 2027.**
 
 > A ratio here is what the posting says for that unit on the day it was posted, not a promise and not the hospital's average. A posting that gives one for days and another for nights is listed with its first, so open it. In the interview, ask what the ratio was on the last three shifts.
 
@@ -14,8 +14,8 @@ description: "What 24 open nursing jobs in Michigan say about how many patients 
 | Unit | Stated most often | Nine in ten postings within | Postings |
 |---|---|---|---:|
 | Intensive care (ICU) | **1:2** | 1:1 to 1:3 | 5 |
-| Step-down and progressive care | **1:3 to 1:4** | 1:3 to 1:6 | 5 |
-| Telemetry | **1:5 to 1:6** | 1:4 to 1:6 | 4 |
+| Step-down and progressive care | **1:3 to 1:4** | 1:3 to 1:6 | 7 |
+| Telemetry | **1:5 to 1:6** | 1:4 to 1:6 | 3 |
 | Medical-surgical | **1:4 to 1:8** | 1:4 to 1:8 | 4 |
 
 ## Posted by hospitals
@@ -36,7 +36,8 @@ Posted by staffing agencies, for a hospital their posting may not name.
 
 | Ratio | Job | Employer | Where | Posted on |
 |---|---|---|---|---|
-| **1:5** | [Telemetry - RN](https://nursingjobs.now/jobs/malone-healthcare/telemetry-rn?utm_source=github&utm_medium=nurse-ratio-list) | Malone Healthcare | St. Louis, MO and 138 more | Jan 1 |
+| **1:5** | [IMC/PCU/Stepdown - RN](https://nursingjobs.now/jobs/malone-healthcare/imc-pcu-stepdown-rn?utm_source=github&utm_medium=nurse-ratio-list) | Malone Healthcare | Louisville, KY and 208 more | Jan 2 |
+| **1:4** | [RN, PCU](https://nursingjobs.now/jobs/pulse-healthcare-services/rn-pcu?utm_source=github&utm_medium=nurse-ratio-list) | Pulse Healthcare Services | Lubbock, TX and 45 more | Jan 1 |
 | **1:6** | [Travel RN: PCU/Stepdown - Bay City, MI](https://nursingjobs.now/jobs/wellspring-one/travel-rn-pcu-stepdown-bay-city-mi?utm_source=github&utm_medium=nurse-ratio-list) | Wellspring One | Bay City, MI | Dec 31 |
 | **1:3 to 1:4** | [RN ER](https://nursingjobs.now/jobs/alliance-services-inc/rn-er?utm_source=github&utm_medium=nurse-ratio-list) | Alliance Services Inc (ASI) | Grafton, WI and 9 more | Dec 30 |
 | **1:1 to 1:2** | [Travel RN - ICU - Mount Clemens, MI](https://nursingjobs.now/jobs/american-traveler/travel-rn-icu-mount-clemens-mi?utm_source=github&utm_medium=nurse-ratio-list) | American Traveler | Mount Clemens, MI | Dec 29 |

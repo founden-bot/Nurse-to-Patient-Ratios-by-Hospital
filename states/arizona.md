@@ -1,11 +1,11 @@
 ---
 title: "Nurse-to-Patient Ratios in Arizona"
-description: "What 78 open nursing jobs in Arizona say about how many patients one nurse gets, by unit and by hospital. Updated every day."
+description: "What 73 open nursing jobs in Arizona say about how many patients one nurse gets, by unit and by hospital. Updated every day."
 ---
 
 # Nurse-to-Patient Ratios in Arizona
 
-**78 open nursing jobs in Arizona state a ratio, 14 of them posted by the hospital or its health system. Updated Jan 1, 2027.**
+**73 open nursing jobs in Arizona state a ratio, 14 of them posted by the hospital or its health system. Updated Jan 2, 2027.**
 
 > A ratio here is what the posting says for that unit on the day it was posted, not a promise and not the hospital's average. A posting that gives one for days and another for nights is listed with its first, so open it. In the interview, ask what the ratio was on the last three shifts.
 
@@ -13,15 +13,16 @@ description: "What 78 open nursing jobs in Arizona say about how many patients o
 
 | Unit | Stated most often | Nine in ten postings within | Postings |
 |---|---|---|---:|
-| Intensive care (ICU) | **1:2** | 1:1 to 1:3 | 20 |
+| Intensive care (ICU) | **1:2** | 1:1 to 1:2 | 20 |
 | Step-down and progressive care | **1:4** | 1:3 to 1:6 | 10 |
-| Telemetry | **1:6** | 1:3 to 1:6 | 19 |
-| Medical-surgical | **1:6** | 1:3 to 1:6 | 17 |
+| Telemetry | **1:5 to 1:6** | 1:3 to 1:6 | 16 |
+| Medical-surgical | **1:6** | 1:3 to 1:6 | 16 |
 | Emergency | **1:4** | 1:3 to 1:5 | 16 |
+| Labor and delivery, postpartum | **1:1** | 1:1 to 1:3 | 3 |
 | Pediatrics | **1:3 to 1:4** | 1:3 to 1:4 | 3 |
 | Cardiac | **1:3 to 1:4** | 1:3 to 1:5 | 3 |
 | Neurology | **1:3 to 1:6** | 1:3 to 1:6 | 3 |
-| Oncology | **1:3 to 1:4** | 1:3 to 1:5 | 4 |
+| Oncology | **1:3 to 1:4** | 1:3 to 1:5 | 3 |
 
 ## Posted by hospitals
 
@@ -48,16 +49,11 @@ Posted by staffing agencies, for a hospital their posting may not name.
 
 | Ratio | Job | Employer | Where | Posted on |
 |---|---|---|---|---|
-| **1:2 to 1:3** | [CVICU - RN](https://nursingjobs.now/jobs/malone-healthcare/cvicu-rn?utm_source=github&utm_medium=nurse-ratio-list) | Malone Healthcare | North Charleston, SC and 47 more | Jan 1 |
-| **1:6** | [Med Surg/Tele - RN](https://nursingjobs.now/jobs/malone-healthcare/med-surg-tele-rn?utm_source=github&utm_medium=nurse-ratio-list) | Malone Healthcare | Lake Havasu City, AZ and 116 more | Jan 1 |
-| **1:6** | [Nephrology - RN](https://nursingjobs.now/jobs/malone-healthcare/nephrology-rn?utm_source=github&utm_medium=nurse-ratio-list) | Malone Healthcare | Topeka, KS and 3 more | Jan 1 |
-| **1:5 to 1:6** | [No Specialty - RN](https://nursingjobs.now/jobs/malone-healthcare/no-specialty-rn?utm_source=github&utm_medium=nurse-ratio-list) | Malone Healthcare | Omaha, NE and 68 more | Jan 1 |
-| **1:5** | [Telemetry - RN](https://nursingjobs.now/jobs/malone-healthcare/telemetry-rn?utm_source=github&utm_medium=nurse-ratio-list) | Malone Healthcare | St. Louis, MO and 138 more | Jan 1 |
+| **1:2** | [Travel RN - Labor & Delivery - Show Low, AZ](https://nursingjobs.now/jobs/american-traveler/travel-rn-labor-delivery-show-low-az?utm_source=github&utm_medium=nurse-ratio-list) | American Traveler | Show Low, AZ | Jan 1 |
+| **1:2** | [CVICU - RN](https://nursingjobs.now/jobs/malone-healthcare/cvicu-rn?utm_source=github&utm_medium=nurse-ratio-list) | Malone Healthcare | Albuquerque, NM and 50 more | Jan 1 |
 | **1:5** | [Travel RN - Med/Surg Tele - Prescott, AZ](https://nursingjobs.now/jobs/american-traveler/travel-rn-med-surg-tele-prescott-az?utm_source=github&utm_medium=nurse-ratio-list) | American Traveler | Prescott, AZ | Dec 31 |
-| **1:3 to 1:5** | [RN: Oncology](https://nursingjobs.now/jobs/atlas-medstaff/rn-oncology?utm_source=github&utm_medium=nurse-ratio-list) | Atlas MedStaff | St. Louis, MO and 58 more | Dec 31 |
 | **1:6** | [Travel Registered Nurse - Medical Surgical With Telemetry - Tucson, AZ](https://nursingjobs.now/jobs/cross-country-healthcare/travel-registered-nurse-medical-surgical-with-telemetry-tucson-az?utm_source=github&utm_medium=nurse-ratio-list) | Cross Country Healthcare | Tucson, AZ | Dec 31 |
 | **1:4** | [RN, Pediatrics](https://nursingjobs.now/jobs/pulse-healthcare-services/rn-pediatrics?utm_source=github&utm_medium=nurse-ratio-list) | Pulse Healthcare Services | Salinas, CA and 7 more | Dec 31 |
-| **1:6** | [RN, Telemetry](https://nursingjobs.now/jobs/pulse-healthcare-services/rn-telemetry?utm_source=github&utm_medium=nurse-ratio-list) | Pulse Healthcare Services | Ottumwa, IA and 38 more | Dec 31 |
 | **1:4** | [Travel RN - Emergency Dept - Phoenix, AZ](https://nursingjobs.now/jobs/american-traveler/travel-rn-emergency-dept-phoenix-az?utm_source=github&utm_medium=nurse-ratio-list) | American Traveler | Phoenix, AZ | Dec 30 |
 | **1:2** | [Travel RN - ICU - Lake Havasu City, AZ](https://nursingjobs.now/jobs/american-traveler/travel-rn-icu-lake-havasu-city-az?utm_source=github&utm_medium=nurse-ratio-list) | American Traveler | Lake Havasu City, AZ | Dec 30 |
 | **1:3 to 1:4** | [Travel RN - Med/Surg - Bone Marrow Transplant/BMT - Goodyear, AZ](https://nursingjobs.now/jobs/american-traveler/travel-rn-med-surg-bone-marrow-transplant-bmt-goodyear-az?utm_source=github&utm_medium=nurse-ratio-list) | American Traveler | Goodyear, AZ | Dec 30 |

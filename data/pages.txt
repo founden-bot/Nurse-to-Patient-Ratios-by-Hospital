@@ -51,6 +51,7 @@ https://founden-bot.github.io/Nurse-to-Patient-Ratios-by-Hospital/states/marylan
 https://founden-bot.github.io/Nurse-to-Patient-Ratios-by-Hospital/states/massachusetts.html
 https://founden-bot.github.io/Nurse-to-Patient-Ratios-by-Hospital/states/michigan.html
 https://founden-bot.github.io/Nurse-to-Patient-Ratios-by-Hospital/states/minnesota.html
+https://founden-bot.github.io/Nurse-to-Patient-Ratios-by-Hospital/states/mississippi.html
 https://founden-bot.github.io/Nurse-to-Patient-Ratios-by-Hospital/states/missouri.html
 https://founden-bot.github.io/Nurse-to-Patient-Ratios-by-Hospital/states/montana.html
 https://founden-bot.github.io/Nurse-to-Patient-Ratios-by-Hospital/states/nebraska.html
